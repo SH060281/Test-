@@ -12,6 +12,7 @@ Der Lernfortschritt wird nur im Browser des jeweiligen Geräts gespeichert (loca
 |---|---|---|
 | Kontoeröffnung Schritt für Schritt | https://sh060281.github.io/Test-/ | Hauptordner |
 | Basiskonto und P-Konto | https://sh060281.github.io/Test-/basiskonto-p-konto/ | `basiskonto-p-konto/` (eigene `js/inhalte.js`, eigener `qr-code.png`, eigene `PRUEFLISTE-LEHRKRAFT.md`, Word-Fassung mit Lösungen in `word/`; nutzt `css/style.css` und `bbz-logo.png` aus dem Hauptordner) |
+| LF 8 Sport- und Fitnesskaufleute: Veranstaltungen organisieren (Word) | – | `lf8-veranstaltungen/` (Lernstrecke „Schlei-Fitness-Day“ mit 12 Stationen und Lösungsheft) |
 
 ## Dateien
 
