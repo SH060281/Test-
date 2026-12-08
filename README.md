@@ -13,6 +13,7 @@ Der Lernfortschritt wird nur im Browser des jeweiligen Geräts gespeichert (loca
 | Kontoeröffnung Schritt für Schritt | https://sh060281.github.io/Test-/ | Hauptordner |
 | Basiskonto und P-Konto | https://sh060281.github.io/Test-/basiskonto-p-konto/ | `basiskonto-p-konto/` (eigene `js/inhalte.js`, eigener `qr-code.png`, eigene `PRUEFLISTE-LEHRKRAFT.md`, Word-Fassung mit Lösungen in `word/`; nutzt `css/style.css` und `bbz-logo.png` aus dem Hauptordner) |
 | Französisch: Mengenangaben, Verneinung, Adjektive, vouloir & pouvoir | https://sh060281.github.io/Test-/franzoesisch/ | `franzoesisch/` (eine einzige Datei `index.html`, alle Inhalte und Erklärungen stehen oben im Skript-Teil `TOPICS`) |
+| Französisch Runde 2: gleiche Themen, neue Aufgaben (Fehler finden, Zuordnen u. a.) | https://sh060281.github.io/Test-/franzoesisch-2/ | `franzoesisch-2/` (eine Datei `index.html`, Inhalte im Skript-Teil `TOPICS`) |
 | LF 8 Sport- und Fitnesskaufleute: Veranstaltungen organisieren (Word) | – | `lf8-veranstaltungen/` (Lernstrecke „Schlei-Fitness-Day“ mit 12 Stationen und Lösungsheft) |
 
 ## Dateien
