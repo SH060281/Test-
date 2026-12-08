@@ -1,0 +1,856 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Französisch üben – Runde 2</title>
+<meta name="description" content="Interaktive Übungen zu Mengenangaben, Verneinung mit de, Stellung und Angleichung des Adjektivs, beau/nouveau sowie vouloir und pouvoir – mit ausführlichen Erklärungen.">
+<meta name="theme-color" content="#0f5257">
+<style>
+  :root{
+    --blau:#0f5257; --blau2:#17767c; --hell:#f4f7fb; --rot:#d62839; --rot-hell:#fdecee;
+    --gruen:#1f8a4c; --gruen-hell:#e7f6ed; --gelb:#fff6d6; --gelb-rand:#e9c46a;
+    --text:#1b1f24; --grau:#5b6573; --rand:#d6dde6; --radius:14px;
+  }
+  *{box-sizing:border-box}
+  html{font-size:17px}
+  body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;color:var(--text);background:var(--hell);line-height:1.5}
+  header{background:var(--blau);color:#fff;padding:14px 18px;position:sticky;top:0;z-index:5;box-shadow:0 2px 6px rgba(0,0,0,.15)}
+  .kopf{max-width:860px;margin:0 auto;display:flex;align-items:center;gap:12px;justify-content:space-between}
+  .kopf h1{font-size:1.1rem;margin:0;font-weight:700}
+  .kopf h1 span{display:block;font-weight:400;font-size:.82rem;opacity:.85}
+  .flagge{display:inline-flex;width:30px;height:20px;border-radius:3px;overflow:hidden;flex:none;box-shadow:0 0 0 1px rgba(255,255,255,.4)}
+  .flagge i{flex:1}.flagge i:nth-child(1){background:#2a4bd7}.flagge i:nth-child(2){background:#fff}.flagge i:nth-child(3){background:#e63946}
+  .home-btn{background:rgba(255,255,255,.15);color:#fff;border:1px solid rgba(255,255,255,.35);border-radius:10px;padding:7px 12px;font-size:.9rem;cursor:pointer}
+  .home-btn:hover{background:rgba(255,255,255,.25)}
+  main{max-width:860px;margin:0 auto;padding:18px 14px 60px}
+  h2{color:var(--blau);margin:.4em 0 .5em;font-size:1.45rem}
+  h3{color:var(--blau);margin:1.1em 0 .4em;font-size:1.1rem}
+  .intro{background:#fff;border-radius:var(--radius);padding:16px 18px;border:1px solid var(--rand);margin-bottom:16px}
+  .karten{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px}
+  .karte{background:#fff;border:1px solid var(--rand);border-radius:var(--radius);padding:16px;cursor:pointer;text-align:left;font:inherit;color:inherit;display:flex;flex-direction:column;gap:6px;transition:transform .1s,box-shadow .1s}
+  .karte:hover,.karte:focus-visible{transform:translateY(-2px);box-shadow:0 6px 16px rgba(29,53,87,.12);outline:none;border-color:var(--blau2)}
+  .karte .ico{font-size:1.8rem}
+  .karte strong{font-size:1.05rem;color:var(--blau)}
+  .karte small{color:var(--grau)}
+  .karte .best{font-size:.85rem;color:var(--gruen);font-weight:600}
+  .karte.test{background:linear-gradient(135deg,#0f5257,#1b8a8f);color:#fff;border:none}
+  .karte.test strong,.karte.test small{color:#fff}
+  .box{background:#fff;border:1px solid var(--rand);border-radius:var(--radius);padding:16px 18px;margin:12px 0}
+  .merke{background:var(--gelb);border-left:5px solid var(--gelb-rand);border-radius:10px;padding:10px 14px;margin:10px 0}
+  .achtung{background:var(--rot-hell);border-left:5px solid var(--rot);border-radius:10px;padding:10px 14px;margin:10px 0}
+  table.lz{border-collapse:collapse;margin:8px 0;min-width:260px}
+  table.lz th,table.lz td{border-bottom:1px solid var(--rand);padding:6px 14px;text-align:left}
+  table.lz th{background:var(--hell);color:var(--blau)}
+  table.lz td:first-child{font-weight:600}
+  .tabs2{display:flex;flex-wrap:wrap;gap:18px}
+  .btn{display:inline-block;background:var(--blau);color:#fff;border:none;border-radius:11px;padding:11px 20px;font:inherit;font-weight:600;cursor:pointer;margin:4px 6px 4px 0}
+  .btn:hover{background:var(--blau2)}
+  .btn.zweit{background:#fff;color:var(--blau);border:2px solid var(--blau)}
+  .btn:disabled{opacity:.45;cursor:default}
+  details.mz{background:#fff;border:1px solid var(--rand);border-radius:var(--radius);padding:10px 16px;margin:12px 0}
+  details.mz summary{cursor:pointer;font-weight:700;color:var(--blau);font-size:1.05rem}
+  .leiste{display:flex;align-items:center;gap:10px;margin:6px 0 14px;font-size:.9rem;color:var(--grau)}
+  .balken{flex:1;height:10px;background:#dde4ee;border-radius:6px;overflow:hidden}
+  .balken div{height:100%;background:var(--gruen);transition:width .3s}
+  .frage{background:#fff;border:1px solid var(--rand);border-radius:var(--radius);padding:18px}
+  .frage .art{font-size:.8rem;text-transform:uppercase;letter-spacing:.05em;color:var(--grau);font-weight:700}
+  .frage .q{font-size:1.25rem;margin:6px 0 4px;font-weight:600}
+  .frage .sub{color:var(--grau);font-style:italic;margin-bottom:12px}
+  .knobel{display:inline-block;background:#6c3fb5;color:#fff;border-radius:6px;font-size:.75rem;padding:1px 7px;margin-left:6px;vertical-align:middle}
+  .opts{display:grid;gap:9px;margin-top:10px}
+  .opt{background:#fff;border:2px solid var(--rand);border-radius:11px;padding:11px 14px;text-align:left;font:inherit;font-size:1.05rem;cursor:pointer;color:var(--text)}
+  .opt:hover:not(:disabled){border-color:var(--blau2);background:#f7f9fc}
+  .opt:disabled{cursor:default}
+  .opt.richtig{border-color:var(--gruen);background:var(--gruen-hell)}
+  .opt.falsch{border-color:var(--rot);background:var(--rot-hell)}
+  .opt.check{display:flex;gap:10px;align-items:center}
+  .opt.check input{width:20px;height:20px}
+  .opt.gewaehlt{border-color:var(--blau2);background:#eaf0f8}
+  input.luecke{font:inherit;font-size:1.1rem;border:none;border-bottom:3px solid var(--blau2);background:#eef3fa;padding:2px 8px;width:9.5em;max-width:60vw;border-radius:6px 6px 0 0;text-align:center}
+  input.luecke:focus{outline:2px solid #8fb0dc}
+  input.luecke.richtig{border-color:var(--gruen);background:var(--gruen-hell)}
+  input.luecke.falsch{border-color:var(--rot);background:var(--rot-hell)}
+  table.grid{border-collapse:collapse;margin:8px 0}
+  table.grid td{padding:5px 10px;border-bottom:1px solid var(--rand)}
+  table.grid td:first-child{font-weight:600;min-width:90px}
+  .zone{min-height:54px;border:2px dashed var(--rand);border-radius:11px;padding:8px;display:flex;flex-wrap:wrap;gap:8px;margin:8px 0;align-items:center}
+  .zone.ziel{background:#f7f9fc}
+  .zone .leer{color:var(--grau);font-size:.9rem}
+  .tile{background:#fff;border:2px solid var(--blau2);color:var(--blau);border-radius:9px;padding:7px 14px;font:inherit;font-size:1.05rem;font-weight:600;cursor:pointer}
+  .tile:disabled{opacity:.9;cursor:default}
+  .fb{margin-top:16px;border-radius:12px;padding:14px 16px;animation:ein .25s ease}
+  @keyframes ein{from{opacity:0;transform:translateY(5px)}to{opacity:1}}
+  .fb.ok{background:var(--gruen-hell);border:2px solid var(--gruen)}
+  .fb.nein{background:#fff;border:2px solid var(--rot)}
+  .fb h4{margin:0 0 6px;font-size:1.1rem}
+  .fb.ok h4{color:var(--gruen)} .fb.nein h4{color:var(--rot)}
+  .fb .abschnitt{margin:10px 0 0;padding:9px 12px;border-radius:9px}
+  .fb .warum{background:var(--rot-hell)}
+  .fb .loesung{background:var(--gruen-hell)}
+  .fb .regel{background:#eaf0f8}
+  .fb .tipp{background:var(--gelb)}
+  .fb .abschnitt b.t{display:block;margin-bottom:3px}
+  .weiter{margin-top:14px}
+  .ergebnis{text-align:center}
+  .ergebnis .gross{font-size:3rem;font-weight:800;color:var(--blau);margin:6px 0}
+  .sterne{font-size:2rem;letter-spacing:4px}
+  ul.fehler{text-align:left;background:#fff;border:1px solid var(--rand);border-radius:12px;padding:12px 12px 12px 32px}
+  ul.fehler li{margin:6px 0}
+  footer{text-align:center;color:var(--grau);font-size:.8rem;padding:20px}
+  .mini{font-size:.85rem;color:var(--grau)}
+  @media (max-width:520px){html{font-size:16px}.frage .q{font-size:1.12rem}}
+</style>
+</head>
+<body>
+<header>
+  <div class="kopf">
+    <div style="display:flex;align-items:center;gap:10px">
+      <span class="flagge" aria-hidden="true"><i></i><i></i><i></i></span>
+      <h1>Französisch üben · Runde 2 <span>Mengen · Verneinung · Adjektive · vouloir &amp; pouvoir</span></h1>
+    </div>
+    <button class="home-btn" id="homeBtn" type="button">🏠 Start</button>
+  </div>
+</header>
+<main id="app"><noscript>Bitte JavaScript aktivieren, um die Übungen zu nutzen.</noscript></main>
+<footer>Übungsseite ohne Anmeldung · Es werden keine Daten gesendet · Dein Punktestand bleibt nur auf diesem Gerät gespeichert.</footer>
+
+<script>
+"use strict";
+/* =====================================================================
+   INHALTE
+   Fragetypen:
+   mc    : {t:"mc", q, sub, o:[[Text, richtig?, Erklärung-wenn-gewählt]], e}
+   in    : {t:"in", q (mit ___), sub, a:[richtige Antworten], w:{falsch:"Erklärung"}, e}
+   ord   : {t:"ord", q, sub, tiles:[richtige Reihenfolge], w, e}
+   multi : {t:"multi", q, o:[[Text, gehört dazu?, Erklärung]], e}
+   grid  : {t:"grid", q, rows:[[Person, Antwort, {falsch:"Erklärung"}]], e}
+   k:true markiert eine Knobelaufgabe.
+   ===================================================================== */
+
+const ARTIKEL_DE = "Nach einer Mengenangabe (beaucoup, peu, un peu, trop, assez) steht <b>kein Artikel</b> mehr, sondern nur <b>de</b>. Vor einem Vokal (a, e, i, o, u) oder stummen h wird daraus <b>d'</b>.";
+const VERN_DE = "Bei der Verneinung mit ne … pas werden <b>un, une, des, du, de la</b> zu <b>de</b> und <b>de l'</b> zu <b>d'</b>. Auf Deutsch entspricht „pas de“ unserem „kein / keine“.";
+const POS = "Die meisten Adjektive stehen im Französischen <b>hinter</b> dem Nomen (un chien noir). Nur ein paar kurze, häufige Adjektive stehen <b>davor</b>: <b>beau, nouveau, petit, grand, jeune, bon, mauvais</b>.";
+const ANG = "Das Adjektiv richtet sich nach dem Nomen: männlich Einzahl = Grundform, männlich Mehrzahl = <b>+s</b>, weiblich Einzahl = <b>+e</b>, weiblich Mehrzahl = <b>+es</b>. Endet die Grundform schon auf -e (rouge, jeune), kommt kein zweites e dazu.";
+const BN = "beau und nouveau sind <b>unregelmäßig</b>: beau – beaux – belle – belles und nouveau – nouveaux – nouvelle – nouvelles. Sie stehen <b>vor</b> dem Nomen.";
+const STIEFEL = "vouloir und pouvoir sind <b>Stiefelverben</b>: je, tu, il/elle/on und ils/elles haben den Stamm <b>veu-/peu-</b>. Nur nous und vous behalten den Stamm des Infinitivs: <b>voul-/pouv-</b>. Die Endungen sind -x, -x, -t, -ons, -ez, -ent.";
+
+const TOPICS = [
+/* ------------------------------------------------------------------ */
+{ id:"mengen", icon:"🧺", title:"Mengenangaben – Au marché", kurz:"Einkaufen auf dem Markt: beaucoup de, peu de, un peu de, trop de, assez de",
+  tipp:"Stell dir vor, die Mengenangabe „schluckt“ den Artikel: Es bleibt nur das kleine Wort <b>de</b> übrig. <i>du fromage</i> → <i>un peu <b>de</b> fromage</i>. <i>des oranges</i> → <i>beaucoup <b>d'</b>oranges</i> (d' vor Vokal).",
+  merk:`<p>Wir sind auf dem Markt in Lyon. Wer einkauft, sagt oft, <b>wie viel</b> er möchte. Dafür gibt es die Mengenangaben:</p>
+   <table class="lz"><tr><th>Französisch</th><th>Deutsch</th><th>Beispiel</th></tr>
+   <tr><td>beaucoup de</td><td>viel / viele</td><td>beaucoup de pommes</td></tr>
+   <tr><td>peu de</td><td>wenig / wenige</td><td>peu de sucre</td></tr>
+   <tr><td>un peu de</td><td>ein bisschen</td><td>un peu de fromage</td></tr>
+   <tr><td>trop de</td><td>zu viel / zu viele</td><td>trop de bonbons</td></tr>
+   <tr><td>assez de</td><td>genug</td><td>assez de pain</td></tr></table>
+   <div class="merke"><b>So funktioniert es:</b><br>1. Nach der Mengenangabe steht <b>nur de</b> – kein un, une, des, du, de la, le, la, les.<br>
+   2. Beginnt das Nomen mit einem Vokal (a, e, i, o, u) oder stummem h, wird <b>de → d'</b>: <i>beaucoup d'oranges, un peu d'eau</i>.<br>
+   3. Es ist egal, ob das Nomen Einzahl oder Mehrzahl ist: <i>trop de lait – trop de bonbons</i>.</div>`,
+  qs:[
+  {t:"mc", q:"Je voudrais un peu ___ fromage, s'il vous plaît.", sub:"Ich hätte gern ein bisschen Käse, bitte.", o:[
+    ["de",true,""],
+    ["du",false,"Ohne Mengenangabe würdest du sagen: <i>Je voudrais <b>du</b> fromage.</i> Aber hier steht <b>un peu</b> davor. Die Mengenangabe sagt schon, wie viel – der Teilungsartikel <b>du</b> fällt weg, es bleibt nur <b>de</b>."],
+    ["des",false,"<b>des</b> ist ein Plural-Artikel. Nach Mengenangaben steht nie des – und Käse ist hier ohnehin Einzahl. Richtig: <i>un peu de fromage</i>."],
+    ["d'",false,"<b>d'</b> nimmst du nur vor einem Vokal oder stummen h. <i>fromage</i> beginnt mit <b>f</b> → <b>de</b>."]],
+   e:ARTIKEL_DE},
+  {t:"mc", q:"Madame Dupont achète beaucoup ___ oranges.", sub:"Frau Dupont kauft viele Orangen.", o:[
+    ["d'",true,""],
+    ["de",false,"Die Regel stimmt – nach <b>beaucoup</b> steht de. Aber <i>oranges</i> beginnt mit dem Vokal <b>o</b>. Dann wird <b>de</b> zu <b>d'</b> verkürzt: <i>beaucoup d'oranges</i>."],
+    ["des",false,"Weil <i>oranges</i> Plural ist, denken viele an <b>des</b>. Aber nach einer Mengenangabe fällt der Artikel weg – auch im Plural. Es bleibt <b>de</b>, vor Vokal <b>d'</b>."],
+    ["les",false,"<b>les</b> ist der bestimmte Artikel. Nach <b>beaucoup</b> steht kein Artikel, nur <b>de/d'</b>."]],
+   e:ARTIKEL_DE},
+  {t:"mc", q:"Il y a trop ___ monde au marché aujourd'hui.", sub:"Heute sind zu viele Leute auf dem Markt.", o:[
+    ["de",true,""],
+    ["du",false,"<i>du monde</i> (Leute) ist richtig, wenn <b>keine</b> Mengenangabe davorsteht: <i>Il y a du monde.</i> Nach <b>trop</b> wird daraus <b>de</b>: <i>trop de monde</i>."],
+    ["d'",false,"<i>monde</i> beginnt mit dem Konsonanten <b>m</b> → <b>de</b>."],
+    ["le",false,"Nach <b>trop</b> steht kein Artikel – nur <b>de</b>."]],
+   e:ARTIKEL_DE},
+  {t:"match", q:"Ordne jeder Mengenangabe die deutsche Bedeutung zu.", pairs:[
+    ["beaucoup de","viel"],["peu de","wenig"],["un peu de","ein bisschen"],["trop de","zu viel"],["assez de","genug"]],
+   w:{"peu de":"<b>peu de</b> (ohne un) = <b>wenig</b>. Eselsbrücke: <b>un</b> peu = <b>ein</b> bisschen.",
+      "un peu de":"<b>un peu de</b> = <b>ein</b> bisschen – das „un“ entspricht dem „ein“.",
+      "trop de":"<b>trop de</b> = <b>zu viel</b>. Eselsbrücke: „Trop! – Stopp!“",
+      "beaucoup de":"<b>beaucoup de</b> = viel. „beaucoup“ ist das Wort für „sehr viel“.",
+      "assez de":"<b>assez de</b> = genug. Man hört es in „Ça suffit, assez !“ (Genug jetzt!)."},
+   e:"beaucoup de = viel · peu de = wenig · un peu de = ein bisschen · trop de = zu viel · assez de = genug."},
+  {t:"mc", q:"Wie sagt man: „Wir haben wenig Geld.“?", o:[
+    ["Nous avons peu d'argent.",true,""],
+    ["Nous avons peu de argent.",false,"Fast! <i>argent</i> beginnt mit einem Vokal (a). Dann wird <b>de</b> zu <b>d'</b>: <i>peu d'argent</i>."],
+    ["Nous avons un peu d'argent.",false,"<b>un peu de</b> heißt „ein bisschen“ – das klingt positiv. „wenig“ (eher negativ) heißt <b>peu de</b> ohne un."],
+    ["Nous avons peu de l'argent.",false,"Nach <b>peu</b> fällt der Teilungsartikel <i>de l'</i> weg. Es bleibt nur <b>d'</b>: <i>peu d'argent</i>."]],
+   e:ARTIKEL_DE},
+  {t:"in", q:"Tu as assez ___ œufs pour le gâteau ?", sub:"Hast du genug Eier für den Kuchen?", a:["d'"], w:{
+    "de":"<i>œufs</i> beginnt mit dem Vokal-Laut <b>œ</b> (wie ö). Vor Vokal wird de zu <b>d'</b>: <i>assez d'œufs</i>.",
+    "des":"Nach <b>assez</b> steht nie des. Vor Vokal: <b>d'</b>.",
+    "d":"Fast – der Apostroph fehlt: <b>d'</b>."}, e:ARTIKEL_DE},
+  {t:"in", q:"Mon père boit trop ___ café.", sub:"Mein Vater trinkt zu viel Kaffee.", a:["de"], w:{
+    "du":"Ohne Mengenangabe: <i>du café</i>. Nach <b>trop</b> bleibt nur <b>de</b>.",
+    "d'":"<i>café</i> beginnt mit <b>c</b> → <b>de</b>."}, e:ARTIKEL_DE},
+  {t:"in", q:"Nous achetons un peu ___ jambon.", sub:"Wir kaufen ein bisschen Schinken.", a:["de"], w:{
+    "du":"Nach <b>un peu</b> fällt <b>du</b> weg – es bleibt <b>de</b>.",
+    "d'":"<i>jambon</i> beginnt mit dem Konsonanten <b>j</b> → <b>de</b>."}, e:ARTIKEL_DE},
+  {t:"in", q:"Elle a beaucoup ___ idées.", sub:"Sie hat viele Ideen.", a:["d'"], w:{
+    "de":"<i>idées</i> beginnt mit dem Vokal <b>i</b> → <b>d'</b>.",
+    "des":"Nach <b>beaucoup</b> steht nie des – auch im Plural nicht. Vor Vokal: <b>d'</b>.",
+    "d":"Der Apostroph fehlt: <b>d'</b>."}, e:ARTIKEL_DE},
+  {t:"err", q:"Klicke auf das Wort, das falsch ist.", s:["Paul","mange","beaucoup","des","frites."], x:3,
+   korr:"Paul mange beaucoup <b>de</b> frites.", w:"Nach <b>beaucoup</b> fällt der Artikel <b>des</b> weg – es bleibt nur <b>de</b>. Dass es mehrere Pommes sind, zeigt das -s an <i>frites</i>.", e:ARTIKEL_DE},
+  {t:"err", q:"Klicke auf das Wort, das falsch ist.", s:["Je","voudrais","un","peu","de","eau."], x:4,
+   korr:"Je voudrais un peu <b>d'</b>eau.", w:"<i>eau</i> beginnt mit einem Vokal. Deshalb wird <b>de</b> zu <b>d'</b> verkürzt: <i>un peu d'eau</i>.", e:ARTIKEL_DE},
+  {t:"mc", q:"Welcher Satz bedeutet „Ich habe genug Hausaufgaben!“?", o:[
+    ["J'ai assez de devoirs !",true,""],
+    ["J'ai trop de devoirs !",false,"<b>trop de</b> heißt „<b>zu viele</b>“. „genug“ heißt <b>assez de</b>."],
+    ["J'ai assez des devoirs !",false,"Nach <b>assez</b> steht nicht des, sondern nur <b>de</b>: <i>assez de devoirs</i>."],
+    ["J'ai peu de devoirs !",false,"<b>peu de</b> heißt „<b>wenig</b>“. „genug“ heißt <b>assez de</b>."]],
+   e:ARTIKEL_DE},
+  {t:"multi", q:"Welche Ausdrücke sind <b>richtig</b>? (Klicke alle richtigen an.)", o:[
+    ["beaucoup de lait",true,"<i>beaucoup de lait</i> – Mengenangabe + de + Nomen. Richtig!"],
+    ["un peu d'eau",true,"<i>un peu d'eau</i> – de wird vor dem Vokal zu d'. Richtig!"],
+    ["trop de bonbons",true,"<i>trop de bonbons</i> – auch im Plural nur de. Richtig!"],
+    ["assez de temps",true,"<i>assez de temps</i> – richtig!"],
+    ["peu du sucre",false,"Nach <b>peu</b> fällt <b>du</b> weg: richtig wäre <i>peu de sucre</i>."],
+    ["beaucoup des amis",false,"Nach <b>beaucoup</b> kein des – und vor Vokal d': <i>beaucoup d'amis</i>."],
+    ["trop de oranges",false,"<i>oranges</i> beginnt mit Vokal → <i>trop d'oranges</i>."],
+    ["assez pain",false,"Das <b>de</b> fehlt: <i>assez de pain</i>."]],
+   e:ARTIKEL_DE}
+  ]},
+/* ------------------------------------------------------------------ */
+{ id:"vern", icon:"🚫", title:"Verneinung – Le frigo est vide", kurz:"Der Kühlschrank ist leer: pas de, pas d'",
+  tipp:"Im Deutschen sagst du „<b>kein</b> Brot“, nicht „nicht ein Brot“. Im Französischen ist <b>pas de</b> dieses „kein“: <i>Il n'y a pas <b>de</b> pain.</i> = Es gibt <b>kein</b> Brot.",
+  merk:`<p>Lucas öffnet den Kühlschrank – er ist fast leer! <i>Il n'y a pas de lait, pas de beurre, pas d'œufs …</i></p>
+   <table class="lz"><tr><th>bejaht</th><th>verneint</th><th>Beispiel</th></tr>
+   <tr><td>un</td><td>→ de</td><td>Je n'ai pas <b>de</b> vélo.</td></tr>
+   <tr><td>une</td><td>→ de</td><td>Je n'ai pas <b>de</b> gomme.</td></tr>
+   <tr><td>des</td><td>→ de</td><td>Il n'y a pas <b>de</b> tomates.</td></tr>
+   <tr><td>du</td><td>→ de</td><td>Il n'y a pas <b>de</b> beurre.</td></tr>
+   <tr><td>de la</td><td>→ de</td><td>Il n'y a pas <b>de</b> confiture.</td></tr>
+   <tr><td>de l'</td><td>→ d'</td><td>Il n'y a pas <b>d'</b>eau.</td></tr></table>
+   <div class="merke"><b>So funktioniert es:</b> ne … pas umschließt das Verb: <i>Je <b>n'</b>ai <b>pas</b></i>. Danach folgt <b>de</b> (vor Vokal <b>d'</b>) und das Nomen.</div>
+   <div class="achtung"><b>Ausnahme – deshalb „normalerweise“:</b> Der <b>bestimmte</b> Artikel (le, la, l', les) bleibt: <i>Je déteste les maths. → Je ne déteste pas <b>les</b> maths.</i></div>`,
+  qs:[
+  {t:"mc", q:"Il y a du beurre ? – Non, il n'y a pas ___ beurre.", sub:"Gibt es Butter? – Nein, es gibt keine Butter.", o:[
+    ["de",true,""],
+    ["du",false,"In der Frage steht <b>du</b> beurre. In der verneinten Antwort wird <b>du</b> zu <b>de</b>: <i>pas de beurre</i> = keine Butter."],
+    ["le",false,"In der Frage steht der Teilungsartikel <b>du</b>, nicht le. Und <b>du</b> wird bei der Verneinung zu <b>de</b>."],
+    ["d'",false,"<i>beurre</i> beginnt mit <b>b</b> → <b>de</b>, nicht d'."]],
+   e:VERN_DE},
+  {t:"mc", q:"Tu as une gomme ? – Non, je n'ai pas ___ gomme.", sub:"Hast du einen Radiergummi? – Nein, ich habe keinen.", o:[
+    ["de",true,""],
+    ["une",false,"<b>une</b> wird in der Verneinung zu <b>de</b>. „pas une gomme“ wäre wie „nicht einen Radiergummi“ – Französisch sagt <i>pas de gomme</i> = keinen Radiergummi."],
+    ["la",false,"In der Frage steht <b>une</b>, nicht la. <b>une</b> → <b>de</b>."],
+    ["d'",false,"<i>gomme</i> beginnt mit <b>g</b> → <b>de</b>."]],
+   e:VERN_DE},
+  {t:"in", q:"Il y a des tomates ? – Non, il n'y a pas ___ tomates.", sub:"Gibt es Tomaten? – Nein, es gibt keine Tomaten.", a:["de"], w:{
+    "des":"Häufiger Fehler! Auch <b>des</b> wird in der Verneinung zu <b>de</b>. Den Plural erkennt man am -s von <i>tomates</i>.",
+    "d'":"<i>tomates</i> beginnt mit <b>t</b> → <b>de</b>.",
+    "les":"In der Frage steht <b>des</b>, nicht les. <b>des</b> → <b>de</b>."}, e:VERN_DE},
+  {t:"in", q:"Vous avez de l'argent ? – Non, nous n'avons pas ___ argent.", sub:"Habt ihr Geld? – Nein, wir haben kein Geld.", a:["d'"], w:{
+    "de l'":"<b>de l'</b> wird in der Verneinung zu <b>d'</b>: das l' fällt weg.",
+    "de":"Fast! <i>argent</i> beginnt mit Vokal → <b>d'</b>.",
+    "d":"Der Apostroph fehlt: <b>d'</b>."}, e:VERN_DE},
+  {t:"in", q:"Il y a de la confiture ? – Non, il n'y a pas ___ confiture.", sub:"Gibt es Marmelade? – Nein, es gibt keine.", a:["de"], w:{
+    "de la":"Bei der Verneinung fällt das <b>la</b> weg – es bleibt nur <b>de</b>.",
+    "la":"Nicht das la bleibt, sondern das <b>de</b>.",
+    "d'":"<i>confiture</i> beginnt mit <b>c</b> → <b>de</b>."}, e:VERN_DE},
+  {t:"in", q:"Ils ont des animaux ? – Non, ils n'ont pas ___ animaux.", sub:"Haben sie Tiere? – Nein, sie haben keine Tiere.", a:["d'"], w:{
+    "de":"<b>des</b> wird zu de – und weil <i>animaux</i> mit Vokal beginnt, zu <b>d'</b>.",
+    "des":"<b>des</b> wird in der Verneinung zu <b>de</b>, vor Vokal zu <b>d'</b>.",
+    "d":"Der Apostroph fehlt: <b>d'</b>."}, e:VERN_DE},
+  {t:"in", q:"Tu as un portable ? – Non, je n'ai pas ___ portable.", sub:"Hast du ein Handy? – Nein, ich habe keins.", a:["de"], w:{
+    "un":"<b>un</b> wird in der Verneinung zu <b>de</b>.",
+    "d'":"<i>portable</i> beginnt mit <b>p</b> → <b>de</b>."}, e:VERN_DE},
+  {t:"err", q:"Klicke auf das Wort, das falsch ist.", s:["Je","n'ai","pas","un","vélo."], x:3,
+   korr:"Je n'ai pas <b>de</b> vélo.", w:"In der Verneinung wird <b>un</b> zu <b>de</b>: <i>pas de vélo</i> = kein Fahrrad.", e:VERN_DE},
+  {t:"err", q:"Klicke auf das Wort, das falsch ist.", s:["Il","n'y","a","pas","de l'","eau."], x:4,
+   korr:"Il n'y a pas <b>d'</b>eau.", w:"<b>de l'</b> wird in der Verneinung zu <b>d'</b>: <i>pas d'eau</i> = kein Wasser.", e:VERN_DE},
+  {t:"match", q:"Ordne jedem Satz die richtige Verneinung zu.", pairs:[
+    ["J'ai un frère.","Je n'ai pas de frère."],
+    ["Il y a du lait.","Il n'y a pas de lait."],
+    ["Elle a des amis.","Elle n'a pas d'amis."],
+    ["Tu bois de l'eau.","Tu ne bois pas d'eau."],
+    ["Je déteste les maths.","Je ne déteste pas les maths."]],
+   w:{"Je déteste les maths.":"Hier steht der <b>bestimmte</b> Artikel <b>les</b>. Er bleibt in der Verneinung stehen – das ist die Ausnahme!",
+      "Elle a des amis.":"<b>des</b> → de, und vor dem Vokal von <i>amis</i> → <b>d'</b>.",
+      "Tu bois de l'eau.":"<b>de l'</b> → <b>d'</b>."},
+   e:VERN_DE+" Bestimmte Artikel (le, la, l', les) bleiben erhalten."},
+  {t:"mc", q:"Nous mangeons de la viande. – Wie lautet die Verneinung?", o:[
+    ["Nous ne mangeons pas de viande.",true,""],
+    ["Nous ne mangeons pas de la viande.",false,"<b>de la</b> wird in der Verneinung zu <b>de</b> – das la fällt weg."],
+    ["Nous mangeons pas de viande.",false,"Das <b>ne</b> fehlt! Die Verneinung hat zwei Teile: <b>ne</b> vor dem Verb, <b>pas</b> danach."],
+    ["Nous ne mangeons de viande pas.",false,"<b>pas</b> steht direkt hinter dem Verb, erst danach kommt <b>de</b> + Nomen."]],
+   e:VERN_DE},
+  {t:"mc", q:"Wie sagt man: „Es gibt keinen Supermarkt.“?", o:[
+    ["Il n'y a pas de supermarché.",true,""],
+    ["Il n'y a pas un supermarché.",false,"In der Verneinung wird <b>un</b> zu <b>de</b>."],
+    ["Il y a pas de supermarché.",false,"Das <b>ne</b> (hier n') fehlt: <i>Il <b>n'</b>y a pas</i>."],
+    ["Il n'y a pas supermarché.",false,"Das <b>de</b> darf nicht fehlen: <i>pas <b>de</b> supermarché</i>."]],
+   e:VERN_DE},
+  {t:"mc", k:true, q:"Elle adore les chats. → Elle n'adore pas ___ chats.", sub:"Sie liebt Katzen nicht über alles.", o:[
+    ["les",true,""],
+    ["de",false,"Das ist die Ausnahme! Die Regel „Artikel → de“ gilt nur für un, une, des, du, de la, de l'. <b>les</b> ist ein <b>bestimmter</b> Artikel – er bleibt stehen. Nach <i>aimer, adorer, détester</i> steht meist der bestimmte Artikel."],
+    ["des",false,"Im Ausgangssatz steht <b>les</b> (bestimmter Artikel). Der bleibt einfach stehen."],
+    ["d'",false,"<i>chats</i> beginnt mit einem Konsonanten – und der bestimmte Artikel <b>les</b> bleibt."]],
+   e:"Nur un, une, des, du, de la, de l' werden zu de/d'. Bestimmte Artikel (le, la, l', les) bleiben."}
+  ]},
+/* ------------------------------------------------------------------ */
+{ id:"pos", icon:"📍", title:"Stellung des Adjektivs – Ma ville", kurz:"Meine Stadt beschreiben: un parc vert, une petite ville",
+  tipp:"Die 7 „Vorne-Steher“: <b>beau, nouveau, petit, grand, jeune, bon, mauvais</b>. Alles andere – <b>Farben</b>, <b>Nationalitäten</b> (français, allemand) und längere Adjektive (intéressant, moderne) – kommt <b>hinter</b> das Nomen.",
+  merk:`<p>Emma beschreibt ihre Stadt: <i>J'habite dans une <b>petite</b> ville. Il y a un parc <b>vert</b> et un <b>bon</b> restaurant.</i></p>
+   <p><b>Grundregel:</b> Im Französischen steht das Adjektiv <b>meistens hinter dem Nomen</b> – anders als im Deutschen!</p>
+   <p><i>une rue calme</i> – eine ruhige Straße · <i>un film français</i> – ein französischer Film</p>
+   <p><b>Ausnahmen</b> – diese Adjektive stehen <b>vor</b> dem Nomen:</p>
+   <table class="lz"><tr><th>Französisch</th><th>Deutsch</th><th>Beispiel</th></tr>
+   <tr><td>beau</td><td>schön</td><td>un beau jardin</td></tr><tr><td>nouveau</td><td>neu</td><td>une nouvelle école</td></tr>
+   <tr><td>petit</td><td>klein</td><td>une petite ville</td></tr><tr><td>grand</td><td>groß</td><td>une grande place</td></tr>
+   <tr><td>jeune</td><td>jung</td><td>un jeune homme</td></tr><tr><td>bon</td><td>gut</td><td>un bon restaurant</td></tr>
+   <tr><td>mauvais</td><td>schlecht</td><td>un mauvais hôtel</td></tr></table>
+   <div class="merke"><b>Merke:</b> Die meisten Adjektive stehen hinter dem Nomen, ein paar stehen aber auch davor.</div>`,
+  qs:[
+  {t:"ord", q:"Bilde: „eine kleine Stadt“", tiles:["une","petite","ville"],
+   w:"<b>petit/petite</b> gehört zu den 7 Ausnahmen und steht <b>vor</b> dem Nomen: Artikel – Adjektiv – Nomen.", e:POS},
+  {t:"ord", q:"Bilde: „ein grüner Park“", tiles:["un","parc","vert"],
+   w:"<b>vert</b> ist eine Farbe. Farben stehen <b>hinter</b> dem Nomen: Artikel – Nomen – Adjektiv.", e:POS},
+  {t:"ord", q:"Bilde: „ein gutes Restaurant“", tiles:["un","bon","restaurant"],
+   w:"<b>bon</b> gehört zu den 7 Ausnahmen und steht <b>vor</b> dem Nomen.", e:POS},
+  {t:"ord", q:"Bilde: „eine moderne Schule“", tiles:["une","école","moderne"],
+   w:"<b>moderne</b> gehört nicht zu den Ausnahmen – es steht <b>hinter</b> dem Nomen.", e:POS},
+  {t:"ord", q:"Bilde: „ein großer Platz“ (la place)", tiles:["une","grande","place"],
+   w:"<b>grand/grande</b> gehört zu den Ausnahmen und steht <b>vor</b> dem Nomen. (place ist weiblich → grande.)", e:POS},
+  {t:"ord", q:"Bilde: „eine ruhige Straße“", tiles:["une","rue","calme"],
+   w:"<b>calme</b> gehört nicht zu den Ausnahmen – es steht <b>hinter</b> dem Nomen.", e:POS},
+  {t:"mc", q:"Wie sagt man „ein schöner Garten“?", o:[
+    ["un beau jardin",true,""],
+    ["un jardin beau",false,"Normalerweise stünde das Adjektiv hinten – aber <b>beau</b> ist eine der 7 Ausnahmen und steht <b>vor</b> dem Nomen."]],
+   e:POS},
+  {t:"mc", q:"Wie sagt man „ein französischer Film“?", o:[
+    ["un film français",true,""],
+    ["un français film",false,"Nationalitäten (français, allemand, anglais …) stehen immer <b>hinter</b> dem Nomen – wie die meisten Adjektive."]],
+   e:POS},
+  {t:"err", q:"Klicke auf das Wort, das an der falschen Stelle steht.", s:["J'habite","dans","une","maison","petite."], x:4,
+   korr:"J'habite dans une <b>petite</b> maison.", w:"<b>petite</b> gehört zu den Ausnahmen und muss <b>vor</b> dem Nomen stehen.", e:POS},
+  {t:"err", q:"Klicke auf das Wort, das an der falschen Stelle steht.", s:["Il","a","un","noir","chat."], x:3,
+   korr:"Il a un chat <b>noir</b>.", w:"<b>noir</b> ist eine Farbe und steht deshalb <b>hinter</b> dem Nomen.", e:POS},
+  {t:"multi", q:"Welche Adjektive stehen <b>hinter</b> dem Nomen? (Klicke alle richtigen an.)", o:[
+    ["blanc",true,"<b>blanc</b> ist eine Farbe → hinter dem Nomen: un chat blanc."],
+    ["français",true,"<b>français</b> ist eine Nationalität → hinter dem Nomen: un film français."],
+    ["intéressant",true,"<b>intéressant</b> → hinter dem Nomen: un livre intéressant."],
+    ["rapide",true,"<b>rapide</b> → hinter dem Nomen: une voiture rapide."],
+    ["grand",false,"<b>grand</b> ist eine Ausnahme und steht <b>vor</b> dem Nomen: un grand parc."],
+    ["bon",false,"<b>bon</b> ist eine Ausnahme und steht <b>vor</b> dem Nomen: un bon gâteau."],
+    ["jeune",false,"<b>jeune</b> ist eine Ausnahme und steht <b>vor</b> dem Nomen: une jeune femme."]],
+   e:POS},
+  {t:"mc", q:"Welcher Satz ist richtig?", sub:"Das ist eine große Stadt mit einem interessanten Museum.", o:[
+    ["C'est une grande ville avec un musée intéressant.",true,""],
+    ["C'est une ville grande avec un musée intéressant.",false,"<b>grande</b> ist eine Ausnahme und steht <b>vor</b> dem Nomen: <i>une grande ville</i>."],
+    ["C'est une grande ville avec un intéressant musée.",false,"<b>intéressant</b> ist keine Ausnahme und steht <b>hinter</b> dem Nomen: <i>un musée intéressant</i>."],
+    ["C'est une ville grande avec un intéressant musée.",false,"Genau verkehrt herum: <b>grande</b> gehört davor, <b>intéressant</b> dahinter."]],
+   e:POS}
+  ]},
+/* ------------------------------------------------------------------ */
+{ id:"ang", icon:"👕", title:"Angleichung – Les vêtements", kurz:"Kleidung & Tiere beschreiben: vert – verts – verte – vertes",
+  tipp:"Zwei Fragen an das Nomen: <b>1. weiblich?</b> → +e. <b>2. Mehrzahl?</b> → +s. Beides → <b>+es</b>. Achtung bei Wörtern, die im Deutschen ein anderes Geschlecht haben: <i>la souris</i> (die Maus) – aber <i>le pantalon</i> (die Hose!).",
+  merk:`<p>Chloé packt ihren Koffer: <i>une jupe vert<b>e</b>, des pantalons noir<b>s</b>, des chaussettes gris<b>es</b> …</i></p>
+   <p>Das Adjektiv muss <b>immer</b> zum Nomen passen – nach <b>Geschlecht</b> (männlich/weiblich) und <b>Anzahl</b> (Einzahl/Mehrzahl).</p>
+   <table class="lz"><tr><th>Form</th><th>Regel</th><th>Beispiel</th></tr>
+   <tr><td>männlich Einzahl</td><td>Grundform</td><td>un sac vert</td></tr>
+   <tr><td>männlich Mehrzahl</td><td>+ s</td><td>des sacs vert<b>s</b></td></tr>
+   <tr><td>weiblich Einzahl</td><td>+ e</td><td>une jupe vert<b>e</b></td></tr>
+   <tr><td>weiblich Mehrzahl</td><td>+ es</td><td>des jupes vert<b>es</b></td></tr></table>
+   <div class="merke"><b>Sonderfälle:</b><br>• Endet das Adjektiv schon auf <b>-e</b> (jaune, rouge, calme), kommt kein zweites e dazu: <i>une robe jaune</i>.<br>
+   • Endet es schon auf <b>-s</b> (gris), kommt im männlichen Plural kein zweites s dazu: <i>des pulls gris</i>.<br>
+   • Gemischte Gruppe (männlich + weiblich) → männlich Mehrzahl.</div>
+   <div class="achtung"><b>Achtung:</b> beau und nouveau sind unregelmäßig (eigene Einheit).</div>`,
+  qs:[
+  {t:"in", q:"une jupe ___ (vert)", sub:"ein grüner Rock", a:["verte"], w:{
+    "vert":"Im Deutschen ist es „der Rock“, auf Französisch aber <b>la jupe</b> – weiblich! → <b>+e</b>: verte.",
+    "vertes":"Es ist nur <b>eine</b> jupe → kein -s."}, e:ANG},
+  {t:"in", q:"des pantalons ___ (noir)", sub:"schwarze Hosen", a:["noirs"], w:{
+    "noires":"Im Deutschen „die Hose“ – auf Französisch aber <b>le pantalon</b>, männlich! Männlich Mehrzahl → nur <b>+s</b>.",
+    "noir":"Mehrzahl (des pantalon<b>s</b>) → <b>+s</b>.",
+    "noire":"<i>pantalon</i> ist männlich und Mehrzahl → noirs."}, e:ANG},
+  {t:"in", q:"des chaussettes ___ (gris)", sub:"graue Socken", a:["grises"], w:{
+    "gris":"<i>chaussette</i> ist <b>weiblich</b> (la chaussette) → das <b>e</b> fehlt: grises.",
+    "grise":"Mehrere Socken → <b>+es</b>: grises.",
+    "griss":"<i>chaussette</i> ist weiblich → <b>+es</b>: grises."}, e:ANG},
+  {t:"in", q:"Ma sœur est ___ . (petit)", sub:"Meine Schwester ist klein.", a:["petite"], w:{
+    "petit":"<i>sœur</i> ist weiblich → <b>+e</b>: petite.",
+    "petites":"Nur <b>eine</b> Schwester → kein -s."}, e:ANG},
+  {t:"in", q:"Mes chats sont ___ . (intelligent)", sub:"Meine Katzen sind intelligent.", a:["intelligents"], w:{
+    "intelligentes":"<i>chat</i> ist <b>männlich</b> (le chat) – auch wenn es im Deutschen „die Katze“ heißt. Männlich Mehrzahl → nur <b>+s</b>.",
+    "intelligent":"Mehrzahl (mes chat<b>s</b>) → <b>+s</b>."}, e:ANG},
+  {t:"mc", q:"Les souris sont ___ . (petit)", sub:"Die Mäuse sind klein.", o:[
+    ["petites",true,""],
+    ["petits",false,"Mehrzahl hast du erkannt! Aber <i>souris</i> ist <b>weiblich</b> (la souris) → <b>+es</b>: petites."],
+    ["petite",false,"Es sind mehrere Mäuse (<b>les</b> souris, <b>sont</b>) → Mehrzahl → <b>+es</b>. Bei <i>souris</i> sieht man den Plural nicht am Nomen, aber an les und sont!"],
+    ["petit",false,"weiblich (la souris) + Mehrzahl → <b>+es</b>: petites."]],
+   e:ANG},
+  {t:"mc", q:"un pull ___ (jaune)", sub:"ein gelber Pullover", o:[
+    ["jaune",true,""],
+    ["jaunee",false,"<b>jaune</b> endet schon auf -e. Es kommt kein zweites e dazu – und <i>pull</i> ist ohnehin männlich."],
+    ["jaunes",false,"Nur <b>un</b> pull → Einzahl → kein -s."],
+    ["jauné",false,"Hier gehört kein Akzent hin. Männlich Einzahl = Grundform: jaune."]],
+   e:ANG},
+  {t:"grid", q:"Fülle die Tabelle für <b>grand</b> aus.", rows:[
+    ["männlich Einzahl","grand",{}],
+    ["männlich Mehrzahl","grands",{"grandes":"Männlich → kein e, nur <b>+s</b>."}],
+    ["weiblich Einzahl","grande",{"grand":"Weiblich → <b>+e</b>."}],
+    ["weiblich Mehrzahl","grandes",{"grands":"Weiblich → das <b>e</b> fehlt.","grande":"Mehrzahl → <b>+s</b> dazu."}]], e:ANG},
+  {t:"grid", q:"Fülle die Tabelle für <b>intelligent</b> aus.", rows:[
+    ["männlich Einzahl","intelligent",{}],
+    ["männlich Mehrzahl","intelligents",{"intelligentes":"Männlich → nur <b>+s</b>."}],
+    ["weiblich Einzahl","intelligente",{"intelligent":"Weiblich → <b>+e</b>."}],
+    ["weiblich Mehrzahl","intelligentes",{"intelligents":"Weiblich → das <b>e</b> fehlt."}]], e:ANG},
+  {t:"err", q:"Klicke auf das Wort, das falsch ist.", s:["Ma","copine","est","très","grand."], x:4,
+   korr:"Ma copine est très <b>grande</b>.", w:"<i>copine</i> ist weiblich (die Freundin) → <b>+e</b>: grande.", e:ANG},
+  {t:"err", q:"Klicke auf das Wort, das falsch ist.", s:["Les","garçons","sont","fatiguées."], x:3,
+   korr:"Les garçons sont <b>fatigués</b>.", w:"<i>garçons</i> ist männlich → kein e. Männlich Mehrzahl → nur <b>+s</b>: fatigués.", e:ANG},
+  {t:"match", q:"Welche Form von <b>vert</b> passt zu welchem Nomen?", pairs:[
+    ["un sac","vert"],["des stylos","verts"],["une robe","verte"],["des jupes","vertes"]],
+   w:{"un sac":"männlich Einzahl → Grundform.","des stylos":"männlich Mehrzahl → +s.","une robe":"weiblich Einzahl → +e.","des jupes":"weiblich Mehrzahl → +es."},
+   e:ANG},
+  {t:"mc", k:true, q:"Mon frère et ma sœur sont ___ . (grand)", sub:"Mein Bruder und meine Schwester sind groß.", o:[
+    ["grands",true,""],
+    ["grandes",false,"<i>ma sœur</i> ist weiblich – aber <i>mon frère</i> ist männlich. Bei einer gemischten Gruppe nimmt man die <b>männliche Mehrzahl</b>: grands."],
+    ["grande",false,"Zwei Personen → Mehrzahl. Gemischt → männlich: grands."],
+    ["grand",false,"Zwei Personen → Mehrzahl → <b>+s</b>: grands."]],
+   e:ANG+" Gemischte Gruppe → männliche Mehrzahl."},
+  {t:"in", q:"La table est ___ . (rond)", sub:"Der Tisch ist rund.", a:["ronde"], w:{
+    "rond":"„der Tisch“ – aber auf Französisch <b>la table</b>, weiblich! → <b>+e</b>: ronde.",
+    "rondes":"Nur <b>eine</b> table → kein -s."}, e:ANG}
+  ]},
+/* ------------------------------------------------------------------ */
+{ id:"bn", icon:"🏫", title:"beau & nouveau – La nouvelle école", kurz:"Die neue Schule: beau – beaux – belle – belles",
+  tipp:"Die weiblichen Formen haben ein <b>Doppel-l</b>: be<b>ll</b>e, nouve<b>ll</b>e. Männlich Mehrzahl endet auf <b>-x</b> wie alle Wörter auf -eau: le tableau → les tableau<b>x</b>, beau → beau<b>x</b>.",
+  merk:`<p>Die Schule hat umgebaut! <i>Il y a une <b>nouvelle</b> cantine, de <b>nouveaux</b> ordinateurs et une <b>belle</b> cour.</i></p>
+   <div class="tabs2"><div><h3>beau (schön)</h3><table class="lz"><tr><th>Form</th><th></th></tr>
+   <tr><td>männlich Einzahl</td><td>beau</td></tr><tr><td>männlich Mehrzahl</td><td>beaux</td></tr>
+   <tr><td>weiblich Einzahl</td><td>belle</td></tr><tr><td>weiblich Mehrzahl</td><td>belles</td></tr></table></div>
+   <div><h3>nouveau (neu)</h3><table class="lz"><tr><th>Form</th><th></th></tr>
+   <tr><td>männlich Einzahl</td><td>nouveau</td></tr><tr><td>männlich Mehrzahl</td><td>nouveaux</td></tr>
+   <tr><td>weiblich Einzahl</td><td>nouvelle</td></tr><tr><td>weiblich Mehrzahl</td><td>nouvelles</td></tr></table></div></div>
+   <div class="merke"><b>Merke:</b> beau und nouveau folgen <b>nicht</b> der normalen Regel (+e, +s). Sie stehen <b>vor</b> dem Nomen.</div>
+   <p class="mini">Extra-Wissen: Vor einem männlichen Nomen mit Vokal am Anfang sagt man <i>bel</i> bzw. <i>nouvel</i> (un nouvel élève). Das kommt in diesen Übungen nicht vor.</p>`,
+  qs:[
+  {t:"mc", q:"Il y a une ___ cantine. (nouveau)", sub:"Es gibt eine neue Kantine.", o:[
+    ["nouvelle",true,""],
+    ["nouveau",false,"<i>cantine</i> ist weiblich (la cantine) → weibliche Form: <b>nouvelle</b>."],
+    ["nouveaue",false,"Die normale Regel (+e) funktioniert bei nouveau nicht! Weiblich: <b>nouvelle</b>."],
+    ["nouvele",false,"Fast! Doppel-l: nouve<b>ll</b>e."]],
+   e:BN},
+  {t:"in", q:"Nous avons de ___ ordinateurs. (nouveau)", sub:"Wir haben neue Computer.", a:["nouveaux"], w:{
+    "nouveaus":"Wörter auf <b>-eau</b> bilden die Mehrzahl mit <b>-x</b>: nouveaux.",
+    "nouvelles":"<i>ordinateur</i> ist männlich (l'ordinateur, un ordinateur) → nouveaux.",
+    "nouveau":"Mehrzahl (ordinateur<b>s</b>) → nouveaux."}, e:BN},
+  {t:"in", q:"Il y a deux ___ salles de classe. (beau)", sub:"Es gibt zwei schöne Klassenzimmer.", a:["belles"], w:{
+    "beaux":"<i>salle</i> ist weiblich (la salle) → <b>belles</b>.",
+    "belle":"Zwei Räume → Mehrzahl: <b>belles</b>.",
+    "beles":"Doppel-l: be<b>ll</b>es."}, e:BN},
+  {t:"in", q:"un ___ gymnase (nouveau)", sub:"eine neue Turnhalle", a:["nouveau"], w:{
+    "nouvelle":"„die Turnhalle“ – auf Französisch aber <b>le gymnase</b>, männlich! → nouveau.",
+    "nouveaux":"Nur <b>un</b> gymnase → Einzahl."}, e:BN},
+  {t:"mc", q:"Les tableaux sont ___ . (beau)", sub:"Die Bilder sind schön.", o:[
+    ["beaux",true,""],
+    ["beaus",false,"Wie <i>tableau → tableaux</i>: Wörter auf -eau bekommen im Plural ein <b>-x</b>: beaux."],
+    ["belles",false,"<i>tableau</i> ist männlich (le tableau) → beaux."],
+    ["beau",false,"Mehrzahl (les tableaux, sont) → beaux."]],
+   e:BN},
+  {t:"match", q:"Welche Form von <b>beau</b> passt?", pairs:[
+    ["le jardin","beau"],["les jardins","beaux"],["la cour","belle"],["les fleurs","belles"]],
+   w:{"la cour":"<i>cour</i> (Schulhof) ist weiblich → belle.","les fleurs":"<i>fleur</i> ist weiblich, Mehrzahl → belles.","les jardins":"männlich Mehrzahl → beaux (mit -x)."},
+   e:BN},
+  {t:"err", q:"Klicke auf das Wort, das falsch ist.", s:["Il","y","a","une","nouveau","bibliothèque."], x:4,
+   korr:"Il y a une <b>nouvelle</b> bibliothèque.", w:"<i>bibliothèque</i> ist weiblich (une) → <b>nouvelle</b>.", e:BN},
+  {t:"err", q:"Klicke auf das Wort, das falsch ist.", s:["Les","livres","sont","beaus."], x:3,
+   korr:"Les livres sont <b>beaux</b>.", w:"Männlich Mehrzahl von beau endet auf <b>-x</b>: beaux.", e:BN},
+  {t:"mc", q:"Welcher Satz ist richtig?", sub:"Meine Schwester hat ein schönes Kleid und eine neue Tasche.", o:[
+    ["Ma sœur a une belle robe et un nouveau sac.",true,""],
+    ["Ma sœur a une beau robe et un nouveau sac.",false,"<i>robe</i> ist weiblich → <b>belle</b>."],
+    ["Ma sœur a une belle robe et un nouvelle sac.",false,"„die Tasche“ – aber <b>le sac</b> ist männlich → <b>nouveau</b>."],
+    ["Ma sœur a une robe belle et un sac nouveau.",false,"Die Formen stimmen, aber beau und nouveau stehen <b>vor</b> dem Nomen."]],
+   e:BN},
+  {t:"in", q:"La ville est très ___ . (beau)", sub:"Die Stadt ist sehr schön.", a:["belle"], w:{
+    "beau":"<i>ville</i> ist weiblich → <b>belle</b>.",
+    "bele":"Doppel-l: be<b>ll</b>e.",
+    "beaue":"beau ist unregelmäßig → <b>belle</b>."}, e:BN},
+  {t:"multi", q:"Welche Formen sind <b>weiblich</b>? (Klicke alle an.)", o:[
+    ["belle",true,"weiblich Einzahl von beau."],["nouvelles",true,"weiblich Mehrzahl von nouveau."],
+    ["belles",true,"weiblich Mehrzahl von beau."],["nouvelle",true,"weiblich Einzahl von nouveau."],
+    ["beaux",false,"männlich Mehrzahl von beau."],["nouveau",false,"männlich Einzahl."],
+    ["beau",false,"männlich Einzahl."],["nouveaux",false,"männlich Mehrzahl."]],
+   e:BN+" Erkennungszeichen: Die weiblichen Formen haben immer <b>-lle</b>."},
+  {t:"mc", q:"Wie heißt die Mehrzahl von „le nouveau livre“?", o:[
+    ["les nouveaux livres",true,""],
+    ["les nouveaus livres",false,"-eau → Mehrzahl mit <b>-x</b>: nouveaux."],
+    ["les nouvelles livres",false,"<i>livre</i> ist männlich → nouveaux."],
+    ["les nouveau livres",false,"Das Adjektiv muss sich auch in der Mehrzahl anpassen: nouveau<b>x</b>."]],
+   e:BN}
+  ]},
+/* ------------------------------------------------------------------ */
+{ id:"vp", icon:"🎡", title:"vouloir & pouvoir – Le week-end", kurz:"Das Wochenende planen: Tu veux … ? On peut … ?",
+  tipp:"<b>Stiefel-Trick:</b> Schreibe je/tu/il links und nous/vous/ils rechts. Um je, tu, il und ils passt ein Stiefel: Sie haben <b>veu-/peu-</b>. nous und vous stehen außerhalb und behalten <b>voul-/pouv-</b> wie im Infinitiv. Und: <b>P</b>ouvoir = <b>P</b>ower = können.",
+  merk:`<p>Léa und Tom planen das Wochenende: <i>Tu <b>veux</b> aller au parc ? – Je ne <b>peux</b> pas, j'ai un match. – On <b>peut</b> aller au cinéma dimanche ?</i></p>
+   <div class="tabs2"><div><h3>vouloir (wollen)</h3><table class="lz">
+   <tr><td>je</td><td>veux</td></tr><tr><td>tu</td><td>veux</td></tr><tr><td>il / elle / on</td><td>veut</td></tr>
+   <tr><td>nous</td><td>voulons</td></tr><tr><td>vous</td><td>voulez</td></tr><tr><td>ils / elles</td><td>veulent</td></tr></table></div>
+   <div><h3>pouvoir (können)</h3><table class="lz">
+   <tr><td>je</td><td>peux</td></tr><tr><td>tu</td><td>peux</td></tr><tr><td>il / elle / on</td><td>peut</td></tr>
+   <tr><td>nous</td><td>pouvons</td></tr><tr><td>vous</td><td>pouvez</td></tr><tr><td>ils / elles</td><td>peuvent</td></tr></table></div></div>
+   <div class="merke"><b>Merke:</b> Nach vouloir und pouvoir steht das zweite Verb im <b>Infinitiv</b>: <i>Je veux <b>aller</b> à la piscine.</i><br>
+   Verneinung: ne … pas umschließt vouloir/pouvoir: <i>Je <b>ne</b> peux <b>pas</b> venir.</i></div>
+   <div class="achtung"><b>Achtung:</b> vous <b>voulez</b> (mit ou) – nicht „volez“ (von voler = fliegen/stehlen)!</div>`,
+  qs:[
+  {t:"match", q:"Ordne die Formen von <b>vouloir</b> zu.", pairs:[
+    ["je","veux"],["il","veut"],["nous","voulons"],["vous","voulez"],["elles","veulent"]],
+   w:{"je":"Bei je endet es auf <b>-x</b>: je veux.","il":"Bei il endet es auf <b>-t</b>: il veut.","nous":"nous → Stamm voul- + <b>-ons</b>.",
+      "vous":"vous → Stamm voul- + <b>-ez</b>: vous voulez.","elles":"elles → Stiefel-Stamm veul- + <b>-ent</b>."},
+   e:STIEFEL},
+  {t:"match", q:"Ordne die Formen von <b>pouvoir</b> zu.", pairs:[
+    ["tu","peux"],["on","peut"],["nous","pouvons"],["vous","pouvez"],["ils","peuvent"]],
+   w:{"tu":"Bei tu endet es auf <b>-x</b>: tu peux.","on":"on wird wie il konjugiert: <b>peut</b>.","nous":"nous → pouv- + <b>-ons</b>.",
+      "vous":"vous → pouv- + <b>-ez</b>.","ils":"ils → Stiefel-Stamm peuv- + <b>-ent</b>."},
+   e:STIEFEL},
+  {t:"in", q:"Samedi, je ___ aller à la piscine. (vouloir)", sub:"Am Samstag will ich ins Schwimmbad gehen.", a:["veux"], w:{
+    "veut":"<b>veut</b> gehört zu il/elle/on. Bei je endet es auf <b>-x</b>: je veux.",
+    "veus":"Endung <b>-x</b>: je veu<b>x</b>."}, e:STIEFEL},
+  {t:"in", q:"Mes parents ___ faire du vélo. (vouloir)", sub:"Meine Eltern wollen Fahrrad fahren.", a:["veulent"], w:{
+    "voulent":"<i>mes parents</i> = ils → Stiefel-Stamm <b>veul-</b>: veulent.",
+    "veut":"<i>mes parents</i> ist Mehrzahl (= ils) → veulent.",
+    "veulont":"Endung bei ils: <b>-ent</b>."}, e:STIEFEL},
+  {t:"in", q:"On ___ regarder un film ? (pouvoir)", sub:"Können wir einen Film schauen?", a:["peut"], w:{
+    "pouvons":"<b>on</b> bedeutet zwar oft „wir“, wird aber wie <b>il</b> konjugiert: on peut.",
+    "peux":"on wird wie il konjugiert → Endung <b>-t</b>: peut."}, e:STIEFEL},
+  {t:"in", q:"Est-ce que vous ___ venir dimanche ? (pouvoir)", sub:"Könnt ihr am Sonntag kommen?", a:["pouvez"], w:{
+    "peuvez":"vous steht außerhalb des Stiefels → <b>pouv-</b>: pouvez.",
+    "pouvons":"pouvons gehört zu nous. vous → <b>-ez</b>."}, e:STIEFEL},
+  {t:"in", q:"Nous ___ manger une crêpe. (vouloir)", sub:"Wir wollen einen Crêpe essen.", a:["voulons"], w:{
+    "veulons":"nous steht außerhalb des Stiefels → <b>voul-</b>: voulons.",
+    "voulez":"voulez gehört zu vous. nous → <b>-ons</b>."}, e:STIEFEL},
+  {t:"in", q:"Léa ne ___ pas sortir, elle est malade. (pouvoir)", sub:"Léa kann nicht rausgehen, sie ist krank.", a:["peut"], w:{
+    "peux":"Léa = elle → Endung <b>-t</b>: peut.",
+    "veut":"veut heißt „will“. Gesucht ist „kann“ → pouvoir: <b>peut</b>."}, e:STIEFEL},
+  {t:"err", q:"Klicke auf das Wort, das falsch ist.", s:["Vous","volez","venir","avec","nous ?"], x:1,
+   korr:"Vous <b>voulez</b> venir avec nous ?", w:"<b>volez</b> kommt von <i>voler</i> (fliegen/stehlen). „Wollt ihr“ heißt <b>vous voulez</b> – mit ou wie in vouloir.", e:STIEFEL},
+  {t:"err", q:"Klicke auf das Wort, das falsch ist.", s:["Ils","pouvent","jouer","au","tennis."], x:1,
+   korr:"Ils <b>peuvent</b> jouer au tennis.", w:"<b>ils</b> gehört zum Stiefel → Stamm <b>peuv-</b>: peuvent.", e:STIEFEL},
+  {t:"err", q:"Klicke auf das Wort, das falsch ist.", s:["Je","veux","vais","au","cinéma."], x:2,
+   korr:"Je veux <b>aller</b> au cinéma.", w:"Nach vouloir steht das zweite Verb im <b>Infinitiv</b>: aller – genau wie im Deutschen „Ich will ins Kino <b>gehen</b>“.", e:"Nach vouloir und pouvoir folgt der Infinitiv."},
+  {t:"mc", q:"Tu ___ m'aider avec les devoirs ? (pouvoir)", sub:"Kannst du mir bei den Hausaufgaben helfen?", o:[
+    ["peux",true,""],
+    ["peut",false,"<b>peut</b> gehört zu il/elle/on. Bei <b>tu</b> endet es auf <b>-x</b>: tu peux."],
+    ["pouvez",false,"<b>pouvez</b> gehört zu vous. Bei tu: <b>peux</b>."],
+    ["peuvent",false,"<b>peuvent</b> gehört zu ils/elles. Bei tu: <b>peux</b>."]],
+   e:STIEFEL},
+  {t:"mc", q:"„Lucas veut aller au cinéma, mais il n'a pas d'argent.“ Was bedeutet der Satz?", o:[
+    ["Lucas will ins Kino gehen, aber er hat kein Geld.",true,""],
+    ["Lucas kann ins Kino gehen, aber er hat kein Geld.",false,"<b>veut</b> kommt von <b>vouloir</b> = wollen, nicht können (pouvoir)."],
+    ["Lucas will ins Kino gehen, aber er hat wenig Geld.",false,"<b>pas d'argent</b> heißt <b>kein</b> Geld. „wenig Geld“ wäre <i>peu d'argent</i>."],
+    ["Lucas geht ins Kino, weil er Geld hat.",false,"<i>mais</i> heißt „aber“, und <i>il n'a pas d'argent</i> ist verneint: Er hat <b>kein</b> Geld."]],
+   e:"Dieser Satz verbindet zwei Themen: <b>veut</b> (vouloir = wollen) und die Verneinung <b>pas d'</b>argent (kein Geld)."},
+  {t:"mc", q:"Nous ne ___ pas venir, nous avons un match. (pouvoir)", sub:"Wir können nicht kommen, wir haben ein Spiel.", o:[
+    ["pouvons",true,""],
+    ["peuvons",false,"nous steht außerhalb des Stiefels → <b>pouv-</b>: pouvons."],
+    ["pouvez",false,"pouvez gehört zu vous. nous → <b>-ons</b>."],
+    ["peuvent",false,"peuvent gehört zu ils/elles. nous → pouvons."]],
+   e:STIEFEL}
+  ]}
+];
+
+/* =====================================================================
+   LOGIK
+   ===================================================================== */
+const app = document.getElementById("app");
+const store = {
+  get(k){ try{ return JSON.parse(localStorage.getItem("frz-uebung2-"+k)); }catch(e){ return null; } },
+  set(k,v){ try{ localStorage.setItem("frz-uebung2-"+k, JSON.stringify(v)); }catch(e){} }
+};
+function esc(s){ return String(s).replace(/[&<>"]/g, c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c])); }
+function shuffle(a){ a=a.slice(); for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]];} return a; }
+function norm(s){ return String(s).toLowerCase().replace(/[’`´‘]/g,"'").replace(/\s*'\s*/g,"'").replace(/[.!?;,]+$/,"").replace(/\s+/g," ").trim(); }
+function fill(q, ans){
+  const a = "<b>"+ans+"</b>";
+  return /'$/.test(ans) ? q.replace("___ ", a).replace("___", a) : q.replace("___", a);
+}
+function topicOf(q){ return TOPICS.find(t=>t.qs.includes(q)); }
+
+let S = null; // Quiz-Zustand
+
+function home(){
+  S = null;
+  let h = `<div class="intro"><h2>Bonjour ! 👋 – Runde 2</h2>
+   <p>Hier kannst du die Themen deiner Lernzettel noch einmal mit <b>neuen Aufgaben</b> üben. Jede Lerneinheit spielt in einer kleinen Alltagssituation. Wähle ein Thema. Du kannst dir zuerst den <b>Merkzettel</b> ansehen und dann die Aufgaben lösen.
+   Wenn du etwas falsch machst, bekommst du eine <b>ausführliche Erklärung</b>: warum deine Antwort falsch ist, wie die Regel lautet und eine Merkhilfe.</p>
+   <p class="mini">Am Ende jedes Themas kannst du deine Fehler gezielt wiederholen. Der <b>Abschlusstest</b> mischt Aufgaben aus allen Themen.</p></div>
+   <div class="karten">`;
+  TOPICS.forEach(t=>{
+    const b = store.get(t.id);
+    h += `<button class="karte" data-t="${t.id}"><span class="ico">${t.icon}</span><strong>${t.title}</strong>
+      <small>${t.kurz}</small><small>${t.qs.length} Aufgaben</small>
+      ${b!=null?`<span class="best">Bestes Ergebnis: ${b} %</span>`:""}</button>`;
+  });
+  const bt = store.get("test");
+  h += `<button class="karte test" data-t="test"><span class="ico">🏆</span><strong>Abschlusstest</strong>
+     <small>20 gemischte Aufgaben aus allen Themen</small>${bt!=null?`<small>Bestes Ergebnis: ${bt} %</small>`:""}</button></div>`;
+  app.innerHTML = h;
+  app.querySelectorAll(".karte").forEach(b=>b.onclick=()=>{ b.dataset.t==="test" ? startTest() : topicPage(b.dataset.t); });
+  window.scrollTo(0,0);
+}
+
+function topicPage(id){
+  const t = TOPICS.find(x=>x.id===id);
+  app.innerHTML = `<h2>${t.icon} ${t.title}</h2>
+    <details class="mz" open><summary>📒 Merkzettel</summary>${t.merk}
+    <div class="merke" style="background:#eef6ff;border-color:#8fb0dc"><b>💡 Merkhilfe:</b> ${t.tipp}</div></details>
+    <button class="btn" id="go">Aufgaben starten (${t.qs.length}) ▶</button>
+    <button class="btn zweit" id="back">Zurück zur Übersicht</button>`;
+  document.getElementById("go").onclick=()=>startQuiz(shuffle(t.qs), t.title, t.id);
+  document.getElementById("back").onclick=home;
+  window.scrollTo(0,0);
+}
+
+function startTest(){
+  let pool=[];
+  TOPICS.forEach(t=>{ pool = pool.concat(shuffle(t.qs).slice(0, t.id==="vp"||t.id==="vern"?4:3)); });
+  startQuiz(shuffle(pool).slice(0,20), "Abschlusstest", "test");
+}
+
+function startQuiz(list, title, id){
+  S = {list, title, id, i:0, score:0, wrong:[], done:false};
+  renderQ();
+}
+
+function head(){
+  const pct = Math.round(S.i / S.list.length * 100);
+  return `<h2>${esc(S.title)}</h2><div class="leiste"><span>Aufgabe ${S.i+1} von ${S.list.length}</span>
+    <div class="balken"><div style="width:${pct}%"></div></div><span>✔ ${S.score}</span></div>`;
+}
+
+const ART = {mc:"Wähle die richtige Antwort", in:"Fülle die Lücke aus", ord:"Klicke die Wörter in der richtigen Reihenfolge an",
+  multi:"Mehrfachauswahl", grid:"Fülle die Tabelle aus", err:"Fehler finden", match:"Zuordnen"};
+function label(q){ return q.s ? q.s.join(" ") : q.q.replace("___","…"); }
+
+function renderQ(){
+  const q = S.list[S.i];
+  S.done = false;
+  let h = head() + `<div class="frage"><div class="art">${ART[q.t]}${q.k?'<span class="knobel">Knobelaufgabe</span>':""}</div>`;
+  if(q.t==="mc"){
+    h += `<div class="q">${q.q.replace("___","<u>&nbsp;&nbsp;?&nbsp;&nbsp;</u>")}</div>${q.sub?`<div class="sub">${q.sub}</div>`:""}<div class="opts">`;
+    shuffle(q.o.map((o,i)=>i)).forEach(i=>{ h+=`<button class="opt" data-i="${i}">${q.o[i][0]}</button>`; });
+    h += `</div>`;
+  } else if(q.t==="in"){
+    h += `<div class="q">${q.q.replace("___",'<input class="luecke" id="inp" autocomplete="off" autocapitalize="off" spellcheck="false" aria-label="Lücke">')}</div>
+      ${q.sub?`<div class="sub">${q.sub}</div>`:""}
+      <p class="mini">Tipp: Für d' kannst du die Apostroph-Taste benutzen (Shift + #).</p>
+      <button class="btn" id="chk">Prüfen</button>`;
+  } else if(q.t==="ord"){
+    S.picked=[];
+    h += `<div class="q">${q.q}</div><div class="zone ziel" id="ziel"><span class="leer">Klicke unten die Wörter an …</span></div>
+      <div class="zone" id="quelle"></div><button class="btn" id="chk" disabled>Prüfen</button>
+      <button class="btn zweit" id="rst">Zurücksetzen</button>`;
+  } else if(q.t==="multi"){
+    h += `<div class="q">${q.q}</div><div class="opts">`;
+    shuffle(q.o.map((o,i)=>i)).forEach(i=>{ h+=`<label class="opt check" data-i="${i}"><input type="checkbox" data-i="${i}"> ${q.o[i][0]}</label>`; });
+    h += `</div><button class="btn" id="chk" style="margin-top:12px">Prüfen</button>`;
+  } else if(q.t==="grid"){
+    h += `<div class="q">${q.q}</div><table class="grid">`;
+    q.rows.forEach((r,i)=>{ h+=`<tr><td>${r[0]}</td><td><input class="luecke" data-i="${i}" autocomplete="off" autocapitalize="off" spellcheck="false" aria-label="${r[0]}"></td></tr>`; });
+    h += `</table><button class="btn" id="chk">Prüfen</button>`;
+  } else if(q.t==="err"){
+    h += `<div class="q">${q.q}</div><div class="zone" style="border-style:solid">${q.s.map((w,i)=>`<button class="tile" data-i="${i}">${w}</button>`).join("")}</div>`;
+  } else if(q.t==="match"){
+    const rights = shuffle(q.pairs.map(p=>p[1]));
+    h += `<div class="q">${q.q}</div><table class="grid">${q.pairs.map((p,i)=>`<tr><td>${p[0]}</td><td><select class="luecke wahl" data-i="${i}" aria-label="${esc(p[0])}" style="width:auto;min-width:11em;text-align:left"><option value="">– bitte wählen –</option>${rights.map(x=>`<option>${x}</option>`).join("")}</select></td></tr>`).join("")}</table>
+      <button class="btn" id="chk">Prüfen</button>`;
+  }
+  h += `<div id="fb" aria-live="polite"></div></div>`;
+  app.innerHTML = h;
+  window.scrollTo(0,0);
+
+  if(q.t==="mc"){
+    app.querySelectorAll(".opt").forEach(b=>b.onclick=()=>answerMC(q, +b.dataset.i));
+  } else if(q.t==="in"){
+    const inp=document.getElementById("inp"); inp.focus();
+    inp.onkeydown=e=>{ if(e.key==="Enter"&&!S.done) answerIn(q); };
+    document.getElementById("chk").onclick=()=>answerIn(q);
+  } else if(q.t==="ord"){
+    const src=shuffle(q.tiles.map((w,i)=>i));
+    const quelle=document.getElementById("quelle");
+    const draw=()=>{
+      const ziel=document.getElementById("ziel");
+      ziel.innerHTML = S.picked.length? S.picked.map((i,p)=>`<button class="tile" data-p="${p}">${q.tiles[i]}</button>`).join("") : '<span class="leer">Klicke unten die Wörter an …</span>';
+      quelle.innerHTML = src.filter(i=>!S.picked.includes(i)).map(i=>`<button class="tile" data-i="${i}">${q.tiles[i]}</button>`).join("");
+      ziel.querySelectorAll(".tile").forEach(b=>b.onclick=()=>{ if(S.done)return; S.picked.splice(+b.dataset.p,1); draw(); });
+      quelle.querySelectorAll(".tile").forEach(b=>b.onclick=()=>{ if(S.done)return; S.picked.push(+b.dataset.i); draw(); });
+      document.getElementById("chk").disabled = S.picked.length!==q.tiles.length || S.done;
+    };
+    draw();
+    document.getElementById("rst").onclick=()=>{ if(S.done)return; S.picked=[]; draw(); };
+    document.getElementById("chk").onclick=()=>answerOrd(q);
+  } else if(q.t==="multi"){
+    app.querySelectorAll(".opt.check input").forEach(c=>c.onchange=()=>c.parentElement.classList.toggle("gewaehlt",c.checked));
+    document.getElementById("chk").onclick=()=>answerMulti(q);
+  } else if(q.t==="grid"){
+    const ins=[...app.querySelectorAll("input.luecke")]; ins[0].focus();
+    ins.forEach((inp,k)=>inp.onkeydown=e=>{ if(e.key==="Enter"){ if(k<ins.length-1) ins[k+1].focus(); else if(!S.done) answerGrid(q);} });
+    document.getElementById("chk").onclick=()=>answerGrid(q);
+  } else if(q.t==="err"){
+    app.querySelectorAll(".zone .tile").forEach(b=>b.onclick=()=>answerErr(q, +b.dataset.i));
+  } else if(q.t==="match"){
+    document.getElementById("chk").onclick=()=>answerMatch(q);
+  }
+}
+
+function answerErr(q, i){
+  if(S.done) return;
+  const tiles=[...app.querySelectorAll(".zone .tile")];
+  tiles.forEach((b,k)=>{ b.disabled=true;
+    if(k===q.x){ b.style.borderColor="var(--rot)"; b.style.background="var(--rot-hell)"; b.style.color="var(--rot)"; }
+    if(k===i && i!==q.x){ b.style.borderColor="var(--grau)"; b.style.textDecoration="underline wavy"; } });
+  const ok = i===q.x;
+  const clean=w=>w.replace(/\s*[.?!]+$/,"");
+  const warum = `Das Wort „${clean(q.s[i])}“ ist hier richtig. Der Fehler steckt bei „<b>${clean(q.s[q.x])}</b>“: ${q.w}`;
+  feedback(ok, {deine:clean(q.s[i]), warum, loesung: ok ? `${q.korr}<br>${q.w}` : q.korr});
+}
+
+function answerMatch(q){
+  if(S.done) return;
+  const sels=[...app.querySelectorAll("select.wahl")];
+  if(sels.some(x=>!x.value)){ sels.find(x=>!x.value).focus(); document.getElementById("fb").innerHTML='<p class="mini" style="color:var(--rot)">Bitte wähle bei jeder Zeile etwas aus.</p>'; return; }
+  let fehler=[];
+  sels.forEach(x=>{ const p=q.pairs[+x.dataset.i]; x.disabled=true;
+    if(x.value===p[1]) x.classList.add("richtig"); else { x.classList.add("falsch"); fehler.push([p,x.value]); } });
+  document.getElementById("chk").disabled=true;
+  const warum = fehler.map(([p,v])=>`<div style="margin:5px 0">• <b>${p[0]}</b>: Du hast „${v}“ gewählt, richtig ist <b>${p[1]}</b>. ${(q.w&&q.w[p[0]])||""}</div>`).join("");
+  const loesung = `<table class="lz">${q.pairs.map(p=>`<tr><td>${p[0]}</td><td>${p[1]}</td></tr>`).join("")}</table>`;
+  feedback(fehler.length===0, {deine:`${q.pairs.length-fehler.length} von ${q.pairs.length} richtig zugeordnet`, warum, loesung});
+}
+
+function feedback(ok, parts){
+  const q = S.list[S.i];
+  const t = topicOf(q);
+  if(!S.done){
+    S.done = true;
+    if(ok) S.score++; else S.wrong.push(q);
+  }
+  let h;
+  if(ok){
+    const lob = shuffle(["Super! 🎉","Très bien ! 👏","Parfait ! ⭐","Genau richtig! 💪","Excellent ! 🌟"])[0];
+    h = `<div class="fb ok"><h4>✅ ${lob}</h4>${parts.loesung?`<div>${parts.loesung}</div>`:""}
+      <div class="abschnitt regel"><b class="t">📌 Zur Erinnerung:</b>${q.e}</div></div>`;
+  } else {
+    h = `<div class="fb nein"><h4>❌ Das war leider noch nicht richtig – kein Problem, hier ist die Erklärung:</h4>
+      ${parts.deine?`<div>Deine Antwort: <b>${parts.deine}</b></div>`:""}
+      <div class="abschnitt warum"><b class="t">🤔 Warum ist das falsch?</b>${parts.warum}</div>
+      <div class="abschnitt loesung"><b class="t">✅ Richtige Lösung:</b>${parts.loesung}</div>
+      <div class="abschnitt regel"><b class="t">📌 Die Regel:</b>${q.e}</div>
+      <div class="abschnitt tipp"><b class="t">💡 Merkhilfe:</b>${t.tipp}</div></div>`;
+  }
+  const last = S.i === S.list.length-1;
+  h += `<button class="btn weiter" id="next">${last?"Ergebnis ansehen 🏁":"Weiter ▶"}</button>`;
+  const fb = document.getElementById("fb");
+  fb.innerHTML = h;
+  const nx=document.getElementById("next"); nx.onclick=next;
+  setTimeout(()=>{ fb.scrollIntoView({behavior:"smooth",block:"nearest"}); nx.focus({preventScroll:true}); }, 60);
+}
+
+function answerMC(q, i){
+  if(S.done) return;
+  const ci = q.o.findIndex(o=>o[1]);
+  app.querySelectorAll(".opt").forEach(b=>{ b.disabled=true; const k=+b.dataset.i;
+    if(k===ci) b.classList.add("richtig"); else if(k===i) b.classList.add("falsch"); });
+  const ok = q.o[i][1];
+  const corr = q.o[ci][0];
+  const loesung = q.q.includes("___") ? fill(q.q, corr) + (q.sub?` <span class="mini">(${q.sub})</span>`:"") : `<b>${corr}</b>`;
+  feedback(ok, {deine:q.o[i][0], warum:q.o[i][2], loesung});
+}
+
+function answerIn(q){
+  if(S.done) return;
+  const inp=document.getElementById("inp");
+  const v = norm(inp.value);
+  if(!v){ inp.focus(); inp.placeholder="Bitte etwas eintragen"; return; }
+  const ok = q.a.some(a=>norm(a)===v);
+  inp.disabled=true; inp.classList.add(ok?"richtig":"falsch");
+  document.getElementById("chk").disabled=true;
+  let warum = q.w && q.w[v];
+  if(!warum){
+    const a = q.a[0];
+    if(v.replace(/'/g,"")===a.replace(/'/g,"")) warum = "Fast! Achte auf den <b>Apostroph</b>: <b>"+a+"</b>.";
+    else if(v==="d'" && a==="de") warum = "<b>d'</b> verwendest du nur, wenn das nächste Wort mit einem <b>Vokal</b> (a, e, i, o, u) oder stummen h beginnt. Hier beginnt das Nomen mit einem Konsonanten – also bleibt es bei <b>de</b>.";
+    else if(v==="de" && a==="d'") warum = "Die Regel hast du richtig angewendet – aber das nächste Wort beginnt mit einem <b>Vokal</b>. Dann wird <b>de</b> zu <b>d'</b> verkürzt.";
+    else if(v.normalize("NFD").replace(/[̀-ͯ]/g,"")===a.normalize("NFD").replace(/[̀-ͯ]/g,"")) warum = "Fast! Achte auf die <b>Akzente</b>: <b>"+a+"</b>.";
+    else warum = `„${esc(inp.value.trim())}“ passt hier nicht. In die Lücke gehört <b>${a}</b>. Lies dir die Regel unten genau durch und schau dir das Beispiel an.`;
+  }
+  const loesung = fill(q.q, q.a[0]) + (q.sub?` <span class="mini">(${q.sub})</span>`:"");
+  feedback(ok, {deine:esc(inp.value.trim()), warum, loesung});
+}
+
+function answerOrd(q){
+  if(S.done) return;
+  const ok = S.picked.every((v,k)=>v===k);
+  const deine = S.picked.map(i=>q.tiles[i]).join(" ");
+  document.getElementById("ziel").style.borderColor = ok?"var(--gruen)":"var(--rot)";
+  document.getElementById("chk").disabled=true; document.getElementById("rst").disabled=true;
+  feedback(ok, {deine, warum:q.w, loesung:`<b>${q.tiles.join(" ")}</b>`});
+}
+
+function answerMulti(q){
+  if(S.done) return;
+  const boxes=[...app.querySelectorAll(".opt.check input")];
+  let fehler=[];
+  boxes.forEach(c=>{ const o=q.o[+c.dataset.i]; c.disabled=true;
+    const lab=c.parentElement; lab.classList.remove("gewaehlt");
+    if(c.checked===o[1]) { if(o[1]) lab.classList.add("richtig"); }
+    else { lab.classList.add("falsch"); fehler.push(o); } });
+  document.getElementById("chk").disabled=true;
+  const ok = fehler.length===0;
+  const warum = fehler.map(o=>`<div style="margin:4px 0">• <b>${o[0]}</b> – ${o[1]?"hast du <u>nicht</u> angeklickt, gehört aber dazu. ":"hast du angeklickt, gehört aber <u>nicht</u> dazu. "}${o[2]}</div>`).join("");
+  const loesung = "Richtig sind: <b>"+q.o.filter(o=>o[1]).map(o=>o[0]).join(", ")+"</b>";
+  feedback(ok, {deine:boxes.filter(c=>c.checked).map(c=>q.o[+c.dataset.i][0]).join(", ")||"(nichts angeklickt)", warum, loesung});
+}
+
+function answerGrid(q){
+  if(S.done) return;
+  const ins=[...app.querySelectorAll("input.luecke")];
+  let fehler=[];
+  ins.forEach(inp=>{ const r=q.rows[+inp.dataset.i]; const v=norm(inp.value); inp.disabled=true;
+    if(v===norm(r[1])) inp.classList.add("richtig");
+    else { inp.classList.add("falsch"); fehler.push([r, inp.value.trim()]); } });
+  document.getElementById("chk").disabled=true;
+  const ok = fehler.length===0;
+  const warum = fehler.map(([r,v])=>`<div style="margin:5px 0">• <b>${r[0]}</b>: Du hast „${esc(v)||"–"}“ geschrieben, richtig ist <b>${r[1]}</b>. ${r[2][norm(v)]||""}</div>`).join("");
+  const loesung = `<table class="lz">${q.rows.map(r=>`<tr><td>${r[0]}</td><td>${r[1]}</td></tr>`).join("")}</table>`;
+  feedback(ok, {deine:`${q.rows.length-fehler.length} von ${q.rows.length} Feldern richtig`, warum, loesung});
+}
+
+function next(){
+  if(S.i < S.list.length-1){ S.i++; renderQ(); } else result();
+}
+
+function result(){
+  const n=S.list.length, pct=Math.round(S.score/n*100);
+  if(S.id && !S.repeat){ const b=store.get(S.id); if(b==null||pct>b) store.set(S.id,pct); }
+  const st = pct>=90?"⭐⭐⭐":pct>=70?"⭐⭐☆":pct>=50?"⭐☆☆":"☆☆☆";
+  const msg = pct===100?"Parfait ! Alles richtig – du kannst das Thema!":pct>=80?"Très bien ! Nur noch wenige Fehler.":pct>=50?"Gut gemacht! Wiederhole deine Fehler, dann klappt es noch besser.":"Nicht aufgeben! Lies dir den Merkzettel noch einmal durch und wiederhole die Fehler.";
+  let h=`<div class="ergebnis"><h2>${esc(S.title)} – Ergebnis</h2><div class="sterne">${st}</div>
+    <div class="gross">${S.score} / ${n}</div><p><b>${pct} %</b> beim ersten Versuch richtig</p><p>${msg}</p>`;
+  if(S.wrong.length){
+    h+=`<h3>Diese Aufgaben solltest du wiederholen:</h3><ul class="fehler">${S.wrong.map(q=>`<li>${label(q)} <span class="mini">(${topicOf(q).title})</span></li>`).join("")}</ul>
+      <button class="btn" id="rep">🔁 Nur die Fehler wiederholen (${S.wrong.length})</button>`;
+  }
+  h+=`<button class="btn zweit" id="again">Alle Aufgaben neu (gemischt)</button>
+     <button class="btn zweit" id="hm">Zur Übersicht</button></div>`;
+  app.innerHTML=h; window.scrollTo(0,0);
+  const old=S;
+  if(old.wrong.length) document.getElementById("rep").onclick=()=>{ startQuiz(shuffle(old.wrong), old.title+" – Fehler wiederholen", old.id); S.repeat=true; };
+  document.getElementById("again").onclick=()=>{ if(old.id==="test") startTest(); else { const t=TOPICS.find(x=>x.id===old.id); startQuiz(shuffle(t.qs), t.title, t.id);} };
+  document.getElementById("hm").onclick=home;
+}
+
+document.getElementById("homeBtn").onclick=home;
+home();
+</script>
+</body>
+</html>
