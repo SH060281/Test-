@@ -1,0 +1,1424 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Physik Klasse 10 – Wärmelehre üben</title>
+<meta name="description" content="Interaktive Übungsseite für Physik Klasse 10 (Gymnasium): Teilchenmodell, Aggregatzustände, Temperatur, innere Energie, Wärme, Wärmeberechnung und Leistung – mit Wissenskästen, Merkkästen, Infoblättern, Rechentrainer und Probetest.">
+<meta name="theme-color" content="#1d3557">
+<style>
+  :root{
+    --blau:#1d3557; --blau2:#2f5d8a; --hell:#f4f6fa; --rot:#c62f3a; --rot-hell:#fdecee;
+    --orange:#e76f51; --orange-hell:#fdf0eb;
+    --gruen:#1f8a4c; --gruen-hell:#e7f6ed; --gelb:#fff6d6; --gelb-rand:#e9c46a;
+    --text:#1b1f24; --grau:#5b6573; --rand:#d6dde6; --radius:14px;
+  }
+  *{box-sizing:border-box}
+  html{font-size:17px}
+  body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;color:var(--text);background:var(--hell);line-height:1.55}
+  header{background:linear-gradient(90deg,#1d3557,#2f5d8a 70%,#e76f51);color:#fff;padding:12px 18px;position:sticky;top:0;z-index:5;box-shadow:0 2px 6px rgba(0,0,0,.15)}
+  .kopf{max-width:900px;margin:0 auto;display:flex;align-items:center;gap:12px;justify-content:space-between}
+  .kopf h1{font-size:1.1rem;margin:0;font-weight:700}
+  .kopf h1 span{display:block;font-weight:400;font-size:.82rem;opacity:.9}
+  .home-btn{background:rgba(255,255,255,.15);color:#fff;border:1px solid rgba(255,255,255,.4);border-radius:10px;padding:7px 12px;font-size:.9rem;cursor:pointer;white-space:nowrap}
+  .home-btn:hover{background:rgba(255,255,255,.28)}
+  main{max-width:900px;margin:0 auto;padding:18px 14px 60px}
+  h2{color:var(--blau);margin:.4em 0 .5em;font-size:1.5rem}
+  h3{color:var(--blau);margin:1.3em 0 .4em;font-size:1.15rem}
+  a{color:var(--blau2)}
+  .intro{background:#fff;border-radius:var(--radius);padding:16px 18px;border:1px solid var(--rand);margin-bottom:16px}
+  .countdown{display:inline-block;background:var(--orange-hell);color:#9a3412;border:1px solid #f4b8a5;border-radius:999px;padding:3px 12px;font-weight:700;font-size:.9rem}
+  .karten{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:14px}
+  .karte{background:#fff;border:1px solid var(--rand);border-radius:var(--radius);padding:16px;cursor:pointer;text-align:left;font:inherit;color:inherit;display:flex;flex-direction:column;gap:5px;transition:transform .1s,box-shadow .1s}
+  .karte:hover,.karte:focus-visible{transform:translateY(-2px);box-shadow:0 6px 16px rgba(29,53,87,.13);outline:none;border-color:var(--blau2)}
+  .karte .ico{font-size:1.8rem}
+  .karte strong{font-size:1.05rem;color:var(--blau)}
+  .karte small{color:var(--grau)}
+  .karte .best{font-size:.85rem;color:var(--gruen);font-weight:600}
+  .karte.spezial{background:linear-gradient(135deg,#1d3557,#2f5d8a);color:#fff;border:none}
+  .karte.spezial.o{background:linear-gradient(135deg,#c2410c,#e76f51)}
+  .karte.spezial.g{background:linear-gradient(135deg,#166534,#2a9d5c)}
+  .karte.spezial strong,.karte.spezial small,.karte.spezial .best{color:#fff}
+  .abschnitt-titel{margin:22px 0 10px;color:var(--grau);font-size:.85rem;text-transform:uppercase;letter-spacing:.06em;font-weight:700}
+
+  /* Kästen */
+  .wissen,.merke,.achtung,.beispiel,.alltag,.erweiterung{border-radius:12px;padding:12px 16px;margin:14px 0;position:relative}
+  .wissen{background:#eaf1fb;border-left:6px solid var(--blau2)}
+  .merke{background:var(--gelb);border-left:6px solid var(--gelb-rand)}
+  .achtung{background:var(--rot-hell);border-left:6px solid var(--rot)}
+  .beispiel{background:var(--gruen-hell);border-left:6px solid var(--gruen)}
+  .alltag{background:var(--orange-hell);border-left:6px solid var(--orange)}
+  .erweiterung{background:#f1ecfa;border-left:6px solid #6c3fb5}
+  .kasten-titel{display:block;font-weight:800;font-size:.8rem;text-transform:uppercase;letter-spacing:.06em;margin-bottom:4px}
+  .wissen .kasten-titel{color:var(--blau2)} .merke .kasten-titel{color:#8a6100}
+  .achtung .kasten-titel{color:var(--rot)} .beispiel .kasten-titel{color:var(--gruen)}
+  .alltag .kasten-titel{color:#b3471f} .erweiterung .kasten-titel{color:#6c3fb5}
+  .wissen p:last-child,.merke p:last-child,.achtung p:last-child,.beispiel p:last-child,.alltag p:last-child,.erweiterung p:last-child{margin-bottom:0}
+  .wissen p:first-of-type,.merke p:first-of-type{margin-top:0}
+  .formel{font-family:"Cambria Math","Times New Roman",serif;font-size:1.45rem;text-align:center;margin:8px 0;padding:6px;background:#fff;border-radius:9px;border:1px solid var(--rand)}
+  .formel small{font-family:system-ui,sans-serif;font-size:.8rem;color:var(--grau);display:block}
+  .f{font-family:"Cambria Math","Times New Roman",serif;font-size:1.08em;white-space:nowrap}
+  table.tab{border-collapse:collapse;margin:8px 0;width:100%;background:#fff;font-size:.95rem}
+  table.tab th,table.tab td{border:1px solid var(--rand);padding:6px 10px;text-align:left;vertical-align:top}
+  table.tab th{background:#eef2f8;color:var(--blau)}
+  .scroll{overflow-x:auto}
+  .box{background:#fff;border:1px solid var(--rand);border-radius:var(--radius);padding:14px 16px;margin:12px 0}
+  .ggfra{display:grid;grid-template-columns:auto 1fr;gap:3px 12px;background:#fff;border-radius:9px;padding:8px 12px;border:1px solid var(--rand);margin-top:6px}
+  .ggfra b{color:var(--blau)}
+  .chips{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0 14px}
+  .chip{background:#fff;border:1px solid var(--rand);border-radius:999px;padding:5px 12px;font:inherit;font-size:.88rem;cursor:pointer;color:var(--blau)}
+  .chip:hover{border-color:var(--blau2)}
+  .chip.an{background:var(--blau);color:#fff;border-color:var(--blau)}
+
+  /* Buttons */
+  .btn{display:inline-block;background:var(--blau);color:#fff;border:none;border-radius:11px;padding:11px 20px;font:inherit;font-weight:600;cursor:pointer;margin:4px 6px 4px 0}
+  .btn:hover{background:var(--blau2)}
+  .btn.zweit{background:#fff;color:var(--blau);border:2px solid var(--blau)}
+  .btn.klein{padding:6px 12px;font-size:.9rem}
+  .btn.orange{background:var(--orange)} .btn.orange:hover{background:#d4553a}
+  .btn:disabled{opacity:.45;cursor:default}
+
+  /* Quiz */
+  .leiste{display:flex;align-items:center;gap:10px;margin:6px 0 14px;font-size:.9rem;color:var(--grau)}
+  .balken{flex:1;height:10px;background:#dde4ee;border-radius:6px;overflow:hidden}
+  .balken div{height:100%;background:var(--gruen);transition:width .3s}
+  .frage{background:#fff;border:1px solid var(--rand);border-radius:var(--radius);padding:18px}
+  .frage .art{font-size:.8rem;text-transform:uppercase;letter-spacing:.05em;color:var(--grau);font-weight:700}
+  .frage .q{font-size:1.15rem;margin:6px 0 10px;font-weight:600}
+  .knobel{display:inline-block;background:#6c3fb5;color:#fff;border-radius:6px;font-size:.72rem;padding:1px 7px;margin-left:6px;vertical-align:middle;letter-spacing:0;text-transform:none}
+  .opts{display:grid;gap:9px;margin-top:10px}
+  .opt{background:#fff;border:2px solid var(--rand);border-radius:11px;padding:11px 14px;text-align:left;font:inherit;font-size:1.02rem;cursor:pointer;color:var(--text)}
+  .opt:hover:not(:disabled){border-color:var(--blau2);background:#f7f9fc}
+  .opt:disabled{cursor:default}
+  .opt.richtig{border-color:var(--gruen);background:var(--gruen-hell)}
+  .opt.falsch{border-color:var(--rot);background:var(--rot-hell)}
+  .opt.check{display:flex;gap:10px;align-items:center}
+  .opt.check input{width:20px;height:20px;flex:none}
+  .opt.gewaehlt{border-color:var(--blau2);background:#eaf0f8}
+  input.luecke,select.luecke{font:inherit;font-size:1.02rem;border:none;border-bottom:3px solid var(--blau2);background:#eef3fa;padding:2px 8px;width:9em;max-width:60vw;border-radius:6px 6px 0 0;text-align:center}
+  input.luecke:focus,select.luecke:focus{outline:2px solid #8fb0dc}
+  .richtig.luecke{border-color:var(--gruen)!important;background:var(--gruen-hell)!important}
+  .falsch.luecke{border-color:var(--rot)!important;background:var(--rot-hell)!important}
+  .zahl-zeile{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin:10px 0}
+  .zahl-zeile input{width:10em;font-size:1.15rem}
+  .einheit{font-weight:700;color:var(--blau);font-size:1.1rem}
+  .tipps .tipp-box{background:var(--gelb);border-radius:9px;padding:8px 12px;margin:6px 0;font-size:.95rem}
+  table.grid{border-collapse:collapse;margin:8px 0;width:100%}
+  table.grid td{padding:7px 8px;border-bottom:1px solid var(--rand);vertical-align:middle}
+  table.grid td:first-child{font-weight:500}
+  .tfbtn{font:inherit;font-size:.9rem;padding:5px 11px;border-radius:8px;border:2px solid var(--rand);background:#fff;cursor:pointer;margin:2px}
+  .tfbtn.an{border-color:var(--blau2);background:#eaf0f8;font-weight:700}
+  .tfbtn.richtig{border-color:var(--gruen);background:var(--gruen-hell)}
+  .tfbtn.falsch{border-color:var(--rot);background:var(--rot-hell)}
+  .zone{min-height:54px;border:2px dashed var(--rand);border-radius:11px;padding:8px;display:flex;flex-direction:column;gap:7px;margin:8px 0}
+  .zone.ziel{background:#f7f9fc}
+  .zone .leer{color:var(--grau);font-size:.9rem}
+  .tile{background:#fff;border:2px solid var(--blau2);color:var(--blau);border-radius:9px;padding:7px 12px;font:inherit;font-size:.98rem;font-weight:600;cursor:pointer;text-align:left}
+  .tile .nr{display:inline-block;min-width:1.6em;color:var(--orange)}
+  .lueckentext{font-size:1.05rem;line-height:2.3}
+  .fb{margin-top:16px;border-radius:12px;padding:14px 16px;animation:ein .25s ease}
+  @keyframes ein{from{opacity:0;transform:translateY(5px)}to{opacity:1}}
+  .fb.ok{background:var(--gruen-hell);border:2px solid var(--gruen)}
+  .fb.nein{background:#fff;border:2px solid var(--rot)}
+  .fb h4{margin:0 0 6px;font-size:1.1rem}
+  .fb.ok h4{color:var(--gruen)} .fb.nein h4{color:var(--rot)}
+  .fb .abs{margin:10px 0 0;padding:9px 12px;border-radius:9px}
+  .fb .warum{background:var(--rot-hell)}
+  .fb .loesung{background:var(--gruen-hell)}
+  .fb .regel{background:#eaf0f8}
+  .fb .tipp{background:var(--gelb)}
+  .fb .abs b.t{display:block;margin-bottom:3px}
+  .weiter{margin-top:14px}
+  .ergebnis{text-align:center}
+  .ergebnis .gross{font-size:3rem;font-weight:800;color:var(--blau);margin:6px 0}
+  .ergebnis table.tab{max-width:560px;margin:10px auto;text-align:left}
+  .sterne{font-size:2rem;letter-spacing:4px}
+  ul.fehler{text-align:left;background:#fff;border:1px solid var(--rand);border-radius:12px;padding:12px 12px 12px 32px}
+  ul.fehler li{margin:6px 0}
+  .zaehler{display:flex;gap:14px;flex-wrap:wrap;font-size:.95rem;color:var(--grau);margin:4px 0 12px}
+  .zaehler b{color:var(--blau)}
+
+  /* Simulation & Diagramm */
+  .sim{background:#fff;border:1px solid var(--rand);border-radius:var(--radius);padding:14px;margin:14px 0}
+  .sim canvas{width:100%;max-width:520px;display:block;margin:6px auto;border-radius:10px;background:#0f1b2d}
+  .sim .regler{display:flex;align-items:center;gap:10px;flex-wrap:wrap;justify-content:center}
+  .sim input[type=range]{width:min(360px,80vw)}
+  .sim .status{text-align:center;font-weight:600;margin-top:6px;min-height:3em}
+  .kurve svg{width:100%;max-width:620px;display:block;margin:0 auto}
+  .kurve .seg{cursor:pointer}
+  .kurve .seg:hover line,.kurve .seg.an line{stroke-width:9}
+  .kurve-info{min-height:4.5em}
+
+  /* Infoblätter */
+  .blatt{background:#fff;border:1px solid var(--rand);border-radius:var(--radius);padding:16px 20px;margin:16px 0}
+  .blatt h3{margin-top:.2em;border-bottom:2px solid var(--orange);padding-bottom:4px}
+  .check-liste label{display:flex;gap:10px;align-items:flex-start;padding:6px 4px;border-bottom:1px solid #eef1f5;cursor:pointer}
+  .check-liste input{width:19px;height:19px;margin-top:3px;flex:none}
+
+  footer{text-align:center;color:var(--grau);font-size:.8rem;padding:20px}
+  .mini{font-size:.85rem;color:var(--grau)}
+  @media (max-width:520px){html{font-size:16px}.frage .q{font-size:1.07rem}.formel{font-size:1.25rem}}
+  @media print{
+    header,footer,.btn,.no-print,.chips{display:none!important}
+    body{background:#fff;font-size:11pt}
+    main{max-width:none;padding:0}
+    .blatt{border:none;padding:0;margin:0 0 14px;break-inside:avoid}
+    .blatt.neu{break-before:page}
+    .wissen,.merke,.achtung,.beispiel,.alltag,.erweiterung{-webkit-print-color-adjust:exact;print-color-adjust:exact;break-inside:avoid}
+  }
+</style>
+</head>
+<body>
+<header>
+  <div class="kopf">
+    <h1>🔥 Physik 10 · Wärmelehre <span>Teilchenmodell · Aggregatzustände · Temperatur · Wärme · Leistung</span></h1>
+    <button class="home-btn" id="homeBtn" type="button">🏠 Start</button>
+  </div>
+</header>
+<main id="app"><noscript>Bitte JavaScript aktivieren, um die Übungen zu nutzen.</noscript></main>
+<footer>Übungsseite ohne Anmeldung · Es werden keine Daten gesendet · Dein Lernstand bleibt nur auf diesem Gerät gespeichert.</footer>
+
+<script>
+"use strict";
+/* =====================================================================
+   EINSTELLUNGEN
+   ===================================================================== */
+const TESTDATUM = "2026-12-16";          // Datum der Klassenarbeit (für den Countdown)
+const TESTNAME  = "Test am 16.12.";
+
+/* =====================================================================
+   HILFSFUNKTIONEN
+   ===================================================================== */
+const app = document.getElementById("app");
+const store = {
+  get(k){ try{ return JSON.parse(localStorage.getItem("phys10-waerme-"+k)); }catch(e){ return null; } },
+  set(k,v){ try{ localStorage.setItem("phys10-waerme-"+k, JSON.stringify(v)); }catch(e){} }
+};
+function esc(s){ return String(s).replace(/[&<>"]/g, c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c])); }
+function shuffle(a){ a=a.slice(); for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]];} return a; }
+function pick(a){ return a[Math.floor(Math.random()*a.length)]; }
+function ri(a,b){ return a+Math.floor(Math.random()*(b-a+1)); }
+function fmt(x,d){ if(d===undefined) d=2; return Number(x).toLocaleString("de-DE",{maximumFractionDigits:d}); }
+function norm(s){ return String(s).toLowerCase().replace(/,/g,".").replace(/\s+/g," ").replace(/[.!?;]+$/,"").trim(); }
+function parseNum(s){
+  s = String(s).trim().replace(/\s/g,"").replace(/−/g,"-");
+  const m = s.match(/^[-+]?[\d.,]+/); if(!m) return NaN;
+  let t = m[0];
+  if(t.includes(",")) t = t.replace(/\./g,"").replace(",",".");
+  else if(/^[-+]?\d{1,3}(\.\d{3})+$/.test(t)) t = t.replace(/\./g,"");
+  return parseFloat(t);
+}
+const box = (art, titel, inhalt) => `<div class="${art}"><span class="kasten-titel">${titel}</span>${inhalt}</div>`;
+const W  = (t,i)=>box("wissen","📘 Wissen"+(t?": "+t:""),i);
+const M  = (t,i)=>box("merke","📌 Merke"+(t?": "+t:""),i);
+const A  = (t,i)=>box("achtung","⚠️ Achtung – typischer Fehler"+(t?": "+t:""),i);
+const B  = (t,i)=>box("beispiel","✏️ Rechenbeispiel"+(t?": "+t:""),i);
+const AL = (t,i)=>box("alltag","🏠 Im Alltag"+(t?": "+t:""),i);
+const ER = (t,i)=>box("erweiterung","🚀 Erweiterung"+(t?": "+t:""),i);
+function ggfra(g, ges, formel, rechnung, antwort){
+  return `<div class="ggfra"><b>Gegeben:</b><span>${g}</span><b>Gesucht:</b><span>${ges}</span><b>Formel:</b><span class="f">${formel}</span><b>Rechnung:</b><span class="f" style="white-space:normal">${rechnung}</span><b>Antwort:</b><span>${antwort}</span></div>`;
+}
+
+/* =====================================================================
+   STOFFWERTE
+   ===================================================================== */
+const MAT = [
+  {n:"Wasser",    c:4.19, ph:"Wasser im Kochtopf"},
+  {n:"Aluminium", c:0.90, ph:"ein Aluminiumtopf"},
+  {n:"Eisen",     c:0.45, ph:"eine Pfanne aus Eisen"},
+  {n:"Kupfer",    c:0.38, ph:"ein Kupferkessel"},
+  {n:"Ethanol",   c:2.43, ph:"Ethanol in einem Becherglas"},
+  {n:"Olivenöl",  c:1.97, ph:"Olivenöl in einer Pfanne"},
+  {n:"Glas",      c:0.80, ph:"eine Glasschüssel"},
+  {n:"Beton",     c:0.88, ph:"eine Gehwegplatte aus Beton"}
+];
+const GERAETE = [
+  {n:"ein Wasserkocher", P:2000}, {n:"ein Föhn", P:1800}, {n:"ein Staubsauger", P:750},
+  {n:"ein Laptop", P:60}, {n:"eine LED-Lampe", P:9}, {n:"ein Fernseher", P:110},
+  {n:"ein Backofen", P:3000}, {n:"ein Toaster", P:900}, {n:"eine Mikrowelle", P:800}
+];
+const cap = s => s.charAt(0).toUpperCase()+s.slice(1);
+
+/* =====================================================================
+   AUFGABEN-GENERATOREN (Rechenaufgaben mit Zufallszahlen)
+   Jede Funktion liefert eine Aufgabe vom Typ "num".
+   ===================================================================== */
+const GEN = {
+  kelvin:{ name:"Celsius ↔ Kelvin", f(){
+    if(Math.random()<.5){
+      const c = pick([-196,-183,-78,-40,-18,-5,0,12,20,25,37,60,100,180,250,327,660]);
+      const a = c+273.15;
+      return {t:"num", q:`Rechne die Temperatur <span class="f">ϑ = ${fmt(c)} °C</span> in Kelvin um.`, a, unit:"K", tolAbs:0.6,
+        tips:["Kelvin-Temperatur = Celsius-Temperatur + 273 (genauer: 273,15).","Achte auf das Vorzeichen: Bei negativen Celsius-Werten wird trotzdem 273 <i>addiert</i>."],
+        traps:[[c-273.15,"Du hast 273 <b>abgezogen</b>. Von °C nach K wird 273 <b>addiert</b> – Kelvin-Werte sind nie negativ."],[c-273,"Du hast 273 <b>abgezogen</b>. Von °C nach K wird 273 <b>addiert</b>."]],
+        sol:ggfra(`ϑ = ${fmt(c)} °C`,"T in K","T = ϑ + 273,15 K",`T = ${fmt(c)} + 273,15 = ${fmt(a)} K`,`Die Temperatur beträgt ${fmt(a)} K (gerundet ${fmt(Math.round(a))} K).`),
+        e:"<span class='f'>T = ϑ + 273,15</span> und <span class='f'>ϑ = T − 273,15</span>. Temperaturdifferenzen sind in K und °C gleich groß."};
+    } else {
+      const T = pick([0,20,73,77,195,250,273,293,300,310,373,450,500,1000]);
+      const a = T-273.15;
+      return {t:"num", q:`Rechne die Temperatur <span class="f">T = ${fmt(T)} K</span> in Grad Celsius um.`, a, unit:"°C", tolAbs:0.6,
+        tips:["Celsius-Temperatur = Kelvin-Temperatur − 273,15.","Ist der Kelvin-Wert kleiner als 273, ist das Ergebnis in °C negativ."],
+        traps:[[T+273.15,"Du hast 273 <b>addiert</b>. Von K nach °C wird 273 <b>abgezogen</b>."],[T+273,"Du hast 273 <b>addiert</b>. Von K nach °C wird 273 <b>abgezogen</b>."]],
+        sol:ggfra(`T = ${fmt(T)} K`,"ϑ in °C","ϑ = T − 273,15",`ϑ = ${fmt(T)} − 273,15 = ${fmt(a)} °C`,`Das sind ${fmt(a)} °C.`),
+        e:"<span class='f'>ϑ = T − 273,15</span>. 0 K = −273,15 °C ist der absolute Nullpunkt."};
+    }}},
+
+  waerme:{ name:"Wärme Q = c·m·ΔT", f(){
+    const s = pick(MAT); const gramm = Math.random()<.55;
+    const m = gramm ? ri(4,40)*25/1000 : ri(5,30)/10;
+    let T1 = ri(1,6)*5, T2 = T1+ri(3,14)*5; if(s.n!=="Wasser"&&s.n!=="Ethanol"&&s.n!=="Olivenöl"&&Math.random()<.3) T2 = T1+ri(10,40)*5;
+    if(s.n==="Ethanol") T2 = Math.min(T2,75);
+    if(T2<=T1) T2=T1+20;
+    const ab = Math.random()<.3; const dT = T2-T1; const Q = s.c*m*dT;
+    const mstr = gramm ? fmt(m*1000)+" g" : fmt(m)+" kg";
+    const von = ab?T2:T1, bis = ab?T1:T2;
+    return {t:"num", q:`${cap(s.ph)} (<span class="f">m = ${mstr}</span>) ${ab?"kühlt":"wird"} von ${von} °C auf ${bis} °C ${ab?"ab":"erwärmt"}. Wie viel Wärme ${ab?"gibt der Körper dabei ab":"muss zugeführt werden"}? <span class="mini">(c<sub>${s.n}</sub> = ${fmt(s.c)} kJ/(kg·K))</span>`,
+      a:Q, unit:"kJ", tol:0.02,
+      tips:["Formel: Q = c · m · ΔT. Rechne zuerst die Temperaturdifferenz ΔT aus.", gramm?"Die Masse ist in Gramm angegeben – rechne sie in kg um (÷ 1000).":"Setze c in kJ/(kg·K), m in kg und ΔT in K ein – dann kommt Q in kJ heraus."],
+      traps:[[s.c*m*bis,"Du hast mit der <b>Endtemperatur</b> statt mit der <b>Temperaturdifferenz ΔT</b> gerechnet."],[s.c*m*von,"Du hast mit einer <b>Temperatur</b> statt mit der <b>Temperaturdifferenz ΔT</b> gerechnet."]],
+      sol:ggfra(`c = ${fmt(s.c)} kJ/(kg·K); m = ${mstr}${gramm?" = "+fmt(m)+" kg":""}; ΔT = ${T2} °C − ${T1} °C = ${dT} K`,"Q in kJ","Q = c · m · ΔT",
+        `Q = ${fmt(s.c)} kJ/(kg·K) · ${fmt(m)} kg · ${dT} K = ${fmt(Q,1)} kJ`,`${ab?"Es werden":"Es müssen"} etwa ${fmt(Q,1)} kJ Wärme ${ab?"abgegeben":"zugeführt werden"}.`),
+      e:"<span class='f'>Q = c · m · ΔT</span> gilt fürs Erwärmen und fürs Abkühlen. ΔT ist immer die Temperaturdifferenz in K."};
+  }},
+
+  masse:{ name:"Masse berechnen", f(){
+    const m = ri(3,30)/10, T1=ri(2,5)*5, T2=T1+ri(4,14)*5, dT=T2-T1;
+    const Q = Math.round(4.19*m*dT*10)/10; const a = Q/(4.19*dT);
+    return {t:"num", q:`Um Wasser von ${T1} °C auf ${T2} °C zu erwärmen, werden <span class="f">Q = ${fmt(Q,1)} kJ</span> benötigt. Wie groß ist die Masse des Wassers? <span class="mini">(c<sub>Wasser</sub> = 4,19 kJ/(kg·K))</span>`,
+      a, unit:"kg", tol:0.02,
+      tips:["Stelle Q = c · m · ΔT nach m um: Teile beide Seiten durch (c · ΔT).","m = Q : (c · ΔT). ΔT = "+T2+" °C − "+T1+" °C."],
+      traps:[[Q*4.19*dT,"Du hast multipliziert statt dividiert. Richtig: m = Q : (c · ΔT)."],[Q/4.19*dT,"Achtung: Du musst durch das <b>Produkt</b> c · ΔT teilen – also durch c <b>und</b> durch ΔT."]],
+      sol:ggfra(`Q = ${fmt(Q,1)} kJ; c = 4,19 kJ/(kg·K); ΔT = ${dT} K`,"m in kg","m = Q / (c · ΔT)",`m = ${fmt(Q,1)} kJ / (4,19 kJ/(kg·K) · ${dT} K) = ${fmt(a,2)} kg`,`Es waren etwa ${fmt(a,2)} kg (≈ ${fmt(a,1)} Liter) Wasser.`),
+      e:"Umstellen: <span class='f'>m = Q / (c · ΔT)</span>. Bei Wasser gilt: 1 Liter ≈ 1 kg."};
+  }},
+
+  endtemp:{ name:"Endtemperatur", f(){
+    const s = pick(MAT.filter(x=>x.n!=="Ethanol")); const m = ri(2,20)/10; const T1 = ri(2,5)*5; const dT = ri(4,14)*5;
+    const Q = Math.round(s.c*m*dT*10)/10; const d = Q/(s.c*m); const a = T1+d;
+    return {t:"num", q:`${cap(s.ph)} (<span class="f">m = ${fmt(m)} kg</span>, Anfangstemperatur ${T1} °C) nimmt <span class="f">Q = ${fmt(Q,1)} kJ</span> Wärme auf. Welche Endtemperatur erreicht er? <span class="mini">(c<sub>${s.n}</sub> = ${fmt(s.c)} kJ/(kg·K); keine Verluste, kein Aggregatzustandswechsel)</span>`,
+      a, unit:"°C", tol:0.02, tolAbs:0.6,
+      tips:["Berechne zuerst die Temperaturänderung: ΔT = Q : (c · m).","Endtemperatur = Anfangstemperatur + ΔT."],
+      traps:[[d,"Das ist nur die <b>Temperaturänderung ΔT</b>. Du musst noch die Anfangstemperatur ("+T1+" °C) addieren."]],
+      sol:ggfra(`Q = ${fmt(Q,1)} kJ; c = ${fmt(s.c)} kJ/(kg·K); m = ${fmt(m)} kg; ϑ₁ = ${T1} °C`,"Endtemperatur ϑ₂","ΔT = Q / (c · m);  ϑ₂ = ϑ₁ + ΔT",
+        `ΔT = ${fmt(Q,1)} / (${fmt(s.c)} · ${fmt(m)}) K = ${fmt(d,1)} K;  ϑ₂ = ${T1} °C + ${fmt(d,1)} K = ${fmt(a,1)} °C`,`Die Endtemperatur beträgt etwa ${fmt(a,1)} °C.`),
+      e:"<span class='f'>ΔT = Q / (c · m)</span>, danach <span class='f'>ϑ<sub>end</sub> = ϑ<sub>anfang</sub> + ΔT</span>."};
+  }},
+
+  kapazitaet:{ name:"Spez. Wärmekapazität bestimmen", f(){
+    const s = pick(MAT); const m = ri(2,20)/10; const dT = ri(3,12)*5;
+    const Q = Math.round(s.c*m*dT*10)/10; const a = Q/(m*dT);
+    return {t:"num", q:`Ein unbekannter Stoff (<span class="f">m = ${fmt(m)} kg</span>) wird durch Zufuhr von <span class="f">Q = ${fmt(Q,1)} kJ</span> um ${dT} K erwärmt. Berechne die spezifische Wärmekapazität c. <span class="mini">(Um welchen Stoff könnte es sich laut Tabelle handeln?)</span>`,
+      a, unit:"kJ/(kg·K)", tol:0.03,
+      tips:["c = Q : (m · ΔT)","Vergleiche dein Ergebnis anschließend mit der Tabelle der spezifischen Wärmekapazitäten."],
+      sol:ggfra(`Q = ${fmt(Q,1)} kJ; m = ${fmt(m)} kg; ΔT = ${dT} K`,"c","c = Q / (m · ΔT)",`c = ${fmt(Q,1)} kJ / (${fmt(m)} kg · ${dT} K) ≈ ${fmt(a,2)} kJ/(kg·K)`,`c ≈ ${fmt(a,2)} kJ/(kg·K). Laut Tabelle passt das zu <b>${s.n}</b>.`),
+      e:"Die spezifische Wärmekapazität ist eine <b>Stoffeigenschaft</b>. Mit <span class='f'>c = Q / (m · ΔT)</span> kann man einen Stoff erkennen."};
+  }},
+
+  energie:{ name:"Energie E = P·t", f(){
+    const g = pick(GERAETE);
+    if(g.P>=500 && Math.random()<.5){
+      const t = ri(1,12)*5; const a = g.P*t*60/1000;
+      return {t:"num", q:`${cap(g.n)} (<span class="f">P = ${fmt(g.P)} W</span>) ist ${t} Minuten in Betrieb. Wie viel elektrische Energie wird umgesetzt? Gib das Ergebnis in <b>kJ</b> an.`,
+        a, unit:"kJ", tol:0.01,
+        tips:["E = P · t. Rechne die Zeit in Sekunden um (1 min = 60 s).","W · s = J; teile am Ende durch 1000, um kJ zu erhalten."],
+        sol:ggfra(`P = ${fmt(g.P)} W; t = ${t} min = ${t*60} s`,"E in kJ","E = P · t",`E = ${fmt(g.P)} W · ${t*60} s = ${fmt(g.P*t*60)} J = ${fmt(a)} kJ`,`Es werden ${fmt(a)} kJ elektrische Energie umgesetzt.`),
+        e:"<span class='f'>E = P · t</span>; 1 W · 1 s = 1 J (Joule = Wattsekunde)."};
+    } else {
+      const klein = g.P<200; const h = klein ? ri(2,8)*30 : ri(1,6)/2; const a = g.P/1000*h;
+      return {t:"num", q:`${cap(g.n)} (<span class="f">P = ${fmt(g.P)} W</span>) läuft ${klein?"einen Monat lang (30 Tage) jeden Tag "+fmt(h/30)+" Stunden":fmt(h)+" Stunden"}. Wie viel Energie wird umgesetzt? Gib das Ergebnis in <b>kWh</b> an.`,
+        a, unit:"kWh", tol:0.01,
+        tips:["E = P · t. Rechne die Leistung in kW um (÷ 1000)"+(klein?" und berechne die Gesamtzeit in Stunden.":"."),"kW · h = kWh."],
+        sol:ggfra(`P = ${fmt(g.P)} W = ${fmt(g.P/1000,3)} kW; t = ${klein?fmt(h/30)+" h · 30 = ":""}${fmt(h)} h`,"E in kWh","E = P · t",`E = ${fmt(g.P/1000,3)} kW · ${fmt(h)} h = ${fmt(a,3)} kWh`,`Es werden ${fmt(a,3)} kWh umgesetzt.`),
+        e:"<span class='f'>E = P · t</span>. Mit P in kW und t in h kommt E direkt in kWh heraus."};
+    }
+  }},
+
+  zeit:{ name:"Zeit t = E/P", f(){
+    const g = pick(GERAETE.filter(x=>x.P>=500)); const t = ri(2,40)*15; const E = g.P*t/1000;
+    return {t:"num", q:`${cap(g.n)} mit <span class="f">P = ${fmt(g.P)} W</span> setzt <span class="f">E = ${fmt(E)} kJ</span> Energie um. Wie lange war das Gerät eingeschaltet? Gib das Ergebnis in <b>Sekunden</b> an.`,
+      a:t, unit:"s", tol:0.01,
+      tips:["Stelle E = P · t nach t um: t = E : P.","Rechne E in J um (kJ · 1000), dann ergibt J : W genau Sekunden."],
+      sol:ggfra(`E = ${fmt(E)} kJ = ${fmt(E*1000)} J; P = ${fmt(g.P)} W`,"t in s","t = E / P",`t = ${fmt(E*1000)} J / ${fmt(g.P)} W = ${fmt(t)} s`,`Das Gerät war ${fmt(t)} s (= ${fmt(t/60,2)} min) eingeschaltet.`),
+      e:"<span class='f'>t = E / P</span>; J / W = s."};
+  }},
+
+  leistung:{ name:"Leistung P = E/t", f(){
+    const P = pick([40,60,100,250,500,750,1200,1500,2000,2400]); const tmin = ri(1,10); const E = P*tmin*60/1000;
+    return {t:"num", q:`Ein Gerät setzt in ${tmin} Minute${tmin>1?"n":""} <span class="f">E = ${fmt(E)} kJ</span> elektrische Energie um. Berechne seine Leistung in <b>Watt</b>.`,
+      a:P, unit:"W", tol:0.01,
+      tips:["P = E : t. Rechne E in J und t in s um.","1 W = 1 J/s."],
+      sol:ggfra(`E = ${fmt(E)} kJ = ${fmt(E*1000)} J; t = ${tmin} min = ${tmin*60} s`,"P in W","P = E / t",`P = ${fmt(E*1000)} J / ${tmin*60} s = ${fmt(P)} W`,`Die Leistung beträgt ${fmt(P)} W.`),
+      e:"<span class='f'>P = E / t</span>; Einheit Watt: 1 W = 1 J/s."};
+  }},
+
+  kosten:{ name:"Stromkosten", f(){
+    const g = pick(GERAETE); const h = g.P>=1500 ? ri(1,4)/4 : g.P>=500 ? ri(1,4)/2 : ri(2,8);
+    const tage = pick([30,365]); const preis = ri(30,42); const E = g.P/1000*h*tage; const a = E*preis/100;
+    return {t:"num", q:`${cap(g.n)} (<span class="f">P = ${fmt(g.P)} W</span>) ist ${tage===30?"30 Tage lang":"ein Jahr lang (365 Tage)"} jeden Tag ${fmt(h)} Stunden in Betrieb. Eine Kilowattstunde kostet ${preis} Cent. Wie hoch sind die Stromkosten in <b>Euro</b>?`,
+      a, unit:"€", tol:0.02,
+      tips:["Berechne zuerst die Energie in kWh: E = P (in kW) · Gesamtzeit (in h).","Kosten = Energie in kWh · Preis pro kWh. Achtung: Cent in Euro umrechnen (÷ 100)."],
+      traps:[[E*preis,"Du hast das Ergebnis in <b>Cent</b> angegeben. Teile durch 100, um Euro zu erhalten."]],
+      sol:ggfra(`P = ${fmt(g.P/1000,3)} kW; t = ${fmt(h)} h · ${tage} = ${fmt(h*tage)} h; Preis = ${preis} ct/kWh = ${fmt(preis/100)} €/kWh`,"Kosten in €","E = P · t;  Kosten = E · Preis",
+        `E = ${fmt(g.P/1000,3)} kW · ${fmt(h*tage)} h = ${fmt(E,2)} kWh;  Kosten = ${fmt(E,2)} kWh · ${fmt(preis/100)} €/kWh = ${fmt(a,2)} €`,`Die Stromkosten betragen etwa ${fmt(a,2)} €.`),
+      e:"Kosten = Energie (in kWh) · Preis pro kWh."};
+  }},
+
+  kocher:{ name:"Wasserkocher (Kombiaufgabe)", f(){
+    const V = ri(5,17)/10, T1 = ri(8,22), P = pick([1800,2000,2200,2400,3000]), eta = pick([1,0.9,0.85,0.95,0.8]);
+    const Q = 4.19*V*(100-T1); const a = Q*1000/(eta*P);
+    return {t:"num", k:true, q:`Ein Wasserkocher (<span class="f">P = ${fmt(P)} W</span>) erhitzt ${fmt(V)} Liter Wasser von ${T1} °C bis zum Sieden (100 °C). ${eta===1?"Rechne verlustfrei (η = 100 %).":"Der Wirkungsgrad beträgt η = "+fmt(eta*100)+" %."} Wie lange dauert das? Gib das Ergebnis in <b>Sekunden</b> an.`,
+      a, unit:"s", tol:0.03,
+      tips:["Schritt 1: Benötigte Wärme Q = c · m · ΔT (1 Liter Wasser ≈ 1 kg, c = 4,19 kJ/(kg·K)).", eta===1?"Schritt 2: t = Q : P (Q in J umrechnen!).":"Schritt 2: Nutzbare Leistung P_nutz = η · P. Schritt 3: t = Q : P_nutz (Q in J!)."],
+      traps:[[Q*1000/P,"Du hast den <b>Wirkungsgrad</b> nicht berücksichtigt. Nur η · P kommt beim Wasser an – es dauert also länger."],[Q*1000*eta/P,"Du hast mit dem Wirkungsgrad multipliziert statt dividiert. Weil Verluste auftreten, dauert es <b>länger</b>: t = Q / (η · P)."]],
+      sol:ggfra(`m = ${fmt(V)} kg; ΔT = 100 °C − ${T1} °C = ${100-T1} K; c = 4,19 kJ/(kg·K); P = ${fmt(P)} W; η = ${fmt(eta*100)} %`,"t in s",
+        "Q = c · m · ΔT;  P<sub>nutz</sub> = η · P;  t = Q / P<sub>nutz</sub>",
+        `Q = 4,19 · ${fmt(V)} · ${100-T1} kJ = ${fmt(Q,1)} kJ = ${fmt(Q*1000,0)} J;  P<sub>nutz</sub> = ${fmt(eta)} · ${fmt(P)} W = ${fmt(eta*P)} W;  t = ${fmt(Q*1000,0)} J / ${fmt(eta*P)} W ≈ ${fmt(a,0)} s`,
+        `Das Wasser kocht nach etwa ${fmt(a,0)} s (≈ ${fmt(a/60,1)} min).`),
+      e:"Kombiaufgabe: Erst die Wärme <span class='f'>Q = c·m·ΔT</span>, dann <span class='f'>t = Q / (η·P)</span>."};
+  }},
+
+  wirkungsgrad:{ name:"Wirkungsgrad η", f(){
+    const d = pick([
+      {n:"Eine Glühlampe", zu:pick([40,60,75,100]), eta:[3,5], nutz:"Lichtleistung"},
+      {n:"Eine LED-Lampe", zu:pick([5,8,10,12]), eta:[30,40], nutz:"Lichtleistung"},
+      {n:"Ein Elektromotor", zu:pick([400,800,1200,2000]), eta:[80,95], nutz:"mechanische Leistung"},
+      {n:"Ein Wasserkocher", zu:pick([1800,2000,2200]), eta:[85,95], nutz:"Leistung, die im Wasser ankommt"},
+      {n:"Ein Automotor", zu:pick([60,80,100,120]), eta:[25,35], nutz:"mechanische Leistung", kw:true}
+    ]);
+    const eta = ri(d.eta[0],d.eta[1]); const nutz = d.zu*eta/100; const u = d.kw?"kW":"W";
+    return {t:"num", q:`${d.n} nimmt eine Leistung von <span class="f">${fmt(d.zu)} ${u}</span> auf. Die ${d.nutz} beträgt <span class="f">${fmt(nutz,2)} ${u}</span>. Berechne den Wirkungsgrad in <b>Prozent</b>.`,
+      a:eta, unit:"%", tol:0.01, tolAbs:0.3,
+      tips:["η = P_nutz : P_zu","Multipliziere das Ergebnis mit 100, um Prozent zu erhalten."],
+      traps:[[d.zu/nutz*100,"Du hast den Bruch umgedreht. Richtig: η = <b>Nutzen</b> : <b>Aufwand</b> – das Ergebnis ist immer kleiner als 100 %."]],
+      sol:ggfra(`P<sub>zu</sub> = ${fmt(d.zu)} ${u}; P<sub>nutz</sub> = ${fmt(nutz,2)} ${u}`,"η in %","η = P<sub>nutz</sub> / P<sub>zu</sub>",`η = ${fmt(nutz,2)} / ${fmt(d.zu)} = ${fmt(eta/100,2)} = ${eta} %`,`Der Wirkungsgrad beträgt ${eta} %. Die restlichen ${100-eta} % werden hauptsächlich als Wärme an die Umgebung abgegeben.`),
+      e:"<span class='f'>η = E<sub>nutz</sub> / E<sub>zu</sub> = P<sub>nutz</sub> / P<sub>zu</sub></span>; η ist immer kleiner als 1 (100 %)."};
+  }},
+
+  schmelz:{ name:"Schmelzwärme (Erweiterung)", f(){
+    const m = ri(1,20)/10; const a = 334*m;
+    return {t:"num", k:true, q:`${fmt(m)} kg Eis von 0 °C sollen vollständig zu Wasser von 0 °C geschmolzen werden. Wie viel Energie ist nötig? <span class="mini">(spezifische Schmelzwärme von Eis: q<sub>s</sub> = 334 kJ/kg)</span>`,
+      a, unit:"kJ", tol:0.02,
+      tips:["Beim Schmelzen bleibt die Temperatur gleich – du brauchst also <b>nicht</b> Q = c · m · ΔT.","Q = q_s · m"],
+      sol:ggfra(`m = ${fmt(m)} kg; q<sub>s</sub> = 334 kJ/kg`,"Q in kJ","Q = q<sub>s</sub> · m",`Q = 334 kJ/kg · ${fmt(m)} kg = ${fmt(a)} kJ`,`Zum Schmelzen sind ${fmt(a)} kJ nötig.`),
+      e:"Beim Aggregatzustandswechsel ändert sich die Temperatur nicht: <span class='f'>Q = q<sub>s</sub> · m</span> (Schmelzen) bzw. <span class='f'>Q = q<sub>v</sub> · m</span> (Verdampfen)."};
+  }}
+};
+
+/* =====================================================================
+   INHALTE DER THEMEN
+   Fragetypen:
+   mc    : {t:"mc", q, o:[[Text, richtig?, Erklärung-wenn-gewählt]], e}
+   multi : {t:"multi", q, o:[[Text, gehört dazu?, Erklärung]], e}
+   tf    : {t:"tf", q, s:[[Aussage, wahr?, Erklärung]], e}
+   match : {t:"match", q, pairs:[[links, rechts]], e}
+   ord   : {t:"ord", q, tiles:[richtige Reihenfolge], w, e}
+   gap   : {t:"gap", q:"Text mit {Antwort|Alternative}", e}
+   num   : {t:"num", q, a, unit, tol, tips, sol, e}
+   gen   : {t:"gen", g:"Name des Generators"}  → zufällige Rechenaufgabe
+   k:true markiert eine Knobelaufgabe.
+   ===================================================================== */
+const TOPICS = [
+/* ------------------------------------------------------------------ */
+{ id:"teilchen", icon:"⚛️", title:"Teilchenmodell", kurz:"Woraus Stoffe bestehen und wie sich Teilchen bewegen",
+  tipp:"Teilchen = immer in Bewegung, dazwischen <b>nichts</b>, Anziehungskräfte halten sie zusammen. Wärmer = <b>schneller</b>, nicht größer!",
+  wissen:()=> W("Die vier Grundaussagen des Teilchenmodells",`<ol>
+      <li>Alle Stoffe bestehen aus <b>kleinsten Teilchen</b> (Atome oder Moleküle). Die Teilchen eines Reinstoffs sind untereinander gleich.</li>
+      <li>Zwischen den Teilchen ist <b>nichts</b> – leerer Raum (auch keine Luft!).</li>
+      <li>Die Teilchen sind in <b>ständiger, ungeordneter Bewegung</b>. Je höher die Temperatur, desto schneller bewegen sie sich im Mittel.</li>
+      <li>Zwischen den Teilchen wirken <b>Anziehungskräfte</b> (Kohäsionskräfte). Sie sind umso stärker, je näher die Teilchen beieinander sind.</li></ol>`)
+   + `<h3>Belege für die Teilchenbewegung</h3>`
+   + `<div class="scroll"><table class="tab"><tr><th>Beobachtung</th><th>Erklärung im Teilchenmodell</th></tr>
+      <tr><td><b>Diffusion</b>: Ein Tropfen Tinte verteilt sich ohne Umrühren im Wasser; Parfümduft breitet sich im Raum aus.</td><td>Die Teilchen bewegen sich ungeordnet, stoßen zusammen und vermischen sich dadurch von selbst. In warmem Wasser geht es schneller, weil die Teilchen schneller sind.</td></tr>
+      <tr><td><b>Brownsche Bewegung</b>: Fetttröpfchen in Milch zittern unter dem Mikroskop unregelmäßig hin und her.</td><td>Die unsichtbaren Wasserteilchen stoßen unregelmäßig von allen Seiten gegen die viel größeren Fetttröpfchen.</td></tr>
+      <tr><td><b>Volumenverringerung</b>: 50 ml Wasser + 50 ml Ethanol ergeben nur ca. 96 ml.</td><td>Die Teilchen sind unterschiedlich groß. Die kleineren Teilchen füllen teilweise die Lücken zwischen den größeren.</td></tr></table></div>`
+   + `<div id="sim"></div>`
+   + W("Wärmeausdehnung",`<p>Fast alle Stoffe dehnen sich beim Erwärmen aus und ziehen sich beim Abkühlen zusammen. Grund: Die Teilchen bewegen sich heftiger und brauchen dadurch <b>mehr Platz</b> – ihr mittlerer Abstand wird größer.</p>`)
+   + A("Die Teilchen werden nicht größer!",`<p>Beim Erwärmen werden die <b>Abstände</b> zwischen den Teilchen größer, nicht die Teilchen selbst. Es kommen auch keine neuen Teilchen hinzu.</p>`)
+   + M("Grenzen des Modells",`<p>Ein einzelnes Teilchen hat <b>keine Farbe, keine Temperatur</b> und keinen Aggregatzustand. Es kann nicht schmelzen, nicht heiß sein und sich nicht ausdehnen. Diese Eigenschaften gibt es nur, wenn <b>sehr viele Teilchen</b> zusammen betrachtet werden.</p>`)
+   + AL("",`<p>Brücken und Bahnschienen haben <b>Dehnungsfugen</b>, Stromleitungen hängen im Sommer stärker durch, ein Luftballon schrumpft im Kühlschrank, Schraubdeckel lassen sich unter heißem Wasser leichter öffnen.</p>`),
+  init(){ simulation(document.getElementById("sim")); },
+  qs:[
+    {t:"mc", q:"Warum verteilt sich ein Tropfen Tinte im Wasser auch ohne Umrühren?", o:[
+      ["Weil sich die Teilchen ständig ungeordnet bewegen und sich dadurch vermischen.",true,""],
+      ["Weil die Tinte schwerer als Wasser ist und deshalb absinkt.",false,"Das Absinken erklärt nicht, warum sich die Farbe am Ende <b>gleichmäßig</b> im ganzen Glas verteilt – auch nach oben."],
+      ["Weil die Tintenteilchen im Wasser größer werden.",false,"Teilchen verändern ihre Größe nicht. Das Vermischen kommt von der Teilchen<b>bewegung</b>."],
+      ["Weil Wasser die Tinte anzieht wie ein Magnet.",false,"Es gibt keine magnetische Anziehung. Ursache ist die ungeordnete Bewegung der Teilchen (Diffusion)."]],
+     e:"Diffusion: Durch ihre ständige, ungeordnete Bewegung vermischen sich Teilchen verschiedener Stoffe von selbst."},
+    {t:"mc", q:"Warum dehnt sich ein Metallstab beim Erwärmen aus?", o:[
+      ["Die Teilchen schwingen heftiger und brauchen mehr Platz – die Abstände werden größer.",true,""],
+      ["Die Teilchen werden beim Erwärmen größer.",false,"Das ist der häufigste Fehler! Die Teilchen selbst bleiben gleich groß – nur ihre <b>Abstände</b> wachsen."],
+      ["Durch die Wärme entstehen neue Metallteilchen.",false,"Die Anzahl der Teilchen bleibt gleich – die Masse ändert sich ja auch nicht."],
+      ["Wärme ist ein Stoff, der sich zwischen die Teilchen schiebt.",false,"Wärme ist kein Stoff, sondern übertragene <b>Energie</b>."]],
+     e:"Höhere Temperatur → heftigere Teilchenbewegung → größere mittlere Abstände → der Körper dehnt sich aus."},
+    {t:"tf", q:"Richtig oder falsch? Entscheide bei jeder Aussage.", s:[
+      ["Zwischen den Teilchen eines Stoffes befindet sich Luft.",false,"Zwischen den Teilchen ist <b>nichts</b> (leerer Raum). Luft besteht selbst aus Teilchen."],
+      ["Auch in festen Körpern bewegen sich die Teilchen.",true,"Sie schwingen um ihre festen Plätze im Gitter."],
+      ["Ein einzelnes Wasserteilchen ist flüssig.",false,"Ein einzelnes Teilchen hat keinen Aggregatzustand – das ist eine Eigenschaft vieler Teilchen zusammen."],
+      ["Bei höherer Temperatur bewegen sich die Teilchen im Mittel schneller.",true,"Genau das ist die Bedeutung der Temperatur im Teilchenmodell."],
+      ["Bei 0 °C stehen alle Teilchen still.",false,"Bei 0 °C bewegen sich die Teilchen noch sehr lebhaft. Minimal ist die Bewegung erst am absoluten Nullpunkt (−273,15 °C)."]],
+     e:"Teilchen: immer in Bewegung, dazwischen leerer Raum, Eigenschaften wie Temperatur oder Aggregatzustand gibt es nur für viele Teilchen."},
+    {t:"mc", q:"Ein Teebeutel färbt heißes Wasser deutlich schneller als kaltes Wasser. Warum?", o:[
+      ["Im heißen Wasser bewegen sich die Teilchen schneller, daher läuft die Diffusion schneller ab.",true,""],
+      ["Im heißen Wasser sind die Teilchen größer und nehmen mehr Farbe auf.",false,"Teilchen werden nicht größer, wenn es wärmer wird."],
+      ["Heißes Wasser hat mehr Teilchen als kaltes Wasser.",false,"Bei gleicher Menge ist die Teilchenanzahl gleich – nur ihre Geschwindigkeit ist unterschiedlich."],
+      ["Kaltes Wasser stößt die Farbteilchen ab.",false,"Es gibt keine solche Abstoßung. Entscheidend ist die Geschwindigkeit der Teilchen."]],
+     e:"Je höher die Temperatur, desto schneller bewegen sich die Teilchen – Diffusion läuft schneller ab."},
+    {t:"mc", q:"Mischt man 50 ml Wasser mit 50 ml Ethanol (Alkohol), erhält man nur etwa 96 ml. Wie erklärt das Teilchenmodell das?", o:[
+      ["Die Teilchen sind unterschiedlich groß; kleinere Teilchen füllen Lücken zwischen den größeren.",true,""],
+      ["Ein Teil der Teilchen wird beim Mischen vernichtet.",false,"Teilchen verschwinden nicht – die Masse bleibt gleich (100 ml Wasser + Ethanol wiegen genauso viel wie vorher)."],
+      ["Die Teilchen schrumpfen beim Mischen.",false,"Teilchen ändern ihre Größe nicht."],
+      ["Die Luft zwischen den Teilchen entweicht.",false,"Zwischen den Teilchen ist keine Luft, sondern leerer Raum."]],
+     e:"Teilchen verschiedener Stoffe können unterschiedlich groß sein – beim Mischen können sie sich ineinander „verschachteln“."},
+    {t:"mc", q:"Unter dem Mikroskop sieht man, dass Fetttröpfchen in Milch ständig unregelmäßig zittern (Brownsche Bewegung). Was ist die Ursache?", o:[
+      ["Unsichtbare Wasserteilchen stoßen unregelmäßig von allen Seiten gegen die Fetttröpfchen.",true,""],
+      ["Die Fetttröpfchen sind Lebewesen und bewegen sich selbst.",false,"Brown dachte das zuerst auch – aber auch Staub- oder Rußteilchen zeigen diese Bewegung. Ursache sind Stöße der Wasserteilchen."],
+      ["Das Licht des Mikroskops schiebt die Tröpfchen an.",false,"Die Bewegung gibt es auch ohne starke Beleuchtung. Ursache sind die Stöße der Wasserteilchen."],
+      ["Die Milch wurde vorher umgerührt.",false,"Die Bewegung hört nie auf – auch nach Stunden nicht. Sie kommt von der Teilchenbewegung."]],
+     e:"Brownsche Bewegung: sichtbarer Beleg für die ungeordnete Bewegung der (unsichtbaren) Teilchen."},
+    {t:"gap", q:"Alle Stoffe bestehen aus kleinsten {Teilchen}. Diese sind in ständiger {Bewegung}. Zwischen ihnen wirken {Anziehungskräfte|Kräfte|Anziehungskraft|Kohäsionskräfte}. Je höher die {Temperatur}, desto schneller bewegen sie sich. Zwischen den Teilchen befindet sich {nichts|leerer Raum|leerer raum|vakuum}.",
+     e:"Die vier Grundaussagen: Teilchen – Bewegung – Anziehungskräfte – leerer Raum dazwischen."},
+    {t:"multi", q:"Welche Beobachtungen sind Belege für die Bewegung der Teilchen? (Mehrere Antworten möglich)", o:[
+      ["Parfümduft breitet sich im ganzen Raum aus.",true,"Diffusion: Die Duftteilchen verteilen sich durch ihre Bewegung."],
+      ["Ein Zuckerwürfel löst sich in Tee auch ohne Umrühren langsam auf.",true,"Auch das ist Diffusion."],
+      ["Fetttröpfchen in Milch zittern unter dem Mikroskop.",true,"Brownsche Bewegung."],
+      ["Ein Stein fällt nach unten.",false,"Das liegt an der Gewichtskraft, nicht an der Teilchenbewegung."],
+      ["Ein Magnet zieht einen Nagel an.",false,"Das ist Magnetismus und hat mit der Teilchenbewegung nichts zu tun."]],
+     e:"Diffusion und Brownsche Bewegung sind die wichtigsten Belege für die Teilchenbewegung."},
+    {t:"mc", q:"Ein aufgeblasener Luftballon wird in den Kühlschrank gelegt und schrumpft. Erkläre mit dem Teilchenmodell.", o:[
+      ["Die Luftteilchen werden langsamer und stoßen seltener und schwächer gegen die Hülle.",true,""],
+      ["Die Luftteilchen werden in der Kälte kleiner.",false,"Teilchen ändern ihre Größe nicht – sie werden nur langsamer."],
+      ["Kälte dringt in den Ballon ein und drückt ihn zusammen.",false,"„Kälte“ ist physikalisch nichts, was fließen kann. Der Luft wird Energie entzogen."],
+      ["Luftteilchen entweichen durch die Hülle.",false,"Holt man den Ballon wieder heraus, wird er wieder größer – es sind also keine Teilchen verloren gegangen."]],
+     e:"Abkühlen → Teilchen langsamer → kleinere Abstände bzw. weniger Druck auf die Hülle → das Volumen wird kleiner."},
+    {t:"mc", q:"Welche Aussage überschreitet die <b>Grenzen</b> des Teilchenmodells?", k:true, o:[
+      ["Die Teilchen von heißem Tee sind heiß.",true,""],
+      ["Die Teilchen von heißem Tee bewegen sich schneller als die von kaltem Tee.",false,"Diese Aussage ist korrekt: Temperatur hängt mit der Geschwindigkeit der Teilchen zusammen."],
+      ["Zwischen den Teilchen des Tees ist leerer Raum.",false,"Diese Aussage ist korrekt."],
+      ["Tee- und Zuckerteilchen vermischen sich durch ihre Bewegung.",false,"Diese Aussage ist korrekt (Diffusion)."]],
+     e:"Einzelne Teilchen haben keine Temperatur und keine Farbe. Temperatur beschreibt die mittlere Bewegungsenergie <b>vieler</b> Teilchen."},
+    {t:"mc", q:"Warum haben Brücken sogenannte Dehnungsfugen?", o:[
+      ["Weil sich das Material bei Hitze ausdehnt und sonst Risse oder Verformungen entstehen würden.",true,""],
+      ["Damit Regenwasser abfließen kann.",false,"Dafür gibt es Abläufe. Dehnungsfugen geben dem Material Platz zum Ausdehnen."],
+      ["Damit die Brücke beim Darüberfahren federt.",false,"Dehnungsfugen sollen nicht federn, sondern die Wärmeausdehnung auffangen."],
+      ["Weil Stahl im Winter größer wird.",false,"Im Winter zieht sich Stahl zusammen – im Sommer dehnt er sich aus."]],
+     e:"Wärmeausdehnung muss in der Technik berücksichtigt werden (Dehnungsfugen, durchhängende Leitungen, Bimetall)."}
+  ]},
+/* ------------------------------------------------------------------ */
+{ id:"aggregat", icon:"🧊", title:"Aggregatzustände", kurz:"fest, flüssig, gasförmig – und die Übergänge dazwischen",
+  tipp:"Energie <b>rein</b>: Schmelzen, Verdampfen, Sublimieren. Energie <b>raus</b>: Erstarren, Kondensieren, Resublimieren. Während des Übergangs bleibt die Temperatur <b>konstant</b>.",
+  wissen:()=> W("Die drei Aggregatzustände im Teilchenmodell",`<div class="scroll"><table class="tab">
+      <tr><th></th><th>fest 🧊</th><th>flüssig 💧</th><th>gasförmig 💨</th></tr>
+      <tr><td><b>Form</b></td><td>fest</td><td>passt sich dem Gefäß an</td><td>füllt jeden Raum aus</td></tr>
+      <tr><td><b>Volumen</b></td><td>fest</td><td>fest (kaum zusammendrückbar)</td><td>veränderlich (leicht zusammendrückbar)</td></tr>
+      <tr><td><b>Anordnung</b></td><td>regelmäßig (Gitter), dicht gepackt</td><td>ungeordnet, dicht beieinander</td><td>ungeordnet, große Abstände</td></tr>
+      <tr><td><b>Bewegung</b></td><td>schwingen um feste Plätze</td><td>gegeneinander verschiebbar</td><td>schnell und frei, stoßen zusammen</td></tr>
+      <tr><td><b>Anziehungskräfte</b></td><td>groß</td><td>mittel</td><td>sehr klein</td></tr></table></div>`)
+   + W("Übergänge zwischen den Aggregatzuständen",`<div class="scroll"><table class="tab">
+      <tr><th>Übergang</th><th>Name</th><th>Energie</th></tr>
+      <tr><td>fest → flüssig</td><td><b>Schmelzen</b></td><td>wird zugeführt ⬆️</td></tr>
+      <tr><td>flüssig → fest</td><td><b>Erstarren</b> (Gefrieren)</td><td>wird abgegeben ⬇️</td></tr>
+      <tr><td>flüssig → gasförmig</td><td><b>Verdampfen</b> (Sieden / Verdunsten)</td><td>wird zugeführt ⬆️</td></tr>
+      <tr><td>gasförmig → flüssig</td><td><b>Kondensieren</b></td><td>wird abgegeben ⬇️</td></tr>
+      <tr><td>fest → gasförmig</td><td><b>Sublimieren</b></td><td>wird zugeführt ⬆️</td></tr>
+      <tr><td>gasförmig → fest</td><td><b>Resublimieren</b></td><td>wird abgegeben ⬇️</td></tr></table></div>`)
+   + M("Temperatur beim Übergang",`<p>Während ein Stoff schmilzt oder siedet, bleibt seine <b>Temperatur konstant</b>, obwohl weiter Energie zugeführt wird. Die Energie wird gebraucht, um die <b>Anziehungskräfte zwischen den Teilchen zu überwinden</b>. Die <b>innere Energie steigt</b>, die Temperatur nicht.</p><p>Schmelztemperatur = Erstarrungstemperatur; Siedetemperatur = Kondensationstemperatur.</p>`)
+   + `<h3>Interaktiv: Die Erwärmungskurve von Wasser</h3><p class="mini">Einem Eisblock (−20 °C) wird gleichmäßig Energie zugeführt. Tippe auf einen Abschnitt der Kurve.</p><div class="kurve box" id="kurve"></div>`
+   + W("Sieden und Verdunsten",`<p><b>Sieden</b> findet bei der Siedetemperatur im ganzen Flüssigkeitsvolumen statt – es bilden sich Dampfblasen.<br><b>Verdunsten</b> findet <b>unterhalb</b> der Siedetemperatur an der Oberfläche statt: Nur die schnellsten Teilchen können die Flüssigkeit verlassen. Die zurückbleibenden Teilchen sind im Mittel langsamer – die Flüssigkeit kühlt ab (<b>Verdunstungskälte</b>, z. B. beim Schwitzen).</p>`)
+   + A("Siedetemperatur hängt vom Luftdruck ab",`<p>100 °C gilt nur bei normalem Luftdruck. Auf der Zugspitze (niedriger Luftdruck) siedet Wasser schon bei ca. 90 °C, im Schnellkochtopf (hoher Druck) erst bei ca. 120 °C.</p>`)
+   + W("Schmelz- und Siedetemperaturen (bei Normaldruck)",`<div class="scroll"><table class="tab"><tr><th>Stoff</th><th>Schmelztemperatur</th><th>Siedetemperatur</th></tr>
+      <tr><td>Wasser</td><td>0 °C</td><td>100 °C</td></tr><tr><td>Ethanol</td><td>−114 °C</td><td>78 °C</td></tr>
+      <tr><td>Quecksilber</td><td>−39 °C</td><td>357 °C</td></tr><tr><td>Sauerstoff</td><td>−218 °C</td><td>−183 °C</td></tr>
+      <tr><td>Blei</td><td>327 °C</td><td>1749 °C</td></tr><tr><td>Eisen</td><td>1538 °C</td><td>2862 °C</td></tr></table></div>`)
+   + ER("Die Anomalie des Wassers",`<p>Wasser hat bei <b>4 °C</b> seine größte Dichte. Eis hat eine kleinere Dichte als flüssiges Wasser, weil die Wasserteilchen im Eis ein Gitter mit Hohlräumen bilden. Darum schwimmt Eis, Seen frieren von oben zu und am Grund bleibt 4 °C kaltes Wasser – Fische überleben den Winter.</p>`),
+  init(){ kurve(document.getElementById("kurve")); },
+  qs:[
+    {t:"match", q:"Ordne jedem Übergang den richtigen Namen zu.", pairs:[
+      ["fest → flüssig","Schmelzen"],["flüssig → fest","Erstarren"],["flüssig → gasförmig","Verdampfen"],
+      ["gasförmig → flüssig","Kondensieren"],["fest → gasförmig","Sublimieren"],["gasförmig → fest","Resublimieren"]],
+     e:"Schmelzen ↔ Erstarren, Verdampfen ↔ Kondensieren, Sublimieren ↔ Resublimieren."},
+    {t:"multi", q:"Bei welchen Übergängen muss dem Stoff Energie <b>zugeführt</b> werden?", o:[
+      ["Schmelzen",true,"Die Anziehungskräfte im Gitter müssen überwunden werden."],
+      ["Verdampfen",true,"Die Teilchen müssen sich ganz voneinander lösen – dafür braucht man besonders viel Energie."],
+      ["Sublimieren",true,"Direkt von fest zu gasförmig – Energie wird zugeführt."],
+      ["Kondensieren",false,"Beim Kondensieren wird Energie <b>abgegeben</b> (deshalb können Dampfverbrennungen so schlimm sein)."],
+      ["Erstarren",false,"Beim Erstarren wird Energie <b>abgegeben</b>."],
+      ["Resublimieren",false,"Beim Resublimieren wird Energie <b>abgegeben</b>."]],
+     e:"Richtung „mehr Unordnung“ (fest → flüssig → gasförmig) braucht Energie, die Gegenrichtung gibt Energie ab."},
+    {t:"mc", q:"Eis von 0 °C wird gleichmäßig erwärmt und schmilzt. Was zeigt das Thermometer, solange noch Eis im Wasser ist?", o:[
+      ["Die Temperatur bleibt bei 0 °C.",true,""],
+      ["Die Temperatur steigt langsam an.",false,"Solange noch Eis vorhanden ist, wird die zugeführte Energie zum Schmelzen gebraucht – die Temperatur bleibt konstant."],
+      ["Die Temperatur sinkt, weil das Eis kühlt.",false,"Es wird Energie zugeführt, die Temperatur sinkt nicht. Sie bleibt beim Schmelzen konstant."],
+      ["Die Temperatur steigt sprunghaft auf 100 °C.",false,"Nein – zuerst muss alles Eis geschmolzen sein, dann wird das Wasser langsam wärmer."]],
+     e:"Während eines Aggregatzustandswechsels bleibt die Temperatur konstant (Haltepunkt in der Erwärmungskurve)."},
+    {t:"mc", q:"Wofür wird die zugeführte Energie beim Schmelzen verwendet?", o:[
+      ["Um die Anziehungskräfte zwischen den Teilchen zu überwinden – die innere Energie steigt.",true,""],
+      ["Sie geht verloren.",false,"Energie geht nie verloren (Energieerhaltung). Sie steckt danach in der inneren Energie des Wassers."],
+      ["Um die Teilchen schneller zu machen.",false,"Dann würde die Temperatur steigen – tut sie aber nicht. Die Energie löst die Bindungen zwischen den Teilchen."],
+      ["Um die Teilchen größer zu machen.",false,"Teilchen werden nicht größer."]],
+     e:"Beim Schmelzen steigt die innere Energie (Lageenergie der Teilchen), aber nicht die Temperatur."},
+    {t:"match", q:"Welcher Übergang findet hier statt?", pairs:[
+      ["Die Brille beschlägt, wenn man im Winter ins Warme kommt.","Kondensieren"],
+      ["Eine Pfütze verschwindet an einem warmen Tag.","Verdunsten"],
+      ["An kalten Morgen bildet sich Raureif auf Gras.","Resublimieren"],
+      ["Wäsche trocknet bei Frost, obwohl sie gefroren ist.","Sublimieren"],
+      ["Flüssiges Kerzenwachs wird hart.","Erstarren"],
+      ["Butter in der heißen Pfanne wird flüssig.","Schmelzen"]],
+     e:"Raureif: Wasserdampf → Eis (Resublimieren). Gefrorene Wäsche: Eis → Wasserdampf (Sublimieren)."},
+    {t:"mc", q:"Warum kühlt Schwitzen den Körper?", o:[
+      ["Beim Verdunsten verlassen die schnellsten Teilchen die Haut; dafür wird der Haut Energie entzogen.",true,""],
+      ["Schweiß ist kälter als der Körper.",false,"Schweiß hat zuerst Körpertemperatur. Die Kühlung entsteht erst beim <b>Verdunsten</b>."],
+      ["Schweiß hält die Sonnenstrahlen ab.",false,"Schweiß kühlt auch im Schatten. Entscheidend ist die Verdunstungskälte."],
+      ["Durch das Schwitzen verliert der Körper Masse und wird deshalb kühler.",false,"Der Masseverlust ist nicht der Grund. Zum Verdunsten wird Energie benötigt, die der Haut entzogen wird."]],
+     e:"Verdunstungskälte: Beim Verdunsten wird der Umgebung Energie entzogen."},
+    {t:"tf", q:"Richtig oder falsch?", s:[
+      ["Gase lassen sich leicht zusammendrücken.",true,"Die Teilchen haben große Abstände."],
+      ["Flüssigkeiten haben eine feste Form.",false,"Flüssigkeiten passen sich der Form des Gefäßes an, haben aber ein festes Volumen."],
+      ["In festen Körpern sind die Teilchen regelmäßig angeordnet.",true,"Sie bilden ein Gitter."],
+      ["In Gasen sind die Anziehungskräfte zwischen den Teilchen sehr groß.",false,"Sie sind sehr klein – darum verteilen sich Gase im ganzen Raum."],
+      ["Flüssigkeiten lassen sich kaum zusammendrücken.",true,"Die Teilchen liegen dicht beieinander."]],
+     e:"fest: feste Form + festes Volumen · flüssig: festes Volumen · gasförmig: weder Form noch Volumen fest."},
+    {t:"mc", q:"Auf der Zugspitze siedet Wasser schon bei etwa 90 °C. Warum?", o:[
+      ["Weil der Luftdruck dort niedriger ist.",true,""],
+      ["Weil es dort kälter ist.",false,"Die Außentemperatur bestimmt nicht die Siedetemperatur – der <b>Luftdruck</b> tut es."],
+      ["Weil das Wasser in den Bergen sauberer ist.",false,"Die Reinheit spielt hier keine Rolle. Ursache ist der niedrigere Luftdruck."],
+      ["Weil man dort näher an der Sonne ist.",false,"Die paar Kilometer machen nichts aus. Entscheidend ist der Luftdruck."]],
+     e:"Die Siedetemperatur hängt vom Druck ab: niedriger Druck → niedrigere Siedetemperatur."},
+    {t:"match", q:"Ethanol schmilzt bei −114 °C und siedet bei 78 °C. Welchen Aggregatzustand hat Ethanol bei …", pairs:[
+      ["−120 °C","fest"],["20 °C","flüssig"],["90 °C","gasförmig"],["−100 °C","flüssig"]],
+     e:"Unter der Schmelztemperatur: fest. Zwischen Schmelz- und Siedetemperatur: flüssig. Über der Siedetemperatur: gasförmig."},
+    {t:"ord", q:"Eis von −20 °C wird gleichmäßig erwärmt, bis Wasserdampf von 120 °C entsteht. Bringe die Abschnitte in die richtige Reihenfolge.", tiles:[
+      "Das Eis erwärmt sich auf 0 °C.","Das Eis schmilzt bei 0 °C.","Das Wasser erwärmt sich auf 100 °C.","Das Wasser siedet bei 100 °C.","Der Wasserdampf erwärmt sich auf 120 °C."],
+     w:"Schau dir die Erwärmungskurve im Wissensteil an: Erwärmen und Aggregatzustandswechsel wechseln sich ab.", e:"Erwärmungskurve: ansteigend – waagerecht (Schmelzen) – ansteigend – waagerecht (Sieden) – ansteigend."},
+    {t:"mc", q:"Warum schwimmt Eis auf Wasser?", o:[
+      ["Eis hat eine kleinere Dichte als Wasser, weil die Teilchen im Eis ein Gitter mit Hohlräumen bilden.",true,""],
+      ["Im Eis ist Luft eingeschlossen.",false,"Auch ganz klares Eis ohne Luftblasen schwimmt. Ursache ist das Gitter mit Hohlräumen."],
+      ["Eis ist leichter, weil es kalt ist.",false,"Bei fast allen anderen Stoffen sinkt der Feststoff in seiner Flüssigkeit – Wasser ist eine Ausnahme (Anomalie)."],
+      ["Die Wasserteilchen im Eis sind kleiner.",false,"Teilchen ändern ihre Größe nicht."]],
+     e:"Anomalie des Wassers: größte Dichte bei 4 °C, Eis hat eine geringere Dichte als flüssiges Wasser."},
+    {t:"mc", k:true, q:"Ein unbekannter Stoff wird gleichmäßig erwärmt. Von Minute 4 bis Minute 10 bleibt die Temperatur bei 80 °C, danach steigt sie weiter. Was passiert in diesem Zeitraum?", o:[
+      ["Der Stoff ändert seinen Aggregatzustand (er schmilzt oder siedet bei 80 °C).",true,""],
+      ["Die Heizplatte war zwischendurch ausgeschaltet.",false,"Laut Aufgabe wird gleichmäßig erwärmt. Ein waagerechter Abschnitt zeigt einen Aggregatzustandswechsel."],
+      ["Der Stoff kann keine Energie mehr aufnehmen.",false,"Er nimmt weiter Energie auf – sie wird zum Überwinden der Anziehungskräfte gebraucht."],
+      ["Das Thermometer ist kaputt.",false,"Danach steigt die Temperatur ja wieder. Das ist ein typischer Haltepunkt."]],
+     e:"Waagerechter Abschnitt in der Erwärmungskurve = Aggregatzustandswechsel; die Energie erhöht die innere Energie, nicht die Temperatur."}
+  ]},
+/* ------------------------------------------------------------------ */
+{ id:"temperatur", icon:"🌡️", title:"Temperatur", kurz:"Celsius, Kelvin, absoluter Nullpunkt",
+  tipp:"<b>T = ϑ + 273</b>. Kelvin ist nie negativ. Temperaturdifferenzen gibt man in <b>K</b> an – 1 K Unterschied = 1 °C Unterschied.",
+  wissen:()=> W("Was ist Temperatur?",`<p>Die Temperatur gibt an, wie warm oder kalt ein Körper ist. Im Teilchenmodell ist sie ein Maß für die <b>mittlere Bewegungsenergie</b> (kinetische Energie) der Teilchen: Je höher die Temperatur, desto schneller bewegen sich die Teilchen im Mittel.</p>`)
+   + W("Celsius und Kelvin",`<div class="scroll"><table class="tab"><tr><th></th><th>Celsius-Skala</th><th>Kelvin-Skala</th></tr>
+      <tr><td>Formelzeichen</td><td><span class="f">ϑ</span> (Theta)</td><td><span class="f">T</span></td></tr>
+      <tr><td>Einheit</td><td>°C (Grad Celsius)</td><td>K (Kelvin) – <i>ohne</i> „Grad“</td></tr>
+      <tr><td>Nullpunkt</td><td>Schmelztemperatur von Eis</td><td>absoluter Nullpunkt</td></tr>
+      <tr><td>Eis schmilzt</td><td>0 °C</td><td>273 K</td></tr><tr><td>Wasser siedet</td><td>100 °C</td><td>373 K</td></tr></table></div>
+      <div class="formel">T = ϑ + 273,15 K <small>und umgekehrt: ϑ = T − 273,15 (in der Schule oft gerundet: 273)</small></div>`)
+   + M("Absoluter Nullpunkt",`<p><b>0 K = −273,15 °C</b> ist die tiefste mögliche Temperatur. Dort ist die Teilchenbewegung minimal. Kälter geht es nicht – deshalb gibt es <b>keine negativen Kelvin-Werte</b>.</p>`)
+   + M("Temperaturdifferenzen",`<p>Ein Unterschied von 1 K ist genauso groß wie ein Unterschied von 1 °C. Temperaturdifferenzen <span class="f">ΔT</span> gibt man in <b>Kelvin</b> an.<br>Beispiel: von 20 °C auf 35 °C → <span class="f">ΔT = 15 K</span>.</p>`)
+   + W("Thermometer",`<p>Ein Flüssigkeitsthermometer nutzt die <b>Wärmeausdehnung</b>: Die Flüssigkeit (z. B. gefärbter Alkohol) dehnt sich beim Erwärmen aus und steigt im dünnen Röhrchen nach oben. Die Celsius-Skala wurde mit zwei Fixpunkten festgelegt: 0 °C (Eis schmilzt) und 100 °C (Wasser siedet bei Normaldruck).</p>`)
+   + A("Temperatur ist nicht Wärme!",`<p>Eine Tasse Tee (80 °C) hat eine höhere <b>Temperatur</b> als eine volle Badewanne (40 °C). Die Badewanne hat aber viel mehr Teilchen und damit eine viel größere <b>innere Energie</b>. Die Temperatur sagt nichts über die Menge aus.</p>`),
+  qs:[
+    {t:"gen", g:"kelvin"},{t:"gen", g:"kelvin"},
+    {t:"mc", q:"Was beschreibt die Temperatur im Teilchenmodell?", o:[
+      ["Die mittlere Bewegungsenergie der Teilchen.",true,""],
+      ["Die Anzahl der Teilchen.",false,"Die Anzahl hat mit der Masse zu tun, nicht mit der Temperatur."],
+      ["Die Größe der Teilchen.",false,"Teilchen werden nicht größer, wenn es wärmer wird."],
+      ["Die gesamte Energie aller Teilchen.",false,"Das ist die <b>innere Energie</b>. Die Temperatur beschreibt die <b>mittlere</b> Bewegungsenergie <b>pro Teilchen</b>."]],
+     e:"Temperatur = Maß für die mittlere Bewegungsenergie der Teilchen."},
+    {t:"mc", q:"Wo liegt der absolute Nullpunkt?", o:[
+      ["bei −273,15 °C",true,""],["bei 0 °C",false,"0 °C ist nur die Schmelztemperatur von Eis – da bewegen sich die Teilchen noch kräftig."],
+      ["bei −100 °C",false,"Es gibt viel tiefere Temperaturen: flüssiger Stickstoff hat z. B. −196 °C."],
+      ["Es gibt keinen tiefsten Punkt.",false,"Doch: Bei −273,15 °C (0 K) ist die Teilchenbewegung minimal – kälter geht es nicht."]],
+     e:"0 K = −273,15 °C ist die tiefste mögliche Temperatur."},
+    {t:"mc", q:"Wasser wird von 20 °C auf 35 °C erwärmt. Wie groß ist die Temperaturdifferenz ΔT?", o:[
+      ["15 K",true,""],["288 K",false,"Du hast 273 addiert. Bei einer <b>Differenz</b> fällt die 273 weg: (35 + 273) − (20 + 273) = 15 K."],
+      ["308 K",false,"Das ist die Endtemperatur in Kelvin, nicht die Differenz."],["55 K",false,"Du hast addiert statt subtrahiert."]],
+     e:"Temperaturdifferenzen sind in °C und K gleich groß und werden in K angegeben."},
+    {t:"ord", q:"Sortiere die Temperaturen von der <b>niedrigsten</b> zur <b>höchsten</b>.", tiles:["0 K","−200 °C","250 K","0 °C","300 K","50 °C","400 K"],
+     w:"Rechne alle Werte in dieselbe Einheit um: −200 °C = 73 K; 0 °C = 273 K; 50 °C = 323 K.", e:"Zum Vergleichen alle Werte in eine Einheit umrechnen: T = ϑ + 273."},
+    {t:"mc", q:"Wie funktioniert ein Flüssigkeitsthermometer?", o:[
+      ["Die Flüssigkeit dehnt sich beim Erwärmen aus und steigt im dünnen Röhrchen.",true,""],
+      ["Die Flüssigkeit wird beim Erwärmen leichter und schwimmt nach oben.",false,"Es geht um die Volumenänderung (Wärmeausdehnung), nicht um Auftrieb."],
+      ["Die Flüssigkeit verdampft teilweise.",false,"Die Flüssigkeit bleibt flüssig; sie dehnt sich nur aus."],
+      ["Das Glas zieht sich zusammen und drückt die Flüssigkeit hoch.",false,"Auch das Glas dehnt sich minimal aus. Entscheidend ist die viel stärkere Ausdehnung der Flüssigkeit."]],
+     e:"Thermometer nutzen die Wärmeausdehnung."},
+    {t:"mc", q:"Eine Tasse Tee hat 80 °C, eine volle Badewanne 40 °C. Welche Aussage stimmt?", o:[
+      ["Der Tee hat die höhere Temperatur, die Badewanne die größere innere Energie.",true,""],
+      ["Der Tee hat die höhere Temperatur und die größere innere Energie.",false,"Die innere Energie hängt auch von der <b>Masse</b> ab. Die Badewanne enthält viel mehr Wasser."],
+      ["Beide haben dieselbe innere Energie.",false,"Die Badewanne hat viel mehr Teilchen und deshalb mehr innere Energie."],
+      ["Die Badewanne hat mehr Wärme.",false,"Ein Körper „hat“ keine Wärme – er hat <b>innere Energie</b>. Wärme ist übertragene Energie."]],
+     e:"Temperatur ≠ innere Energie: Die innere Energie hängt auch von der Masse ab."},
+    {t:"tf", q:"Richtig oder falsch?", s:[
+      ["Es gibt keine negativen Kelvin-Temperaturen.",true,"0 K ist die tiefste Temperatur."],
+      ["−10 °C ist dasselbe wie −10 K.",false,"−10 °C = 263 K. −10 K gibt es gar nicht."],
+      ["Eine Temperaturdifferenz von 1 K ist genauso groß wie 1 °C Unterschied.",true,"Die Skalen sind nur verschoben, die Schritte sind gleich groß."],
+      ["Man sagt „Grad Kelvin“.",false,"Richtig heißt es nur „Kelvin“ (K) – ohne „Grad“."],
+      ["Bei 100 K ist es wärmer als bei 0 °C.",false,"100 K = −173 °C – das ist viel kälter als 0 °C."]],
+     e:"T = ϑ + 273; Einheit K ohne „Grad“."},
+    {t:"gap", q:"Die Temperatur in Kelvin erhält man, indem man zur Celsius-Temperatur {273|273.15} addiert. Die tiefste mögliche Temperatur heißt {absoluter Nullpunkt|absoluter nullpunkt}. Sie liegt bei {0} K.",
+     e:"T = ϑ + 273,15; absoluter Nullpunkt: 0 K = −273,15 °C."},
+    {t:"mc", k:true, q:"Lea sagt: „Bei 20 °C ist es doppelt so warm wie bei 10 °C.“ Stimmt das?", o:[
+      ["Nein – in Kelvin sind das 293 K und 283 K, also nur etwa 3,5 % mehr.",true,""],
+      ["Ja, denn 20 ist das Doppelte von 10.",false,"Die Celsius-Skala hat ihren Nullpunkt nicht am absoluten Nullpunkt. Verhältnisse kann man nur mit Kelvin-Werten bilden."],
+      ["Ja, die Teilchen sind doppelt so schnell.",false,"Die Teilchenbewegung hängt von der Kelvin-Temperatur ab: 293 K ist kaum mehr als 283 K."],
+      ["Nein, es ist sogar dreimal so warm.",false,"Rechne in Kelvin um: 293 K und 283 K – fast gleich."]],
+     e:"Für Vergleiche wie „doppelt so warm“ braucht man die Kelvin-Skala."}
+  ]},
+/* ------------------------------------------------------------------ */
+{ id:"energie", icon:"🔥", title:"Innere Energie & Wärme", kurz:"Was ein Körper hat – und was übertragen wird",
+  tipp:"Ein Körper <b>hat</b> innere Energie, aber er <b>hat keine</b> Wärme. Wärme ist Energie <b>auf dem Weg</b> – immer von warm nach kalt.",
+  wissen:()=> W("Innere Energie U",`<p>Die <b>innere Energie</b> eines Körpers ist die Summe der Bewegungsenergie (kinetische Energie) und der Lageenergie (potenzielle Energie) <b>aller</b> seiner Teilchen. Einheit: Joule (J).</p>
+      <p>Sie hängt ab von: <b>Temperatur</b> · <b>Masse</b> (Anzahl der Teilchen) · <b>Stoff</b> · <b>Aggregatzustand</b>.</p>`)
+   + W("Wärme Q",`<p><b>Wärme</b> ist die Energie, die aufgrund eines <b>Temperaturunterschieds</b> von einem Körper auf einen anderen übertragen wird. Einheit: Joule (J).</p>
+      <p>Wärme wird von selbst <b>immer vom Körper mit höherer Temperatur zum Körper mit niedrigerer Temperatur</b> übertragen – so lange, bis beide die gleiche Temperatur haben (thermisches Gleichgewicht).</p>`)
+   + M("Innere Energie vs. Wärme – das Konto-Bild",`<p>Die innere Energie ist wie der <b>Kontostand</b> – den „hat“ man. Wärme ist wie eine <b>Überweisung</b> – sie beschreibt, wie viel Energie von einem Konto auf ein anderes fließt.<br>Darum ist der Satz „Der Ofen enthält viel Wärme“ physikalisch falsch. Richtig: „Der Ofen hat eine hohe innere Energie und gibt Wärme an den Raum ab.“</p>`)
+   + W("Wie kann man die innere Energie ändern?",`<p>1. durch <b>Wärme</b> Q (Kontakt mit einem wärmeren/kälteren Körper)<br>2. durch <b>mechanische Arbeit</b> W (Reiben, Zusammendrücken, Bremsen)</p>
+      <div class="formel">ΔU = Q + W<small>Energieerhaltungssatz für die Wärmelehre (1. Hauptsatz der Thermodynamik)</small></div>`)
+   + AL("",`<p>Hände reiben → warm (Arbeit) · Fahrradpumpe wird beim Pumpen warm (Arbeit) · Bremsscheiben werden heiß (Reibungsarbeit) · Topf auf der Herdplatte (Wärme).</p>`)
+   + W("Drei Arten der Wärmeübertragung",`<div class="scroll"><table class="tab"><tr><th>Art</th><th>Wie?</th><th>Beispiele</th></tr>
+      <tr><td><b>Wärmeleitung</b></td><td>Energie wird von Teilchen zu Teilchen weitergegeben; <b>kein Stofftransport</b>. Metalle leiten gut, Luft, Holz, Styropor schlecht (Dämmstoffe).</td><td>Löffel im heißen Tee, Topfboden, Bügeleisen</td></tr>
+      <tr><td><b>Wärmeströmung</b> (Konvektion)</td><td>Ein erwärmter Stoff <b>strömt</b> und nimmt die Energie mit. Nur in <b>Flüssigkeiten und Gasen</b>.</td><td>Heizkörper und Raumluft, Golfstrom, Warmwasserheizung</td></tr>
+      <tr><td><b>Wärmestrahlung</b></td><td>Energie wird durch (Infrarot-)Strahlung übertragen – <b>ohne Stoff</b>, auch durch das Vakuum. Dunkle, matte Flächen nehmen mehr Strahlung auf.</td><td>Sonne, Lagerfeuer, Infrarotlampe</td></tr></table></div>`)
+   + B("Thermoskanne",`<p>Doppelwand mit <b>Vakuum</b> → keine Wärmeleitung und keine Wärmeströmung · <b>verspiegelte</b> Innenwände → Wärmestrahlung wird zurückgeworfen · <b>Deckel</b> → verhindert Strömung und Verdunsten.</p>`)
+   + A("„Kälte“ fließt nicht",`<p>Wenn ein Getränk im Kühlschrank kalt wird, fließt nicht „Kälte“ hinein. Das Getränk <b>gibt Wärme ab</b> – seine innere Energie wird kleiner.</p>`),
+  qs:[
+    {t:"mc", q:"Was versteht man unter der inneren Energie eines Körpers?", o:[
+      ["Die Summe der Bewegungs- und Lageenergie aller seiner Teilchen.",true,""],
+      ["Die Energie, die er an andere Körper abgibt.",false,"Das ist die <b>Wärme</b> (übertragene Energie)."],
+      ["Seine Temperatur.",false,"Die Temperatur ist ein Maß für die <b>mittlere</b> Bewegungsenergie – die innere Energie ist die <b>gesamte</b> Energie aller Teilchen."],
+      ["Die Energie, die er durch seine Bewegung als Ganzes hat.",false,"Das ist die Bewegungsenergie des ganzen Körpers, nicht seine innere Energie."]],
+     e:"Innere Energie U = Summe aller kinetischen und potenziellen Energien der Teilchen."},
+    {t:"mc", q:"Was ist Wärme im physikalischen Sinn?", o:[
+      ["Energie, die aufgrund eines Temperaturunterschieds übertragen wird.",true,""],
+      ["Ein unsichtbarer Stoff, der in warmen Körpern steckt.",false,"So dachte man vor ca. 250 Jahren („Wärmestoff“). Heute weiß man: Wärme ist übertragene <b>Energie</b>."],
+      ["Ein anderes Wort für Temperatur.",false,"Temperatur gibt an, wie warm ein Körper ist (Einheit °C/K). Wärme ist übertragene Energie (Einheit J)."],
+      ["Die Energie, die ein Körper besitzt.",false,"Das ist die <b>innere Energie</b>."]],
+     e:"Wärme Q: übertragene Energie, Einheit Joule."},
+    {t:"multi", q:"Wovon hängt die innere Energie eines Körpers ab?", o:[
+      ["von seiner Temperatur",true,"Höhere Temperatur → schnellere Teilchen → mehr innere Energie."],
+      ["von seiner Masse",true,"Mehr Masse → mehr Teilchen → mehr innere Energie."],
+      ["vom Stoff",true,"Verschiedene Stoffe speichern unterschiedlich viel Energie (siehe spezifische Wärmekapazität)."],
+      ["vom Aggregatzustand",true,"Wasser von 0 °C hat mehr innere Energie als Eis von 0 °C."],
+      ["von seiner Farbe",false,"Die Farbe ändert die innere Energie nicht (höchstens, wie gut Strahlung aufgenommen wird)."],
+      ["von seiner Form",false,"Ein Klumpen und eine Platte aus gleich viel Eisen mit gleicher Temperatur haben die gleiche innere Energie."]],
+     e:"U hängt ab von Temperatur, Masse, Stoff und Aggregatzustand."},
+    {t:"mc", q:"Eine Tasse heißer Tee steht in einem kühlen Raum. Was passiert?", o:[
+      ["Der Tee gibt Wärme an die Luft ab, bis beide die gleiche Temperatur haben.",true,""],
+      ["Kälte fließt aus der Luft in den Tee.",false,"„Kälte“ ist keine Energieform. Der Tee <b>gibt Energie ab</b>."],
+      ["Die Luft gibt Wärme an den Tee ab.",false,"Wärme fließt von selbst immer vom <b>wärmeren</b> zum <b>kälteren</b> Körper."],
+      ["Nichts – der Tee bleibt warm.",false,"Solange ein Temperaturunterschied besteht, wird Wärme übertragen."]],
+     e:"Wärme fließt von selbst nur vom wärmeren zum kälteren Körper – bis zum thermischen Gleichgewicht."},
+    {t:"match", q:"Welche Art der Wärmeübertragung liegt hauptsächlich vor?", pairs:[
+      ["Ein Metalllöffel im heißen Tee wird am Griff warm.","Wärmeleitung"],
+      ["Warme Luft steigt über dem Heizkörper auf und verteilt sich im Raum.","Wärmeströmung"],
+      ["Die Sonne wärmt dein Gesicht.","Wärmestrahlung"],
+      ["Die Pfanne auf der Herdplatte wird heiß.","Wärmeleitung"],
+      ["Am Lagerfeuer werden die Hände von vorne warm.","Wärmestrahlung"],
+      ["Der Golfstrom bringt warmes Wasser nach Europa.","Wärmeströmung"]],
+     e:"Leitung: von Teilchen zu Teilchen · Strömung: Stoff bewegt sich mit · Strahlung: ohne Stoff."},
+    {t:"mc", q:"Du reibst deine Hände aneinander und sie werden warm. Wodurch wird die innere Energie erhöht?", o:[
+      ["durch mechanische Arbeit (Reibung)",true,""],
+      ["durch Wärme aus der Umgebung",false,"Die Umgebung ist nicht wärmer als deine Hände. Die Energie kommt aus der Reibungs<b>arbeit</b>."],
+      ["durch Wärmestrahlung",false,"Es ist keine Strahlungsquelle beteiligt. Die Energie kommt aus der Arbeit."],
+      ["Die innere Energie ändert sich nicht.",false,"Die Temperatur steigt – also steigt auch die innere Energie."]],
+     e:"ΔU = Q + W: Die innere Energie kann auch durch Arbeit (W) erhöht werden."},
+    {t:"multi", q:"Wie hält eine Thermoskanne Getränke warm? Wähle alle richtigen Aussagen.", o:[
+      ["Das Vakuum zwischen den Wänden verhindert Wärmeleitung.",true,"Ohne Teilchen keine Leitung."],
+      ["Das Vakuum verhindert Wärmeströmung.",true,"Ohne Stoff kann auch nichts strömen."],
+      ["Die verspiegelten Wände werfen Wärmestrahlung zurück.",true,"Spiegel reflektieren Strahlung."],
+      ["Das Vakuum verhindert Wärmestrahlung.",false,"Strahlung geht auch durch das Vakuum (sonst käme das Sonnenlicht nicht zu uns). Dagegen hilft die Verspiegelung."],
+      ["Die Thermoskanne erzeugt selbst Wärme.",false,"Sie erzeugt keine Energie – sie verringert nur die Abgabe."]],
+     e:"Thermoskanne: Vakuum gegen Leitung und Strömung, Spiegel gegen Strahlung, Deckel gegen Strömung und Verdunsten."},
+    {t:"tf", q:"Richtig oder falsch?", s:[
+      ["Kälte kann von einem Körper zu einem anderen fließen.",false,"Es fließt nur Energie (Wärme) – vom wärmeren zum kälteren Körper."],
+      ["Wärme fließt von selbst vom kälteren zum wärmeren Körper.",false,"Von selbst immer nur vom wärmeren zum kälteren."],
+      ["Wärmestrahlung braucht keinen Stoff.",true,"Sie funktioniert auch im Vakuum (Sonne → Erde)."],
+      ["Wärmeströmung gibt es auch in festen Körpern.",false,"Nur in Flüssigkeiten und Gasen – in Festkörpern können die Teilchen nicht strömen."],
+      ["Metalle sind gute Wärmeleiter.",true,"Deshalb haben Töpfe oft Griffe aus Kunststoff oder Holz."]],
+     e:"Leitung (alle Stoffe), Strömung (Flüssigkeiten/Gase), Strahlung (auch ohne Stoff)."},
+    {t:"mc", q:"Eine Metallbank und eine Holzbank stehen im Schatten und haben beide 10 °C. Warum fühlt sich die Metallbank kälter an?", o:[
+      ["Metall leitet die Energie schneller von der Hand weg.",true,""],
+      ["Metall ist kälter als Holz.",false,"Laut Aufgabe haben beide die gleiche Temperatur. Unterschiedlich ist die <b>Wärmeleitfähigkeit</b>."],
+      ["Holz erzeugt selbst Wärme.",false,"Holz erzeugt keine Energie – es leitet sie nur schlecht."],
+      ["Metall gibt Kälte an die Hand ab.",false,"„Kälte“ fließt nicht. Die Hand gibt Wärme ab – an Metall schneller als an Holz."]],
+     e:"Unser Temperaturempfinden hängt davon ab, wie schnell Energie von der Haut abgeleitet wird."},
+    {t:"gap", q:"Die innere Energie eines Körpers kann durch {Wärme|wärmezufuhr} oder durch {Arbeit|mechanische Arbeit} verändert werden. Wärme fließt von selbst immer vom {wärmeren|heißeren} zum {kälteren} Körper.",
+     e:"ΔU = Q + W; Wärme fließt von warm nach kalt."},
+    {t:"mc", q:"Warum wird dir in einem schwarzen T-Shirt in der Sonne wärmer als in einem weißen?", o:[
+      ["Dunkle Flächen nehmen mehr Strahlung auf (absorbieren), helle werfen mehr zurück.",true,""],
+      ["Schwarzer Stoff leitet Wärme besser.",false,"Es geht hier um <b>Strahlung</b>, nicht um Leitung."],
+      ["Schwarze Farbe erzeugt Wärme.",false,"Farbe erzeugt keine Energie – sie nimmt nur mehr Strahlung auf."],
+      ["Weiße T-Shirts sind dünner.",false,"Auch bei gleicher Dicke ist der Effekt da. Es liegt an der Absorption der Strahlung."]],
+     e:"Dunkle, matte Flächen absorbieren Wärmestrahlung besser als helle, glänzende."},
+    {t:"mc", k:true, q:"Welche Formulierung ist physikalisch korrekt?", o:[
+      ["Die innere Energie des Steins nimmt zu, weil ihm durch Sonnenstrahlung Energie zugeführt wird.",true,""],
+      ["Der Stein speichert die Wärme der Sonne.",false,"Umgangssprachlich okay, physikalisch ungenau: Ein Körper speichert keine Wärme, sondern <b>innere Energie</b>."],
+      ["Die Temperatur fließt von der Sonne in den Stein.",false,"Temperatur kann nicht fließen – sie ist eine Zustandsgröße. Übertragen wird Energie."],
+      ["Der Stein enthält jetzt mehr Wärme.",false,"Ein Körper „enthält“ keine Wärme. Wärme ist die übertragene Energie."]],
+     e:"Zustand: innere Energie, Temperatur. Prozess (Übertragung): Wärme, Arbeit."}
+  ]},
+/* ------------------------------------------------------------------ */
+{ id:"waerme", icon:"🧮", title:"Wärme berechnen", kurz:"Q = c · m · ΔT und spezifische Wärmekapazität",
+  tipp:"Q = c · m · ΔT. Immer prüfen: m in <b>kg</b>, ΔT in <b>K</b>, c in kJ/(kg·K) → Q in <b>kJ</b>. 1 Liter Wasser ≈ 1 kg.",
+  wissen:()=> W("Die Grundgleichung der Wärmelehre",`<div class="formel">Q = c · m · ΔT</div>
+      <div class="scroll"><table class="tab"><tr><th>Größe</th><th>Bedeutung</th><th>Einheit</th></tr>
+      <tr><td><span class="f">Q</span></td><td>zugeführte oder abgegebene Wärme</td><td>J oder kJ</td></tr>
+      <tr><td><span class="f">c</span></td><td>spezifische Wärmekapazität (Stoffeigenschaft)</td><td>kJ/(kg·K)</td></tr>
+      <tr><td><span class="f">m</span></td><td>Masse</td><td>kg</td></tr>
+      <tr><td><span class="f">ΔT</span></td><td>Temperaturdifferenz = Endtemperatur − Anfangstemperatur</td><td>K</td></tr></table></div>`)
+   + M("Was bedeutet c?",`<p>Die spezifische Wärmekapazität c gibt an, wie viel Energie man braucht, um <b>1 kg</b> eines Stoffes um <b>1 K</b> zu erwärmen.<br>Beispiel Wasser: <span class="f">c = 4,19 kJ/(kg·K)</span> → Für 1 kg Wasser und 1 K braucht man 4,19 kJ.</p>`)
+   + W("Spezifische Wärmekapazitäten",`<div class="scroll"><table class="tab"><tr><th>Stoff</th><th>c in kJ/(kg·K)</th><th>Stoff</th><th>c in kJ/(kg·K)</th></tr>
+      <tr><td>Wasser</td><td>4,19</td><td>Aluminium</td><td>0,90</td></tr><tr><td>Ethanol</td><td>2,43</td><td>Beton</td><td>0,88</td></tr>
+      <tr><td>Eis</td><td>2,09</td><td>Glas</td><td>0,80</td></tr><tr><td>Olivenöl</td><td>1,97</td><td>Eisen</td><td>0,45</td></tr>
+      <tr><td>Luft</td><td>1,01</td><td>Kupfer</td><td>0,38</td></tr></table></div>`)
+   + W("Formel umstellen",`<div class="scroll"><table class="tab"><tr><th>gesucht</th><th>Formel</th></tr>
+      <tr><td>Wärme</td><td class="f">Q = c · m · ΔT</td></tr><tr><td>Masse</td><td class="f">m = Q / (c · ΔT)</td></tr>
+      <tr><td>Temperaturdifferenz</td><td class="f">ΔT = Q / (c · m)</td></tr><tr><td>spez. Wärmekapazität</td><td class="f">c = Q / (m · ΔT)</td></tr></table></div>`)
+   + B("2 Liter Wasser zum Kochen bringen",ggfra("m = 2 kg (2 l Wasser); ϑ₁ = 15 °C; ϑ₂ = 100 °C → ΔT = 85 K; c = 4,19 kJ/(kg·K)","Q","Q = c · m · ΔT","Q = 4,19 kJ/(kg·K) · 2 kg · 85 K = 712,3 kJ","Man braucht etwa 712 kJ Wärme."))
+   + A("Einheiten!",`<p>Gramm in Kilogramm umrechnen (500 g = 0,5 kg). Mit ΔT rechnen, nicht mit der Endtemperatur. Ergebnis in kJ – wird J verlangt, mit 1000 multiplizieren.</p>`)
+   + AL("Warum Wasser so besonders ist",`<p>Wasser hat eine sehr große spezifische Wärmekapazität. Es kann daher viel Energie aufnehmen und abgeben, ohne dass sich seine Temperatur stark ändert: Wärmflasche, Kühlwasser im Auto, Warmwasserheizung, mildes <b>Seeklima</b> an der Küste (z. B. in Schleswig-Holstein: kühlere Sommer, mildere Winter).</p>`)
+   + ER("Schmelz- und Verdampfungswärme",`<p>Beim Aggregatzustandswechsel bleibt die Temperatur gleich – also gilt dort nicht Q = c · m · ΔT, sondern:</p>
+      <div class="formel">Q = q<sub>s</sub> · m &nbsp; bzw. &nbsp; Q = q<sub>v</sub> · m</div>
+      <p>Eis: <span class="f">q<sub>s</sub> = 334 kJ/kg</span> · Wasser: <span class="f">q<sub>v</sub> = 2257 kJ/kg</span>. Verdampfen braucht also über 5-mal so viel Energie wie das Erwärmen von 0 °C auf 100 °C!</p>`)
+   + ER("Mischungsregel (Richmann)",`<p>Mischt man warmes und kaltes Wasser, gilt ohne Verluste: <b>abgegebene Wärme = aufgenommene Wärme</b>.<br>Für Wasser mit Wasser: <span class="f">ϑ<sub>Misch</sub> = (m₁·ϑ₁ + m₂·ϑ₂) / (m₁ + m₂)</span></p>`),
+  qs:[
+    {t:"gen", g:"waerme"},{t:"gen", g:"waerme"},{t:"gen", g:"masse"},{t:"gen", g:"endtemp"},{t:"gen", g:"kapazitaet"},
+    {t:"mc", q:"Was bedeutet die Angabe c<sub>Wasser</sub> = 4,19 kJ/(kg·K)?", o:[
+      ["Um 1 kg Wasser um 1 K zu erwärmen, braucht man 4,19 kJ.",true,""],
+      ["1 kg Wasser hat eine Temperatur von 4,19 K.",false,"c ist keine Temperatur, sondern gibt eine Energie pro kg und pro K an."],
+      ["Wasser siedet bei 4,19 kJ.",false,"Sieden hängt von der Temperatur ab, nicht von einer festen Energie."],
+      ["Um 4,19 kg Wasser um 1 K zu erwärmen, braucht man 1 kJ.",false,"Umgekehrt: 1 kg und 1 K brauchen 4,19 kJ."]],
+     e:"c = Energie, die 1 kg eines Stoffes um 1 K erwärmt."},
+    {t:"mc", q:"1 kg Wasser und 1 kg Eisen (beide 20 °C) bekommen jeweils 10 kJ Wärme zugeführt. Was passiert?", o:[
+      ["Das Eisen wird deutlich wärmer als das Wasser.",true,""],
+      ["Beide werden gleich warm.",false,"Die Stoffe haben unterschiedliche spezifische Wärmekapazitäten."],
+      ["Das Wasser wird wärmer, weil es mehr Energie speichert.",false,"Weil Wasser viel Energie pro Kelvin braucht (großes c), steigt seine Temperatur <b>weniger</b>."],
+      ["Keiner wird wärmer.",false,"Zugeführte Wärme erhöht die Temperatur (solange kein Aggregatzustandswechsel stattfindet)."]],
+     e:"Kleines c → bei gleicher Energie große Temperaturänderung (ΔT = Q / (c·m)). Eisen: ΔT ≈ 22 K, Wasser: ΔT ≈ 2,4 K."},
+    {t:"num", q:"500 g Wasser werden von 20 °C auf 80 °C erwärmt. Wie viel Wärme ist nötig? <span class='mini'>(c<sub>Wasser</sub> = 4,19 kJ/(kg·K))</span>", a:125.7, unit:"kJ", tol:0.02,
+     tips:["Rechne 500 g in kg um.","ΔT = 80 °C − 20 °C = 60 K. Dann Q = c · m · ΔT."],
+     traps:[[4.19*0.5*80,"Du hast mit der Endtemperatur (80 °C) statt mit ΔT = 60 K gerechnet."]],
+     sol:ggfra("m = 500 g = 0,5 kg; ΔT = 60 K; c = 4,19 kJ/(kg·K)","Q","Q = c · m · ΔT","Q = 4,19 · 0,5 · 60 kJ = 125,7 kJ","Es werden 125,7 kJ benötigt."),
+     e:"Q = c · m · ΔT – Einheiten vorher passend machen."},
+    {t:"mc", q:"Welche Umstellung der Formel Q = c · m · ΔT nach m ist richtig?", o:[
+      ["m = Q / (c · ΔT)",true,""],["m = Q · c · ΔT",false,"Wenn du nach m auflöst, musst du durch c und ΔT <b>teilen</b>."],
+      ["m = c · ΔT / Q",false,"Der Bruch ist umgedreht."],["m = Q − c − ΔT",false,"c, m und ΔT sind multipliziert – also musst du dividieren, nicht subtrahieren."]],
+     e:"Umstellen: Was multipliziert ist, wird durch Division auf die andere Seite gebracht."},
+    {t:"mc", q:"Warum sind die Sommer an der Nordseeküste oft kühler und die Winter milder als im Landesinneren?", o:[
+      ["Das Meerwasser hat eine große spezifische Wärmekapazität und ändert seine Temperatur nur langsam.",true,""],
+      ["An der Küste scheint die Sonne weniger.",false,"Das ist nicht der Hauptgrund. Entscheidend ist die große Wärmekapazität des Wassers."],
+      ["Salzwasser leitet Wärme schlecht.",false,"Es geht nicht um Wärmeleitung, sondern darum, wie viel Energie das Wasser aufnehmen kann."],
+      ["Der Wind bringt immer kalte Luft.",false,"Im Winter ist es an der Küste sogar milder – das liegt am Wasser als Energiespeicher."]],
+     e:"Wasser: großes c → großer Energiespeicher → ausgleichendes Seeklima."},
+    {t:"num", k:true, q:"Ein Aluminiumtopf (m = 800 g) wird zusammen mit 1,5 Liter Wasser von 20 °C auf 100 °C erhitzt. Wie viel Wärme braucht man insgesamt? <span class='mini'>(c<sub>Al</sub> = 0,90 kJ/(kg·K); c<sub>Wasser</sub> = 4,19 kJ/(kg·K))</span>", a:560.4, unit:"kJ", tol:0.02,
+     tips:["Rechne Topf und Wasser getrennt aus und addiere dann.","Topf: Q₁ = 0,90 · 0,8 · 80 kJ. Wasser: Q₂ = 4,19 · 1,5 · 80 kJ."],
+     traps:[[502.8,"Das ist nur das Wasser – der Topf muss auch erwärmt werden!"],[57.6,"Das ist nur der Topf – das Wasser fehlt noch."]],
+     sol:ggfra("Topf: m = 0,8 kg, c = 0,90; Wasser: m = 1,5 kg, c = 4,19; ΔT = 80 K","Q<sub>gesamt</sub>","Q = Q<sub>Topf</sub> + Q<sub>Wasser</sub>","Q = 0,90·0,8·80 + 4,19·1,5·80 = 57,6 kJ + 502,8 kJ = 560,4 kJ","Man braucht insgesamt etwa 560 kJ."),
+     e:"Bei mehreren Körpern: Wärmemengen einzeln berechnen und addieren."},
+    {t:"num", k:true, q:"<b>Erweiterung:</b> 200 g Wasser von 80 °C werden mit 300 g Wasser von 20 °C gemischt. Welche Mischtemperatur stellt sich ein (ohne Verluste)?", a:44, unit:"°C", tol:0.01, tolAbs:0.5,
+     tips:["Abgegebene Wärme des warmen Wassers = aufgenommene Wärme des kalten Wassers.","Für Wasser mit Wasser: ϑ = (m₁·ϑ₁ + m₂·ϑ₂) / (m₁ + m₂)."],
+     traps:[[50,"Du hast einfach den Mittelwert gebildet. Es ist aber mehr kaltes als warmes Wasser – die Mischtemperatur liegt näher an 20 °C."]],
+     sol:ggfra("m₁ = 0,2 kg, ϑ₁ = 80 °C; m₂ = 0,3 kg, ϑ₂ = 20 °C","ϑ<sub>Misch</sub>","ϑ = (m₁·ϑ₁ + m₂·ϑ₂) / (m₁ + m₂)","ϑ = (0,2·80 + 0,3·20) / 0,5 °C = 22 / 0,5 °C = 44 °C","Die Mischtemperatur beträgt 44 °C."),
+     e:"Richmannsche Mischungsregel: Q<sub>ab</sub> = Q<sub>auf</sub>."},
+    {t:"gen", g:"schmelz"}
+  ]},
+/* ------------------------------------------------------------------ */
+{ id:"leistung", icon:"⚡", title:"Leistung, Energie & Wirkungsgrad", kurz:"P = E/t, Kilowattstunden, Stromkosten, η",
+  tipp:"P = E / t. <b>1 W = 1 J/s</b> · <b>1 kWh = 3,6 MJ</b> · η = Nutzen / Aufwand, immer kleiner als 100 %.",
+  wissen:()=> W("Leistung P",`<p>Die <b>Leistung</b> gibt an, wie viel Energie <b>pro Zeit</b> umgewandelt oder übertragen wird.</p>
+      <div class="formel">P = E / t &nbsp;&nbsp;(auch P = W / t oder P = Q / t)</div>
+      <div class="scroll"><table class="tab"><tr><th>Größe</th><th>Einheit</th></tr>
+      <tr><td>Leistung P</td><td>Watt (W): <b>1 W = 1 J/s</b>; 1 kW = 1000 W</td></tr>
+      <tr><td>Energie E</td><td>Joule (J): 1 J = 1 W·s; 1 kJ = 1000 J</td></tr><tr><td>Zeit t</td><td>Sekunde (s)</td></tr></table></div>
+      <p>Umgestellt: <span class="f">E = P · t</span> und <span class="f">t = E / P</span></p>`)
+   + M("Die Kilowattstunde",`<div class="formel">1 kWh = 1 kW · 1 h = 1000 W · 3600 s = 3 600 000 J = 3,6 MJ</div>
+      <p>Stromkosten: <b>Kosten = Energie in kWh · Preis pro kWh</b></p>`)
+   + B("Föhn",ggfra("P = 2000 W = 2 kW; t = 15 min = 0,25 h; Preis 35 ct/kWh","E und Kosten","E = P · t","E = 2 kW · 0,25 h = 0,5 kWh (= 1 800 000 J = 1,8 MJ); Kosten = 0,5 kWh · 0,35 €/kWh = 0,175 €","Der Föhn braucht 0,5 kWh, das kostet etwa 18 Cent."))
+   + W("Wirkungsgrad η",`<p>Kein Gerät wandelt die zugeführte Energie vollständig in die gewünschte Form um. Ein Teil wird – meist als Wärme – an die Umgebung abgegeben („entwertete Energie“). Die Energie geht dabei nicht verloren (Energieerhaltung)!</p>
+      <div class="formel">η = E<sub>nutz</sub> / E<sub>zu</sub> = P<sub>nutz</sub> / P<sub>zu</sub><small>ohne Einheit oder in Prozent; immer kleiner als 1 (100 %)</small></div>
+      <div class="scroll"><table class="tab"><tr><th>Gerät</th><th>Wirkungsgrad (ca.)</th></tr>
+      <tr><td>Glühlampe</td><td>5 %</td></tr><tr><td>LED-Lampe</td><td>30–40 %</td></tr><tr><td>Benzinmotor</td><td>25–35 %</td></tr>
+      <tr><td>Wasserkocher</td><td>85–95 %</td></tr><tr><td>Elektromotor</td><td>80–95 %</td></tr></table></div>`)
+   + `<div class="box"><b>Energieflussdiagramm einer Glühlampe (60 W)</b>
+      <svg viewBox="0 0 420 120" role="img" aria-label="Energieflussdiagramm: 60 W elektrische Energie, davon 3 W Licht und 57 W Wärme" style="width:100%;max-width:460px;display:block;margin:6px auto">
+      <path d="M10 20 H210 Q250 20 250 18 H400" stroke="#2a9d8f" stroke-width="4" fill="none"/>
+      <rect x="10" y="20" width="200" height="76" fill="#2f5d8a"/>
+      <path d="M210 20 L260 20 L260 24 L210 24 Z" fill="#e9c46a"/>
+      <path d="M210 24 Q300 24 330 96 L300 110 Q280 96 210 96 Z" fill="#e76f51"/>
+      <rect x="260" y="17" width="120" height="7" fill="#e9c46a"/>
+      <text x="20" y="62" fill="#fff" font-size="14" font-family="sans-serif">60 W elektrisch</text>
+      <text x="270" y="40" fill="#8a6100" font-size="13" font-family="sans-serif">3 W Licht (5 %)</text>
+      <text x="320" y="85" fill="#b3471f" font-size="13" font-family="sans-serif">57 W Wärme</text></svg></div>`
+   + B("Wasserkocher (Kombiaufgabe)",ggfra("1 l Wasser (m = 1 kg) von 20 °C auf 100 °C; P = 2000 W; η = 90 %","Zeit t","Q = c · m · ΔT;  t = Q / (η · P)","Q = 4,19 · 1 · 80 kJ = 335,2 kJ = 335 200 J;  t = 335 200 J / (0,9 · 2000 W) = 335 200 J / 1800 W ≈ 186 s","Das Wasser kocht nach ca. 186 s ≈ 3,1 min."))
+   + A("Zeit- und Energieeinheiten",`<p>1 min = 60 s · 1 h = 3600 s · 1 kJ = 1000 J · 1 kW = 1000 W. Watt mal Sekunde ergibt Joule, Kilowatt mal Stunde ergibt Kilowattstunde – nicht mischen!</p>`),
+  qs:[
+    {t:"gen", g:"energie"},{t:"gen", g:"zeit"},{t:"gen", g:"leistung"},{t:"gen", g:"kosten"},{t:"gen", g:"wirkungsgrad"},{t:"gen", g:"kocher"},
+    {t:"mc", q:"Was gibt die Leistung an?", o:[
+      ["Wie viel Energie pro Zeit umgewandelt wird.",true,""],["Wie viel Energie insgesamt umgewandelt wird.",false,"Das ist die <b>Energie</b> E. Die Leistung ist Energie <b>pro Zeit</b>."],
+      ["Wie schnell sich ein Gerät bewegt.",false,"Das wäre eine Geschwindigkeit."],["Wie warm ein Gerät wird.",false,"Das ist die Temperatur."]],
+     e:"P = E / t – Leistung ist Energie pro Zeit."},
+    {t:"mc", q:"Wie viel Joule sind 1 kWh?", o:[
+      ["3 600 000 J",true,""],["3600 J",false,"Du hast vergessen, dass 1 kW = 1000 W ist: 1000 W · 3600 s."],
+      ["1000 J",false,"1 kWh = 1000 W · 3600 s = 3 600 000 J."],["60 000 J",false,"Eine Stunde hat 3600 s, nicht 60 s: 1000 W · 3600 s = 3 600 000 J."]],
+     e:"1 kWh = 1000 W · 3600 s = 3,6 · 10⁶ J = 3,6 MJ."},
+    {t:"num", q:"Ein Föhn mit 2000 W läuft 15 Minuten. Wie viele kWh werden umgesetzt?", a:0.5, unit:"kWh", tol:0.01,
+     tips:["2000 W = 2 kW; 15 min = 0,25 h.","E = P · t"],
+     traps:[[30000,"Du hast W mit Minuten multipliziert. Rechne in kW und Stunden."],[30,"Du hast kW mit Minuten multipliziert. 15 min = 0,25 h."]],
+     sol:ggfra("P = 2 kW; t = 0,25 h","E in kWh","E = P · t","E = 2 kW · 0,25 h = 0,5 kWh","Es werden 0,5 kWh umgesetzt."),
+     e:"E = P · t – für kWh: P in kW und t in h."},
+    {t:"num", q:"Eine Glühlampe nimmt 60 W auf und gibt 3 W als Licht ab. Wie groß ist ihr Wirkungsgrad in Prozent?", a:5, unit:"%", tol:0.01,
+     tips:["η = P_nutz / P_zu","Ergebnis mal 100 für Prozent."],
+     traps:[[2000,"Du hast den Bruch umgedreht: η = Nutzen : Aufwand = 3 W : 60 W."]],
+     sol:ggfra("P<sub>zu</sub> = 60 W; P<sub>nutz</sub> = 3 W","η","η = P<sub>nutz</sub> / P<sub>zu</sub>","η = 3 W / 60 W = 0,05 = 5 %","Der Wirkungsgrad beträgt 5 % – 95 % werden als Wärme abgegeben."),
+     e:"η = P<sub>nutz</sub> / P<sub>zu</sub>."},
+    {t:"mc", q:"Ein Automotor hat einen Wirkungsgrad von 30 %. Was bedeutet das?", o:[
+      ["30 % der chemischen Energie des Benzins werden in Bewegungsenergie umgewandelt, 70 % werden vor allem als Wärme abgegeben.",true,""],
+      ["70 % der Energie verschwinden.",false,"Energie verschwindet nie (Energieerhaltung). Sie wird nur in eine nicht nutzbare Form umgewandelt – vor allem Wärme."],
+      ["Der Motor läuft nur 30 % der Zeit.",false,"Der Wirkungsgrad hat nichts mit der Laufzeit zu tun."],
+      ["Der Motor erreicht 30 % seiner Höchstgeschwindigkeit.",false,"Der Wirkungsgrad vergleicht Nutzenergie und zugeführte Energie."]],
+     e:"η beschreibt, welcher Anteil der zugeführten Energie in die gewünschte Form umgewandelt wird."},
+    {t:"tf", q:"Richtig oder falsch?", s:[
+      ["Der Wirkungsgrad kann größer als 100 % sein.",false,"Dann würde mehr Energie herauskommen als hineingesteckt wird – das widerspricht der Energieerhaltung."],
+      ["1 W = 1 J/s",true,"Watt ist Joule pro Sekunde."],
+      ["Ein Gerät mit höherer Leistung setzt in derselben Zeit mehr Energie um.",true,"E = P · t."],
+      ["Die kWh ist eine Einheit der Leistung.",false,"Die kWh ist eine Einheit der <b>Energie</b> (Leistung · Zeit)."],
+      ["Die „verlorene“ Energie wird meist als Wärme an die Umgebung abgegeben.",true,"Sie ist nicht weg, aber kaum noch nutzbar."]],
+     e:"Leistung in W, Energie in J oder kWh; η &lt; 100 %."},
+    {t:"mc", q:"Warum ist es sinnvoll, Glühlampen durch LED-Lampen zu ersetzen?", o:[
+      ["LEDs haben einen viel höheren Wirkungsgrad: Für gleich viel Licht brauchen sie viel weniger Energie.",true,""],
+      ["LEDs erzeugen mehr Wärme.",false,"Im Gegenteil: LEDs geben weniger Wärme ab, weil sie mehr Energie in Licht umwandeln."],
+      ["LEDs haben eine höhere Leistung.",false,"Eine LED-Lampe hat meist eine viel <b>kleinere</b> Leistung (z. B. 9 W statt 60 W) bei gleicher Helligkeit."],
+      ["LEDs verbrauchen keine Energie.",false,"Auch LEDs brauchen Energie – nur viel weniger für die gleiche Helligkeit."]],
+     e:"Höherer Wirkungsgrad → weniger Energie für den gleichen Nutzen → geringere Kosten."}
+  ]}
+];
+
+/* Zuordnung Aufgabe → Thema */
+TOPICS.forEach(t=>t.qs.forEach(q=>q.topic=t.id));
+const GEN_THEMA = {kelvin:"temperatur", waerme:"waerme", masse:"waerme", endtemp:"waerme", kapazitaet:"waerme", schmelz:"waerme",
+  energie:"leistung", zeit:"leistung", leistung:"leistung", kosten:"leistung", kocher:"leistung", wirkungsgrad:"leistung"};
+function topicOf(q){ return TOPICS.find(t=>t.id===q.topic) || TOPICS[0]; }
+function erzeuge(g){ const q = GEN[g].f(); q.topic = GEN_THEMA[g]; q.gen = g; return q; }
+function expand(list){ return list.map(q=> q.t==="gen" ? erzeuge(q.g) : q); }
+
+/* =====================================================================
+   STARTSEITE
+   ===================================================================== */
+let S = null;
+function tageBis(){
+  const heute = new Date(); heute.setHours(0,0,0,0);
+  const ziel = new Date(TESTDATUM+"T00:00:00");
+  return Math.round((ziel-heute)/86400000);
+}
+function home(){
+  S = null; stopSim();
+  const d = tageBis();
+  const cd = d>1 ? `⏳ Noch ${d} Tage bis zum ${TESTNAME}` : d===1 ? "⏳ Morgen ist der "+TESTNAME : d===0 ? "🍀 Heute ist der "+TESTNAME+" – viel Erfolg!" : "";
+  let h = `<div class="intro"><h2>Wärmelehre – fit für den Test 🔥</h2>
+    ${cd?`<p><span class="countdown">${cd}</span></p>`:""}
+    <p>Hier findest du alles für den Test: <b>Wissenskästen</b> zum Nachlesen, <b>Merkkästen</b> mit dem Wichtigsten, <b>Infoblätter</b> zum Ausdrucken und viele <b>interaktive Übungen</b>. Bei jedem Fehler bekommst du eine Erklärung.</p>
+    <p class="mini">So gehst du vor: 1. Thema öffnen und den Wissensteil lesen · 2. Übungen machen · 3. Fehler wiederholen · 4. Am Ende den Probetest schreiben.</p></div>
+    <div class="abschnitt-titel">Themen</div><div class="karten">`;
+  TOPICS.forEach((t,i)=>{
+    const b = store.get(t.id);
+    h += `<button class="karte" data-t="${t.id}"><span class="ico">${t.icon}</span><strong>${i+1}. ${t.title}</strong>
+      <small>${t.kurz}</small><small>${t.qs.length} Übungen</small>
+      ${b!=null?`<span class="best">Bestes Ergebnis: ${b} %</span>`:""}</button>`;
+  });
+  const bt = store.get("probetest"), rt = store.get("trainer");
+  h += `</div><div class="abschnitt-titel">Üben &amp; Wiederholen</div><div class="karten">
+    <button class="karte spezial o" data-t="trainer"><span class="ico">🧮</span><strong>Rechentrainer</strong><small>Unbegrenzt viele Rechenaufgaben mit neuen Zahlen – mit Tipps und Musterlösung</small>${rt?`<span class="best">Bisher ${rt.r} von ${rt.n} richtig</span>`:""}</button>
+    <button class="karte spezial" data-t="probetest"><span class="ico">📝</span><strong>Probetest</strong><small>18 gemischte Aufgaben aus allen Themen – mit Auswertung nach Themen</small>${bt!=null?`<span class="best">Bestes Ergebnis: ${bt} %</span>`:""}</button>
+    <button class="karte spezial g" data-t="info"><span class="ico">📄</span><strong>Infoblätter &amp; Checkliste</strong><small>Formelsammlung, Stoffwerte, Lösungsschema und „Das kann ich schon“-Liste – zum Ausdrucken</small></button></div>
+    <p class="mini" style="margin-top:18px">Dein Fortschritt wird nur auf diesem Gerät gespeichert. <a href="#" id="reset">Fortschritt zurücksetzen</a></p>`;
+  app.innerHTML = h;
+  app.querySelectorAll(".karte").forEach(b=>b.onclick=()=>{
+    const x=b.dataset.t;
+    if(x==="trainer") trainer(); else if(x==="probetest") startProbetest(); else if(x==="info") infoPage(); else topicPage(x);
+  });
+  document.getElementById("reset").onclick=e=>{ e.preventDefault();
+    if(confirm("Willst du deinen gesamten Fortschritt auf diesem Gerät löschen?")){
+      Object.keys(localStorage).filter(k=>k.startsWith("phys10-waerme-")).forEach(k=>localStorage.removeItem(k)); home(); } };
+  window.scrollTo(0,0);
+}
+
+/* =====================================================================
+   THEMENSEITE
+   ===================================================================== */
+function topicPage(id){
+  stopSim();
+  const t = TOPICS.find(x=>x.id===id);
+  const rechnen = t.qs.some(q=>q.t==="gen");
+  app.innerHTML = `<h2>${t.icon} ${t.title}</h2>
+    <div class="chips no-print"><button class="chip" id="go1">▶ Direkt zu den Übungen (${t.qs.length})</button>${rechnen?'<button class="chip" id="tr1">🧮 Rechentrainer</button>':""}</div>
+    ${t.wissen()}
+    ${M("Kurz gesagt",`<p>${t.tipp}</p>`)}
+    <div class="no-print" style="margin-top:18px"><button class="btn orange" id="go">Übungen starten (${t.qs.length}) ▶</button>
+    ${rechnen?'<button class="btn zweit" id="tr">🧮 Rechentrainer</button>':""}
+    <button class="btn zweit" id="back">Zurück zur Übersicht</button></div>`;
+  const go=()=>startQuiz(shuffle(t.qs), t.title, t.id);
+  document.getElementById("go").onclick=go; document.getElementById("go1").onclick=go;
+  if(rechnen){ document.getElementById("tr").onclick=()=>trainer(id); document.getElementById("tr1").onclick=()=>trainer(id); }
+  document.getElementById("back").onclick=home;
+  if(t.init) t.init();
+  window.scrollTo(0,0);
+}
+
+/* =====================================================================
+   QUIZ
+   ===================================================================== */
+function startQuiz(list, title, id){
+  stopSim();
+  S = {list:expand(list), title, id, i:0, score:0, wrong:[], done:false, log:[]};
+  renderQ();
+}
+function startProbetest(){
+  let pool=[];
+  TOPICS.forEach(t=>{ pool = pool.concat(shuffle(t.qs.filter(q=>q.t!=="gen"&&q.t!=="num")).slice(0,2)); });
+  ["kelvin","waerme",pick(["masse","endtemp"]),pick(["energie","kosten"]),"kocher","wirkungsgrad"].forEach(g=>pool.push({t:"gen",g}));
+  startQuiz(shuffle(pool), "Probetest", "probetest");
+}
+function head(){
+  const pct = Math.round(S.i / S.list.length * 100);
+  return `<h2>${esc(S.title)}</h2><div class="leiste"><span>Aufgabe ${S.i+1} von ${S.list.length}</span>
+    <div class="balken"><div style="width:${pct}%"></div></div><span>✔ ${S.score}</span></div>`;
+}
+const ART = {mc:"Wähle die richtige Antwort", multi:"Mehrfachauswahl – wähle alle richtigen Antworten", tf:"Richtig oder falsch?",
+  match:"Zuordnen", ord:"Reihenfolge – tippe die Kärtchen in der richtigen Reihenfolge an", gap:"Lückentext", num:"Rechenaufgabe"};
+function label(q){ return q.q.replace(/<[^>]+>/g,"").replace(/\{([^}|]*)[^}]*\}/g,"…").slice(0,110); }
+
+function renderQ(){ renderInto(app, S.list[S.i], head()); }
+
+/* rendert eine Aufgabe in einen Container; ruft am Ende fertig(ok, parts) auf */
+function renderInto(root, q, kopf){
+  S.done = false;
+  let h = kopf + `<div class="frage"><div class="art">${ART[q.t]}${q.k?'<span class="knobel">Knobelaufgabe</span>':""}</div>`;
+  if(q.t==="mc"){
+    h += `<div class="q">${q.q}</div><div class="opts">`;
+    shuffle(q.o.map((o,i)=>i)).forEach(i=>{ h+=`<button class="opt" data-i="${i}">${q.o[i][0]}</button>`; });
+    h += `</div>`;
+  } else if(q.t==="multi"){
+    h += `<div class="q">${q.q}</div><div class="opts">`;
+    shuffle(q.o.map((o,i)=>i)).forEach(i=>{ h+=`<label class="opt check"><input type="checkbox" data-i="${i}"> ${q.o[i][0]}</label>`; });
+    h += `</div><button class="btn" id="chk" style="margin-top:12px">Prüfen</button>`;
+  } else if(q.t==="tf"){
+    h += `<div class="q">${q.q}</div><table class="grid">${q.s.map((s,i)=>`<tr><td>${s[0]}</td><td style="white-space:nowrap;text-align:right"><button class="tfbtn" data-i="${i}" data-v="1">richtig</button><button class="tfbtn" data-i="${i}" data-v="0">falsch</button></td></tr>`).join("")}</table>
+      <button class="btn" id="chk">Prüfen</button>`;
+  } else if(q.t==="match"){
+    const rights = shuffle([...new Set(q.pairs.map(p=>p[1]))]);
+    h += `<div class="q">${q.q}</div><table class="grid">${q.pairs.map((p,i)=>`<tr><td>${p[0]}</td><td style="text-align:right"><select class="luecke wahl" data-i="${i}" aria-label="${esc(p[0])}" style="width:auto;min-width:10em;text-align:left"><option value="">– wählen –</option>${rights.map(x=>`<option>${x}</option>`).join("")}</select></td></tr>`).join("")}</table>
+      <button class="btn" id="chk">Prüfen</button>`;
+  } else if(q.t==="ord"){
+    h += `<div class="q">${q.q}</div><div class="mini">Deine Reihenfolge:</div><div class="zone ziel" id="ziel"></div>
+      <div class="mini">Kärtchen:</div><div class="zone" id="quelle"></div><button class="btn" id="chk" disabled>Prüfen</button>
+      <button class="btn zweit" id="rst">Zurücksetzen</button>`;
+  } else if(q.t==="gap"){
+    let n=0;
+    const txt = q.q.replace(/\{([^}]+)\}/g,(m,a)=>`<input class="luecke" data-i="${n++}" autocomplete="off" autocapitalize="off" spellcheck="false" aria-label="Lücke ${n}">`);
+    h += `<div class="lueckentext">${txt}</div><button class="btn" id="chk">Prüfen</button>`;
+  } else if(q.t==="num"){
+    h += `<div class="q" style="font-weight:500">${q.q}</div>
+      <div class="zahl-zeile"><label for="zahl"><b>Ergebnis:</b></label><input class="luecke" id="zahl" inputmode="decimal" autocomplete="off" placeholder="z. B. 12,5"><span class="einheit">${q.unit}</span>
+      <button class="btn" id="chk">Prüfen</button></div>
+      <div class="tipps" id="tipps"></div>${q.tips&&q.tips.length?`<button class="btn zweit klein" id="tippBtn">💡 Tipp anzeigen</button>`:""}
+      <p class="mini">Rechne mit Zwischenschritten auf deinem Block. Runden ist erlaubt (kleine Abweichungen werden akzeptiert). Komma oder Punkt sind beide okay.</p>`;
+  }
+  h += `<div id="fb" aria-live="polite"></div></div>`;
+  root.innerHTML = h;
+  const $ = s=>root.querySelector(s);
+
+  if(q.t==="mc"){
+    root.querySelectorAll(".opt").forEach(b=>b.onclick=()=>{
+      if(S.done) return; const i=+b.dataset.i; const ci=q.o.findIndex(o=>o[1]);
+      root.querySelectorAll(".opt").forEach(x=>{ x.disabled=true; const k=+x.dataset.i; if(k===ci) x.classList.add("richtig"); else if(k===i) x.classList.add("falsch"); });
+      fertig(root, q, q.o[i][1], {deine:q.o[i][0], warum:q.o[i][2], loesung:`<b>${q.o[ci][0]}</b>`});
+    });
+  } else if(q.t==="multi"){
+    root.querySelectorAll(".opt.check input").forEach(c=>c.onchange=()=>c.parentElement.classList.toggle("gewaehlt",c.checked));
+    $("#chk").onclick=()=>{
+      if(S.done) return;
+      const boxes=[...root.querySelectorAll(".opt.check input")]; let fehler=[];
+      boxes.forEach(c=>{ const o=q.o[+c.dataset.i]; c.disabled=true; const lab=c.parentElement; lab.classList.remove("gewaehlt");
+        if(c.checked===o[1]){ if(o[1]) lab.classList.add("richtig"); } else { lab.classList.add("falsch"); fehler.push(o); } });
+      $("#chk").disabled=true;
+      const warum = fehler.map(o=>`<div style="margin:4px 0">• <b>${o[0]}</b> – ${o[1]?"hast du <u>nicht</u> angekreuzt, gehört aber dazu. ":"hast du angekreuzt, gehört aber <u>nicht</u> dazu. "}${o[2]}</div>`).join("");
+      fertig(root, q, fehler.length===0, {deine:boxes.filter(c=>c.checked).map(c=>q.o[+c.dataset.i][0]).join(", ")||"(nichts angekreuzt)", warum,
+        loesung:"Richtig sind: <b>"+q.o.filter(o=>o[1]).map(o=>o[0]).join(" · ")+"</b>"});
+    };
+  } else if(q.t==="tf"){
+    const wahl = {};
+    root.querySelectorAll(".tfbtn").forEach(b=>b.onclick=()=>{ if(S.done) return;
+      wahl[b.dataset.i]=b.dataset.v==="1";
+      root.querySelectorAll(`.tfbtn[data-i="${b.dataset.i}"]`).forEach(x=>x.classList.toggle("an",x===b)); });
+    $("#chk").onclick=()=>{
+      if(S.done) return;
+      if(Object.keys(wahl).length<q.s.length){ $("#fb").innerHTML='<p class="mini" style="color:var(--rot)">Bitte entscheide bei jeder Aussage.</p>'; return; }
+      let fehler=[];
+      q.s.forEach((s,i)=>{ const ok = wahl[i]===s[1];
+        root.querySelectorAll(`.tfbtn[data-i="${i}"]`).forEach(x=>{ x.disabled=true; x.classList.remove("an");
+          if((x.dataset.v==="1")===s[1]) x.classList.add("richtig"); else if((x.dataset.v==="1")===wahl[i]) x.classList.add("falsch"); });
+        if(!ok) fehler.push(s); });
+      $("#chk").disabled=true;
+      fertig(root, q, fehler.length===0, {deine:`${q.s.length-fehler.length} von ${q.s.length} richtig`,
+        warum:fehler.map(s=>`<div style="margin:5px 0">• „${s[0]}“ ist <b>${s[1]?"richtig":"falsch"}</b>. ${s[2]}</div>`).join(""),
+        loesung:`<table class="tab">${q.s.map(s=>`<tr><td>${s[0]}</td><td><b>${s[1]?"richtig":"falsch"}</b></td></tr>`).join("")}</table>`});
+    };
+  } else if(q.t==="match"){
+    $("#chk").onclick=()=>{
+      if(S.done) return;
+      const sels=[...root.querySelectorAll("select.wahl")];
+      if(sels.some(x=>!x.value)){ sels.find(x=>!x.value).focus(); $("#fb").innerHTML='<p class="mini" style="color:var(--rot)">Bitte wähle in jeder Zeile etwas aus.</p>'; return; }
+      let fehler=[];
+      sels.forEach(x=>{ const p=q.pairs[+x.dataset.i]; x.disabled=true; if(x.value===p[1]) x.classList.add("richtig"); else { x.classList.add("falsch"); fehler.push([p,x.value]); } });
+      $("#chk").disabled=true;
+      fertig(root, q, fehler.length===0, {deine:`${q.pairs.length-fehler.length} von ${q.pairs.length} richtig zugeordnet`,
+        warum:fehler.map(([p,v])=>`<div style="margin:5px 0">• <b>${p[0]}</b>: Du hast „${v}“ gewählt, richtig ist <b>${p[1]}</b>.</div>`).join(""),
+        loesung:`<table class="tab">${q.pairs.map(p=>`<tr><td>${p[0]}</td><td><b>${p[1]}</b></td></tr>`).join("")}</table>`});
+    };
+  } else if(q.t==="ord"){
+    let src; do { src=shuffle(q.tiles.map((w,i)=>i)); } while(q.tiles.length>1 && src.every((v,k)=>v===k));
+    let picked=[];
+    const draw=()=>{
+      const ziel=$("#ziel"), quelle=$("#quelle");
+      ziel.innerHTML = picked.length ? picked.map((i,p)=>`<button class="tile" data-p="${p}"><span class="nr">${p+1}.</span>${q.tiles[i]}</button>`).join("") : '<span class="leer">Tippe unten die Kärtchen in der richtigen Reihenfolge an …</span>';
+      quelle.innerHTML = src.filter(i=>!picked.includes(i)).map(i=>`<button class="tile" data-i="${i}">${q.tiles[i]}</button>`).join("") || '<span class="leer">Alle Kärtchen verwendet – jetzt prüfen!</span>';
+      ziel.querySelectorAll(".tile").forEach(b=>b.onclick=()=>{ if(S.done)return; picked.splice(+b.dataset.p,1); draw(); });
+      quelle.querySelectorAll(".tile").forEach(b=>b.onclick=()=>{ if(S.done)return; picked.push(+b.dataset.i); draw(); });
+      $("#chk").disabled = picked.length!==q.tiles.length || S.done;
+    };
+    draw();
+    $("#rst").onclick=()=>{ if(S.done)return; picked=[]; draw(); };
+    $("#chk").onclick=()=>{
+      if(S.done) return;
+      const ok = picked.every((v,k)=>v===k);
+      $("#ziel").style.borderColor = ok?"var(--gruen)":"var(--rot)"; $("#chk").disabled=true; $("#rst").disabled=true;
+      fertig(root, q, ok, {deine:picked.map(i=>q.tiles[i]).join(" → "), warum:q.w||"", loesung:`<ol style="margin:4px 0">${q.tiles.map(x=>`<li>${x}</li>`).join("")}</ol>`});
+    };
+  } else if(q.t==="gap"){
+    const answers = [...q.q.matchAll(/\{([^}]+)\}/g)].map(m=>m[1].split("|"));
+    const ins=[...root.querySelectorAll("input.luecke")]; ins[0].focus();
+    const pruefen=()=>{
+      if(S.done) return;
+      if(ins.some(x=>!x.value.trim())){ ins.find(x=>!x.value.trim()).focus(); $("#fb").innerHTML='<p class="mini" style="color:var(--rot)">Bitte fülle alle Lücken aus.</p>'; return; }
+      let fehler=[];
+      ins.forEach((x,i)=>{ const ok = answers[i].some(a=>norm(a)===norm(x.value)); x.disabled=true; x.classList.add(ok?"richtig":"falsch"); if(!ok) fehler.push([x.value.trim(),answers[i][0]]); });
+      $("#chk").disabled=true;
+      fertig(root, q, fehler.length===0, {deine:`${ins.length-fehler.length} von ${ins.length} Lücken richtig`,
+        warum:fehler.map(([v,a])=>`<div style="margin:4px 0">• „${esc(v)}“ passt nicht – richtig ist <b>${a}</b>.</div>`).join(""),
+        loesung:q.q.replace(/\{([^}|]+)[^}]*\}/g,"<b><u>$1</u></b>")});
+    };
+    ins.forEach((x,k)=>x.onkeydown=e=>{ if(e.key==="Enter"){ if(k<ins.length-1) ins[k+1].focus(); else pruefen(); } });
+    $("#chk").onclick=pruefen;
+  } else if(q.t==="num"){
+    const inp=$("#zahl"); inp.focus();
+    let tippNr=0;
+    if($("#tippBtn")) $("#tippBtn").onclick=()=>{
+      if(tippNr<q.tips.length){ $("#tipps").insertAdjacentHTML("beforeend",`<div class="tipp-box">💡 <b>Tipp ${tippNr+1}:</b> ${q.tips[tippNr]}</div>`); tippNr++; }
+      if(tippNr>=q.tips.length) $("#tippBtn").disabled=true;
+    };
+    const pruefen=()=>{
+      if(S.done) return;
+      const x = parseNum(inp.value);
+      if(isNaN(x)){ inp.focus(); $("#fb").innerHTML='<p class="mini" style="color:var(--rot)">Bitte gib eine Zahl ein (z. B. 125,7).</p>'; return; }
+      const ok = numOk(q, x);
+      inp.disabled=true; inp.classList.add(ok?"richtig":"falsch"); $("#chk").disabled=true; if($("#tippBtn")) $("#tippBtn").disabled=true;
+      fertig(root, q, ok, {deine:`${esc(inp.value.trim())} ${q.unit}`, warum:numFehler(q,x), loesung:q.sol});
+    };
+    inp.onkeydown=e=>{ if(e.key==="Enter") pruefen(); };
+    $("#chk").onclick=pruefen;
+  }
+}
+
+function numOk(q, x){
+  const tol = Math.max(q.tolAbs||0, (q.tol==null?0.02:q.tol)*Math.abs(q.a));
+  return Math.abs(x-q.a) <= tol + 1e-9;
+}
+function numFehler(q, x){
+  const nah = (v)=> Math.abs(x-v) <= Math.max(q.tolAbs||0, 0.025*Math.abs(v)) + 1e-9;
+  if(q.traps) for(const [v,msg] of q.traps) if(nah(v)) return msg;
+  const r = q.a!==0 ? x/q.a : 0;
+  const bei = (f)=> Math.abs(r/f-1) < 0.03;
+  if(bei(1000)||bei(0.001)) return "Dein Ergebnis ist um den Faktor <b>1000</b> falsch. Prüfe die Einheiten: g ↔ kg, J ↔ kJ, W ↔ kW.";
+  if(bei(3600)||bei(1/3600)) return "Dein Ergebnis ist um den Faktor <b>3600</b> falsch. Prüfe die Umrechnung zwischen Stunden und Sekunden (1 h = 3600 s).";
+  if(bei(60)||bei(1/60)) return "Dein Ergebnis ist um den Faktor <b>60</b> falsch. Prüfe die Umrechnung zwischen Minuten und Sekunden bzw. Stunden und Minuten.";
+  if(bei(100)||bei(0.01)) return "Dein Ergebnis ist um den Faktor <b>100</b> falsch. Prüfe: Prozent ↔ Dezimalzahl, Cent ↔ Euro.";
+  if(bei(1e6)||bei(1e-6)) return "Dein Ergebnis ist um den Faktor <b>1 000 000</b> falsch. Prüfe die Einheiten (z. B. J ↔ MJ, kW ↔ W und h ↔ s).";
+  if(x<0 && q.a>0) return "Dein Ergebnis ist negativ. Prüfe die Vorzeichen bzw. die Reihenfolge bei der Temperaturdifferenz.";
+  return "Dein Ergebnis weicht zu stark ab. Vergleiche deinen Rechenweg Schritt für Schritt mit der Musterlösung.";
+}
+
+/* Rückmeldung */
+function fertig(root, q, ok, parts){
+  const ersterVersuch = !S.done; S.done = true;
+  if(S.onResult) { S.onResult(q, ok); }
+  else if(ersterVersuch){ if(ok) S.score++; else S.wrong.push(q); S.log.push([q,ok]); }
+  const t = topicOf(q);
+  let h;
+  if(ok){
+    const lob = pick(["Super! 🎉","Richtig! 👏","Stark! 💪","Genau! ⭐","Klasse! 🌟"]);
+    h = `<div class="fb ok"><h4>✅ ${lob}</h4>${q.t==="num"?`<div class="abs loesung"><b class="t">✅ Musterlösung:</b>${parts.loesung}</div>`:""}
+      <div class="abs regel"><b class="t">📌 Zur Erinnerung:</b>${q.e}</div></div>`;
+  } else {
+    h = `<div class="fb nein"><h4>❌ Noch nicht richtig – hier ist die Erklärung:</h4>
+      ${parts.deine?`<div>Deine Antwort: <b>${parts.deine}</b></div>`:""}
+      ${parts.warum?`<div class="abs warum"><b class="t">🤔 Woran lag es?</b>${parts.warum}</div>`:""}
+      <div class="abs loesung"><b class="t">✅ Richtige Lösung:</b>${parts.loesung}</div>
+      <div class="abs regel"><b class="t">📌 Das Wichtige:</b>${q.e}</div>
+      <div class="abs tipp"><b class="t">💡 Merkhilfe (${t.title}):</b>${t.tipp}</div></div>`;
+  }
+  if(!S.onResult){
+    const last = S.i === S.list.length-1;
+    h += `<button class="btn weiter" id="next">${last?"Ergebnis ansehen 🏁":"Weiter ▶"}</button>`;
+  } else {
+    h += `<button class="btn weiter orange" id="next">Neue Aufgabe ▶</button>`;
+  }
+  const fb = root.querySelector("#fb");
+  fb.innerHTML = h;
+  const nx = root.querySelector("#next"); nx.onclick = S.onResult ? S.neu : next;
+  setTimeout(()=>{ fb.scrollIntoView({behavior:"smooth",block:"nearest"}); nx.focus({preventScroll:true}); }, 60);
+}
+
+function next(){ if(S.i < S.list.length-1){ S.i++; renderQ(); } else result(); }
+
+function result(){
+  const n=S.list.length, pct=Math.round(S.score/n*100);
+  if(S.id && !S.repeat){ const b=store.get(S.id); if(b==null||pct>b) store.set(S.id,pct); }
+  const st = pct>=90?"⭐⭐⭐":pct>=70?"⭐⭐☆":pct>=50?"⭐☆☆":"☆☆☆";
+  const msg = pct===100?"Perfekt! Alles richtig – du bist bereit!":pct>=80?"Sehr gut! Nur noch wenige Fehler.":pct>=50?"Gut gemacht! Wiederhole deine Fehler, dann klappt es noch besser.":"Nicht aufgeben! Lies den Wissensteil noch einmal und wiederhole die Fehler.";
+  let h=`<div class="ergebnis"><h2>${esc(S.title)} – Ergebnis</h2><div class="sterne">${st}</div>
+    <div class="gross">${S.score} / ${n}</div><p><b>${pct} %</b> richtig</p><p>${msg}</p>`;
+  if(S.id==="probetest"){
+    const per={}; S.log.forEach(([q,ok])=>{ const t=q.topic; per[t]=per[t]||[0,0]; per[t][1]++; if(ok) per[t][0]++; });
+    h += `<h3>Auswertung nach Themen</h3><table class="tab"><tr><th>Thema</th><th>richtig</th><th>Empfehlung</th></tr>${TOPICS.filter(t=>per[t.id]).map(t=>{ const [r,g]=per[t.id];
+      return `<tr><td>${t.icon} ${t.title}</td><td>${r} / ${g}</td><td>${r===g?"✅ sitzt":`<a href="#" data-wdh="${t.id}">🔁 wiederholen</a>`}</td></tr>`; }).join("")}</table>`;
+  }
+  if(S.wrong.length){
+    h+=`<h3>Diese Aufgaben solltest du wiederholen:</h3><ul class="fehler">${S.wrong.map(q=>`<li>${label(q)} <span class="mini">(${topicOf(q).title})</span></li>`).join("")}</ul>
+      <button class="btn orange" id="rep">🔁 Nur die Fehler wiederholen (${S.wrong.length})</button>`;
+  }
+  h+=`<button class="btn zweit" id="again">Neue Runde (gemischt)</button><button class="btn zweit" id="hm">Zur Übersicht</button></div>`;
+  app.innerHTML=h; window.scrollTo(0,0);
+  const old=S;
+  app.querySelectorAll("[data-wdh]").forEach(a=>a.onclick=e=>{ e.preventDefault(); topicPage(a.dataset.wdh); });
+  if(old.wrong.length) document.getElementById("rep").onclick=()=>{
+    const wdh = old.wrong.map(q=> q.gen ? {t:"gen", g:q.gen, topic:q.topic} : q);
+    startQuiz(shuffle(wdh), old.title+" – Fehler wiederholen", old.id); S.repeat=true; };
+  document.getElementById("again").onclick=()=>{ if(old.id==="probetest") startProbetest(); else { const t=TOPICS.find(x=>x.id===old.id); startQuiz(shuffle(t.qs), t.title, t.id);} };
+  document.getElementById("hm").onclick=home;
+}
+
+/* =====================================================================
+   RECHENTRAINER
+   ===================================================================== */
+function trainer(themaId){
+  stopSim();
+  const alle = Object.keys(GEN);
+  let aktiv = themaId ? alle.filter(g=>GEN_THEMA[g]===themaId) : alle.slice();
+  const st = store.get("trainer") || {r:0,n:0};
+  let serie = 0;
+  app.innerHTML = `<h2>🧮 Rechentrainer</h2>
+    <p>Wähle aus, was du üben willst. Jede Aufgabe hat neue Zahlen. Mit <b>💡 Tipp</b> bekommst du Hilfe, nach dem Prüfen siehst du die <b>Musterlösung</b> nach dem Schema <i>Gegeben – Gesucht – Formel – Rechnung – Antwort</i>.</p>
+    <div class="chips" id="chips">${alle.map(g=>`<button class="chip ${aktiv.includes(g)?"an":""}" data-g="${g}">${GEN[g].name}</button>`).join("")}
+      <button class="chip" id="alleChip">alle</button></div>
+    <div class="zaehler"><span>Heute: <b id="zr">0</b> von <b id="zn">0</b> richtig</span><span>Serie: <b id="zs">0</b> 🔥</span><span>Insgesamt: <b id="zg">${st.r} / ${st.n}</b></span></div>
+    <div id="trainerBox"></div><button class="btn zweit" id="hm2">Zur Übersicht</button>`;
+  let heute={r:0,n:0};
+  const tb = document.getElementById("trainerBox");
+  const neu = ()=>{
+    if(!aktiv.length) aktiv = alle.slice();
+    const q = erzeuge(pick(aktiv));
+    renderInto(tb, q, "");
+  };
+  S = {onResult:(q,ok)=>{
+      if(S.gezaehlt) return; S.gezaehlt=true;
+      heute.n++; st.n++; if(ok){ heute.r++; st.r++; serie++; } else serie=0;
+      store.set("trainer",st);
+      document.getElementById("zr").textContent=heute.r; document.getElementById("zn").textContent=heute.n;
+      document.getElementById("zs").textContent=serie; document.getElementById("zg").textContent=st.r+" / "+st.n;
+    }, neu:()=>{ S.gezaehlt=false; neu(); window.scrollTo({top:0,behavior:"smooth"}); }, done:false};
+  document.querySelectorAll("#chips .chip[data-g]").forEach(c=>c.onclick=()=>{
+    const g=c.dataset.g; if(aktiv.includes(g)) aktiv=aktiv.filter(x=>x!==g); else aktiv.push(g);
+    c.classList.toggle("an", aktiv.includes(g)); S.gezaehlt=false; neu(); });
+  document.getElementById("alleChip").onclick=()=>{ aktiv=alle.slice(); document.querySelectorAll("#chips .chip[data-g]").forEach(c=>c.classList.add("an")); S.gezaehlt=false; neu(); };
+  document.getElementById("hm2").onclick=home;
+  neu();
+  window.scrollTo(0,0);
+}
+
+/* =====================================================================
+   INFOBLÄTTER
+   ===================================================================== */
+const CHECK = [
+  "Ich kann die vier Grundaussagen des Teilchenmodells nennen.",
+  "Ich kann Diffusion und Brownsche Bewegung mit dem Teilchenmodell erklären.",
+  "Ich kann die Wärmeausdehnung erklären (Abstände werden größer, nicht die Teilchen).",
+  "Ich kann die Grenzen des Teilchenmodells nennen.",
+  "Ich kann die drei Aggregatzustände im Teilchenmodell beschreiben (Anordnung, Bewegung, Kräfte).",
+  "Ich kenne alle sechs Übergänge und weiß, ob Energie zugeführt oder abgegeben wird.",
+  "Ich kann eine Erwärmungskurve zeichnen und erklären, warum die Temperatur beim Schmelzen/Sieden konstant bleibt.",
+  "Ich kann Sieden und Verdunsten unterscheiden und Verdunstungskälte erklären.",
+  "Ich kann Temperatur im Teilchenmodell erklären.",
+  "Ich kann zwischen °C und K umrechnen und kenne den absoluten Nullpunkt.",
+  "Ich kann innere Energie und Wärme unterscheiden.",
+  "Ich weiß, dass sich die innere Energie durch Wärme oder Arbeit ändern lässt (ΔU = Q + W).",
+  "Ich kann Wärmeleitung, Wärmeströmung und Wärmestrahlung unterscheiden und Beispiele nennen.",
+  "Ich kann erklären, was die spezifische Wärmekapazität bedeutet.",
+  "Ich kann mit Q = c · m · ΔT rechnen und die Formel nach jeder Größe umstellen.",
+  "Ich kann mit P = E / t rechnen und kenne die Einheiten W, J, kWh.",
+  "Ich kann kWh in J umrechnen und Stromkosten berechnen.",
+  "Ich kann den Wirkungsgrad berechnen und erklären, wohin die „verlorene“ Energie geht.",
+  "Ich kann Kombiaufgaben lösen (z. B. Wasserkocher: Zeit zum Erhitzen)."
+];
+function infoPage(){
+  stopSim();
+  const cs = store.get("check") || {};
+  app.innerHTML = `<h2>📄 Infoblätter</h2>
+    <p class="no-print">Alle Blätter lassen sich ausdrucken oder als PDF speichern. <button class="btn klein" onclick="window.print()">🖨️ Drucken / als PDF speichern</button></p>
+    <div class="blatt"><h3>Infoblatt 1: Formelsammlung Wärmelehre</h3>
+      <div class="scroll"><table class="tab"><tr><th>Was?</th><th>Formel</th><th>Einheiten</th></tr>
+      <tr><td>Celsius → Kelvin</td><td class="f">T = ϑ + 273,15</td><td>K, °C</td></tr>
+      <tr><td>Kelvin → Celsius</td><td class="f">ϑ = T − 273,15</td><td>°C, K</td></tr>
+      <tr><td>Temperaturdifferenz</td><td class="f">ΔT = ϑ<sub>2</sub> − ϑ<sub>1</sub></td><td>K</td></tr>
+      <tr><td>Wärme (Erwärmen/Abkühlen)</td><td class="f">Q = c · m · ΔT</td><td>kJ = kJ/(kg·K) · kg · K</td></tr>
+      <tr><td>Masse</td><td class="f">m = Q / (c · ΔT)</td><td>kg</td></tr>
+      <tr><td>Temperaturdifferenz</td><td class="f">ΔT = Q / (c · m)</td><td>K</td></tr>
+      <tr><td>Spez. Wärmekapazität</td><td class="f">c = Q / (m · ΔT)</td><td>kJ/(kg·K)</td></tr>
+      <tr><td>Innere Energie (1. Hauptsatz)</td><td class="f">ΔU = Q + W</td><td>J</td></tr>
+      <tr><td>Leistung</td><td class="f">P = E / t</td><td>W = J/s</td></tr>
+      <tr><td>Energie</td><td class="f">E = P · t</td><td>J = W·s; kWh = kW·h</td></tr>
+      <tr><td>Wirkungsgrad</td><td class="f">η = E<sub>nutz</sub> / E<sub>zu</sub> = P<sub>nutz</sub> / P<sub>zu</sub></td><td>ohne Einheit / %</td></tr>
+      <tr><td>Stromkosten</td><td>Kosten = E (in kWh) · Preis pro kWh</td><td>€</td></tr>
+      <tr><td><i>Erweiterung:</i> Schmelzen / Verdampfen</td><td class="f">Q = q<sub>s</sub> · m &nbsp; / &nbsp; Q = q<sub>v</sub> · m</td><td>kJ</td></tr></table></div>
+      ${M("Umrechnungen",`<p>1 kJ = 1000 J · 1 MJ = 1 000 000 J · 1 kW = 1000 W · 1 min = 60 s · 1 h = 3600 s<br><b>1 kWh = 3,6 MJ = 3 600 000 J</b> · 1 W = 1 J/s · 1 Liter Wasser ≈ 1 kg · 1 g = 0,001 kg</p>`)}</div>
+
+    <div class="blatt"><h3>Infoblatt 2: Stoffwerte</h3>
+      <div class="scroll"><table class="tab"><tr><th>Stoff</th><th>c in kJ/(kg·K)</th><th>Schmelztemperatur</th><th>Siedetemperatur</th></tr>
+      <tr><td>Wasser</td><td>4,19</td><td>0 °C</td><td>100 °C</td></tr><tr><td>Eis</td><td>2,09</td><td>–</td><td>–</td></tr>
+      <tr><td>Ethanol</td><td>2,43</td><td>−114 °C</td><td>78 °C</td></tr><tr><td>Olivenöl</td><td>1,97</td><td>ca. −6 °C</td><td>–</td></tr>
+      <tr><td>Luft</td><td>1,01</td><td>–</td><td>–</td></tr><tr><td>Aluminium</td><td>0,90</td><td>660 °C</td><td>2470 °C</td></tr>
+      <tr><td>Beton</td><td>0,88</td><td>–</td><td>–</td></tr><tr><td>Glas</td><td>0,80</td><td>–</td><td>–</td></tr>
+      <tr><td>Eisen</td><td>0,45</td><td>1538 °C</td><td>2862 °C</td></tr><tr><td>Kupfer</td><td>0,38</td><td>1085 °C</td><td>2562 °C</td></tr>
+      <tr><td>Blei</td><td>0,13</td><td>327 °C</td><td>1749 °C</td></tr></table></div>
+      <p class="mini">Wasser: spezifische Schmelzwärme q<sub>s</sub> = 334 kJ/kg; spezifische Verdampfungswärme q<sub>v</sub> = 2257 kJ/kg.</p></div>
+
+    <div class="blatt neu"><h3>Infoblatt 3: Begriffe auf einen Blick</h3>
+      <div class="scroll"><table class="tab"><tr><th>Begriff</th><th>Bedeutung</th></tr>
+      <tr><td><b>Temperatur</b> ϑ bzw. T</td><td>Maß für die mittlere Bewegungsenergie der Teilchen. Einheit °C bzw. K. <i>Zustandsgröße</i>.</td></tr>
+      <tr><td><b>Innere Energie</b> U</td><td>Summe der Bewegungs- und Lageenergie aller Teilchen eines Körpers. Einheit J. <i>Zustandsgröße</i> – ein Körper „hat“ sie.</td></tr>
+      <tr><td><b>Wärme</b> Q</td><td>Energie, die wegen eines Temperaturunterschieds übertragen wird (von warm nach kalt). Einheit J. <i>Prozessgröße</i>.</td></tr>
+      <tr><td><b>Arbeit</b> W</td><td>Mechanisch übertragene Energie (z. B. Reiben, Zusammendrücken). Einheit J.</td></tr>
+      <tr><td><b>Spezifische Wärmekapazität</b> c</td><td>Energie, die 1 kg eines Stoffes um 1 K erwärmt. Stoffeigenschaft.</td></tr>
+      <tr><td><b>Leistung</b> P</td><td>Energie pro Zeit. Einheit W = J/s.</td></tr>
+      <tr><td><b>Wirkungsgrad</b> η</td><td>Anteil der zugeführten Energie, der in die gewünschte Form umgewandelt wird. Immer &lt; 1.</td></tr>
+      <tr><td><b>Diffusion</b></td><td>selbstständige Durchmischung von Stoffen durch Teilchenbewegung</td></tr>
+      <tr><td><b>Absoluter Nullpunkt</b></td><td>0 K = −273,15 °C, tiefste mögliche Temperatur</td></tr></table></div></div>
+
+    <div class="blatt"><h3>Infoblatt 4: So löst du Rechenaufgaben</h3>
+      ${ggfra("Alle Werte aus dem Text mit Formelzeichen und Einheit notieren; Einheiten passend umrechnen (g → kg, min → s …).","Welche Größe? In welcher Einheit?","Passende Formel aufschreiben und – falls nötig – nach der gesuchten Größe umstellen.","Werte <b>mit Einheiten</b> einsetzen und ausrechnen.","Antwortsatz mit sinnvoll gerundetem Ergebnis und Einheit.")}
+      ${A("Die häufigsten Fehler",`<p>• Endtemperatur statt ΔT eingesetzt · • Gramm nicht in kg umgerechnet · • Minuten nicht in Sekunden umgerechnet · • J und kJ verwechselt · • Wirkungsgrad falsch herum (Aufwand : Nutzen) · • bei Kosten Cent und Euro verwechselt</p>`)}
+      ${M("Plausibilitäts-Check",`<p>Ein Wasserkocher braucht für 1 Liter ein paar Minuten, nicht Stunden. Ein Wirkungsgrad liegt unter 100 %. Kelvin-Werte sind nie negativ. Passt dein Ergebnis zur Erfahrung?</p>`)}</div>
+
+    <div class="blatt neu"><h3>Checkliste: Das kann ich schon</h3>
+      <p class="mini no-print">Hake ab, was du sicher kannst. Deine Häkchen werden auf diesem Gerät gespeichert.</p>
+      <div class="check-liste">${CHECK.map((c,i)=>`<label><input type="checkbox" data-i="${i}" ${cs[i]?"checked":""}> <span>${c}</span></label>`).join("")}</div>
+      <p class="no-print" id="checkStand"></p></div>
+    <button class="btn zweit no-print" id="hm3">Zur Übersicht</button>`;
+  const stand=()=>{ const n=Object.values(cs).filter(Boolean).length; document.getElementById("checkStand").innerHTML=`<b>${n} von ${CHECK.length}</b> Punkten abgehakt${n===CHECK.length?" – du bist bestens vorbereitet! 🎉":"."}`; };
+  app.querySelectorAll(".check-liste input").forEach(c=>c.onchange=()=>{ cs[c.dataset.i]=c.checked; store.set("check",cs); stand(); });
+  stand();
+  document.getElementById("hm3").onclick=home;
+  window.scrollTo(0,0);
+}
+
+/* =====================================================================
+   SIMULATION: Teilchenmodell
+   ===================================================================== */
+let simRAF = null;
+function stopSim(){ if(simRAF){ cancelAnimationFrame(simRAF); simRAF=null; } }
+function simulation(el){
+  el.className="sim";
+  el.innerHTML = `<b>🔬 Simulation: Teilchen von Wasser bei verschiedenen Temperaturen</b>
+    <canvas id="cv" width="520" height="300" aria-label="Simulation der Teilchenbewegung"></canvas>
+    <div class="regler"><label for="tReg">Temperatur:</label><input type="range" id="tReg" min="-100" max="200" value="-20" step="1"><b id="tAnz"></b></div>
+    <div class="status" id="tStat"></div>
+    <p class="mini" style="text-align:center">Die Farben zeigen nur die Geschwindigkeit an (blau = langsam, rot = schnell). Echte Teilchen haben keine Farbe! Vereinfachtes Modell.</p>`;
+  const cv=el.querySelector("#cv"), ctx=cv.getContext("2d"), reg=el.querySelector("#tReg");
+  const Wd=cv.width, Hd=cv.height, R=8, N=72, COLS=12, ROWS=6, SP=2*R+2, DECKE=Hd-3.6*SP;
+  const gx0=(Wd-COLS*SP)/2+R, gy0=Hd-ROWS*SP+R-2;
+  const P=[];
+  for(let i=0;i<N;i++){ const lx=gx0+(i%COLS)*SP, ly=gy0+Math.floor(i/COLS)*SP;
+    P.push({lx,ly,x:lx,y:ly,vx:(Math.random()-.5)*40,vy:(Math.random()-.5)*40,ph:Math.random()*6.28,ph2:Math.random()*6.28,w:4+Math.random()*3}); }
+  let last=performance.now(), zeit=0;
+  const zustand=T=>T<0?"fest":T<100?"flüssig":"gasförmig";
+  const text={fest:"🧊 <b>fest</b> – Die Teilchen sind regelmäßig angeordnet und schwingen um feste Plätze. Je wärmer, desto stärker schwingen sie.",
+    "flüssig":"💧 <b>flüssig</b> – Die Teilchen sind dicht beieinander, aber nicht mehr fest an ihre Plätze gebunden. Sie können aneinander vorbeigleiten.",
+    "gasförmig":"💨 <b>gasförmig</b> – Die Teilchen sind weit voneinander entfernt und fliegen schnell und frei durch den ganzen Raum."};
+  const upd=()=>{ const T=+reg.value; el.querySelector("#tAnz").textContent=`${T} °C = ${T+273} K`;
+    el.querySelector("#tStat").innerHTML=text[zustand(T)]+(T===0||T===100?" <br><span class='mini'>(Genau an dieser Temperatur findet der Übergang statt.)</span>":""); };
+  reg.oninput=upd; upd();
+  function farbe(T){ const f=Math.max(0,Math.min(1,(T+100)/300)); return `hsl(${220-220*f},80%,${55+5*f}%)`; }
+  function step(now){
+    if(!document.body.contains(cv)){ stopSim(); return; }
+    const dt=Math.min(.04,(now-last)/1000); last=now; zeit+=dt;
+    const T=+reg.value, TK=T+273, z=zustand(T), s=Math.sqrt(TK/273);
+    if(z==="fest"){
+      const A=0.6+2.2*s*s;
+      P.forEach(p=>{ const tx=p.lx+A*Math.sin(zeit*p.w*s*3+p.ph), ty=p.ly+A*Math.cos(zeit*p.w*s*2.6+p.ph2);
+        p.x+=(tx-p.x)*Math.min(1,dt*8); p.y+=(ty-p.y)*Math.min(1,dt*8); p.vx=(Math.random()-.5)*20; p.vy=0; });
+    } else {
+      const vmax = z==="gasförmig" ? 170*s : 55*s;
+      P.forEach(p=>{
+        p.vx+=(Math.random()-.5)*vmax*1.2*dt*8; p.vy+=(Math.random()-.5)*vmax*1.2*dt*8;
+        if(z==="flüssig"){ p.vy+=400*dt; if(p.y<DECKE+R){ p.y=DECKE+R; p.vy=Math.abs(p.vy)*.5; } }
+        const v=Math.hypot(p.vx,p.vy); const ziel = z==="gasförmig"?vmax:Math.min(v,vmax);
+        if(v>0){ p.vx*=ziel/v; p.vy*=ziel/v; }
+        p.x+=p.vx*dt; p.y+=p.vy*dt;
+      });
+      for(let i=0;i<N;i++) for(let j=i+1;j<N;j++){ const a=P[i],b=P[j]; const dx=b.x-a.x, dy=b.y-a.y, d=Math.hypot(dx,dy)||0.01, min=2*R+1;
+        if(d<min){ const o=(min-d)/2, ux=dx/d, uy=dy/d; a.x-=ux*o; a.y-=uy*o; b.x+=ux*o; b.y+=uy*o;
+          if(z==="gasförmig"){ const rv=(b.vx-a.vx)*ux+(b.vy-a.vy)*uy; if(rv<0){ a.vx+=rv*ux; a.vy+=rv*uy; b.vx-=rv*ux; b.vy-=rv*uy; } } } }
+      P.forEach(p=>{ if(p.x<R){p.x=R;p.vx=Math.abs(p.vx);} if(p.x>Wd-R){p.x=Wd-R;p.vx=-Math.abs(p.vx);}
+        if(p.y<R){p.y=R;p.vy=Math.abs(p.vy);} if(p.y>Hd-R){p.y=Hd-R;p.vy=-Math.abs(p.vy)*(z==="flüssig"?.3:1);} });
+    }
+    ctx.clearRect(0,0,Wd,Hd);
+    ctx.strokeStyle="rgba(255,255,255,.25)"; ctx.lineWidth=2; ctx.strokeRect(1,1,Wd-2,Hd-2);
+    ctx.fillStyle=farbe(T);
+    P.forEach(p=>{ ctx.beginPath(); ctx.arc(p.x,p.y,R,0,6.283); ctx.fill(); });
+    ctx.fillStyle="rgba(255,255,255,.8)"; ctx.font="13px system-ui,sans-serif"; ctx.fillText(z, 10, 20);
+    simRAF=requestAnimationFrame(step);
+  }
+  stopSim(); simRAF=requestAnimationFrame(step);
+}
+
+/* =====================================================================
+   ERWÄRMUNGSKURVE (interaktiv)
+   ===================================================================== */
+function kurve(el){
+  const X=t=>60+t*33, Y=T=>245-(T+30)*1.45;
+  const seg=[
+    {a:[0,-20],b:[1,0],n:"A",t:"Eis erwärmt sich",txt:"Das <b>Eis</b> wird von −20 °C auf 0 °C erwärmt. Die Teilchen schwingen immer heftiger um ihre Plätze. <b>Temperatur ↑, innere Energie ↑</b>."},
+    {a:[1,0],b:[4.5,0],n:"B",t:"Schmelzen bei 0 °C",txt:"<b>Schmelzen:</b> Die Temperatur bleibt bei 0 °C, obwohl weiter Energie zugeführt wird. Die Energie wird gebraucht, um die Teilchen aus dem Gitter zu lösen. <b>Temperatur konstant, innere Energie ↑</b>. Eis und Wasser liegen gleichzeitig vor."},
+    {a:[4.5,0],b:[8,100],n:"C",t:"Wasser erwärmt sich",txt:"Das flüssige <b>Wasser</b> wird von 0 °C auf 100 °C erwärmt. Die Kurve ist flacher als bei Eis, weil Wasser eine größere spezifische Wärmekapazität hat (4,19 statt 2,09 kJ/(kg·K)). <b>Temperatur ↑, innere Energie ↑</b>."},
+    {a:[8,100],b:[14.5,100],n:"D",t:"Sieden bei 100 °C",txt:"<b>Sieden:</b> Die Temperatur bleibt bei 100 °C. Die Teilchen lösen sich ganz voneinander – dafür wird <b>am meisten Energie</b> gebraucht (der längste Abschnitt). <b>Temperatur konstant, innere Energie ↑</b>."},
+    {a:[14.5,100],b:[15.5,120],n:"E",t:"Wasserdampf erwärmt sich",txt:"Der <b>Wasserdampf</b> wird weiter erwärmt. Die Teilchen fliegen immer schneller. <b>Temperatur ↑, innere Energie ↑</b>."}
+  ];
+  let svg=`<svg viewBox="0 0 620 290" role="img" aria-label="Erwärmungskurve von Wasser">
+    <line x1="60" y1="250" x2="600" y2="250" stroke="#333"/><line x1="60" y1="8" x2="60" y2="250" stroke="#333"/>
+    <text x="600" y="270" text-anchor="end" font-size="13" fill="#333">zugeführte Energie bzw. Zeit →</text>
+    <text x="68" y="14" font-size="13" fill="#333">ϑ in °C</text>`;
+  [-20,0,20,40,60,80,100,120].forEach(T=>{ svg+=`<line x1="56" y1="${Y(T)}" x2="600" y2="${Y(T)}" stroke="#e6ebf1"/><text x="50" y="${Y(T)+4}" text-anchor="end" font-size="12" fill="#555">${T}</text>`; });
+  const farben=["#4f8fd8","#7b61c9","#2a9d8f","#e76f51","#c62f3a"];
+  seg.forEach((s,i)=>{ svg+=`<g class="seg" data-i="${i}" tabindex="0" role="button" aria-label="Abschnitt ${s.n}: ${s.t}"><line x1="${X(s.a[0])}" y1="${Y(s.a[1])}" x2="${X(s.b[0])}" y2="${Y(s.b[1])}" stroke="transparent" stroke-width="26"/>
+      <line x1="${X(s.a[0])}" y1="${Y(s.a[1])}" x2="${X(s.b[0])}" y2="${Y(s.b[1])}" stroke="${farben[i]}" stroke-width="6" stroke-linecap="round"/>
+      <text x="${(X(s.a[0])+X(s.b[0]))/2}" y="${(Y(s.a[1])+Y(s.b[1]))/2-12}" text-anchor="middle" font-size="15" font-weight="bold" fill="${farben[i]}">${s.n}</text></g>`; });
+  svg+=`<text x="330" y="284" text-anchor="middle" font-size="11" fill="#777">(nicht maßstabsgetreu)</text></svg>`;
+  el.innerHTML = svg + `<div class="kurve-info merke" id="kInfo"><span class="kasten-titel">👆 Tippe auf A, B, C, D oder E</span>Die Kurve zeigt, wie sich die Temperatur ändert, wenn Eis gleichmäßig Energie zugeführt wird.</div>`;
+  const zeige=i=>{ el.querySelectorAll(".seg").forEach(g=>g.classList.toggle("an",+g.dataset.i===i));
+    el.querySelector("#kInfo").innerHTML=`<span class="kasten-titel" style="color:${farben[i]}">Abschnitt ${seg[i].n}: ${seg[i].t}</span>${seg[i].txt}`; };
+  el.querySelectorAll(".seg").forEach(g=>{ g.onclick=()=>zeige(+g.dataset.i); g.onkeydown=e=>{ if(e.key==="Enter"||e.key===" "){ e.preventDefault(); zeige(+g.dataset.i);} }; });
+}
+
+document.getElementById("homeBtn").onclick=home;
+home();
+</script>
+</body>
+</html>
