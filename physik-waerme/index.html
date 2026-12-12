@@ -4,6 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Physik Klasse 10 – Wärmelehre üben</title>
+<meta name="claude:search" content="Interaktive Lern- und Übungsseite für Physik Klasse 10 zur Wärmelehre: Teilchenmodell, Aggregatzustände, Temperatur, innere Energie, Wärme, Q = c·m·ΔT, Leistung und Wirkungsgrad. Mit Wissens- und Merkkästen, Teilchensimulation, interaktiver Erwärmungskurve, Rechentrainer mit Zufallsaufgaben, Probetest und druckbaren Infoblättern. Ähnlich einem digitalen Arbeitsheft oder Lernpfad.">
 <meta name="description" content="Interaktive Übungsseite für Physik Klasse 10 (Gymnasium): Teilchenmodell, Aggregatzustände, Temperatur, innere Energie, Wärme, Wärmeberechnung und Leistung – mit Wissenskästen, Merkkästen, Infoblättern, Rechentrainer und Probetest.">
 <meta name="theme-color" content="#1d3557">
 <style>
@@ -929,15 +930,18 @@ function home(){
     <button class="karte spezial o" data-t="trainer"><span class="ico">🧮</span><strong>Rechentrainer</strong><small>Unbegrenzt viele Rechenaufgaben mit neuen Zahlen – mit Tipps und Musterlösung</small>${rt?`<span class="best">Bisher ${rt.r} von ${rt.n} richtig</span>`:""}</button>
     <button class="karte spezial" data-t="probetest"><span class="ico">📝</span><strong>Probetest</strong><small>18 gemischte Aufgaben aus allen Themen – mit Auswertung nach Themen</small>${bt!=null?`<span class="best">Bestes Ergebnis: ${bt} %</span>`:""}</button>
     <button class="karte spezial g" data-t="info"><span class="ico">📄</span><strong>Infoblätter &amp; Checkliste</strong><small>Formelsammlung, Stoffwerte, Lösungsschema und „Das kann ich schon“-Liste – zum Ausdrucken</small></button></div>
-    <p class="mini" style="margin-top:18px">Dein Fortschritt wird nur auf diesem Gerät gespeichert. <a href="#" id="reset">Fortschritt zurücksetzen</a></p>`;
+    <p class="mini" style="margin-top:18px">Dein Fortschritt wird nur auf diesem Gerät gespeichert. <a href="#" id="reset">Fortschritt zurücksetzen</a> <span id="resetFrage" hidden>– Wirklich alles löschen? <a href="#" id="resetJa">Ja, löschen</a> · <a href="#" id="resetNein">Nein</a></span></p>`;
   app.innerHTML = h;
   app.querySelectorAll(".karte").forEach(b=>b.onclick=()=>{
     const x=b.dataset.t;
     if(x==="trainer") trainer(); else if(x==="probetest") startProbetest(); else if(x==="info") infoPage(); else topicPage(x);
   });
-  document.getElementById("reset").onclick=e=>{ e.preventDefault();
-    if(confirm("Willst du deinen gesamten Fortschritt auf diesem Gerät löschen?")){
-      Object.keys(localStorage).filter(k=>k.startsWith("phys10-waerme-")).forEach(k=>localStorage.removeItem(k)); home(); } };
+  const frage=document.getElementById("resetFrage");
+  document.getElementById("reset").onclick=e=>{ e.preventDefault(); frage.hidden=false; };
+  document.getElementById("resetNein").onclick=e=>{ e.preventDefault(); frage.hidden=true; };
+  document.getElementById("resetJa").onclick=e=>{ e.preventDefault();
+    try{ Object.keys(localStorage).filter(k=>k.startsWith("phys10-waerme-")).forEach(k=>localStorage.removeItem(k)); }catch(err){}
+    home(); };
   window.scrollTo(0,0);
 }
 
@@ -1272,7 +1276,7 @@ function infoPage(){
   stopSim();
   const cs = store.get("check") || {};
   app.innerHTML = `<h2>📄 Infoblätter</h2>
-    <p class="no-print">Alle Blätter lassen sich ausdrucken oder als PDF speichern. <button class="btn klein" onclick="window.print()">🖨️ Drucken / als PDF speichern</button></p>
+    <p class="no-print">Alle Blätter lassen sich ausdrucken oder als PDF speichern. <button class="btn klein" id="druck">🖨️ Drucken / als PDF speichern</button> <span class="mini">(Falls nichts passiert: Strg + P bzw. ⌘ + P)</span></p>
     <div class="blatt"><h3>Infoblatt 1: Formelsammlung Wärmelehre</h3>
       <div class="scroll"><table class="tab"><tr><th>Was?</th><th>Formel</th><th>Einheiten</th></tr>
       <tr><td>Celsius → Kelvin</td><td class="f">T = ϑ + 273,15</td><td>K, °C</td></tr>
@@ -1325,6 +1329,7 @@ function infoPage(){
   const stand=()=>{ const n=Object.values(cs).filter(Boolean).length; document.getElementById("checkStand").innerHTML=`<b>${n} von ${CHECK.length}</b> Punkten abgehakt${n===CHECK.length?" – du bist bestens vorbereitet! 🎉":"."}`; };
   app.querySelectorAll(".check-liste input").forEach(c=>c.onchange=()=>{ cs[c.dataset.i]=c.checked; store.set("check",cs); stand(); });
   stand();
+  document.getElementById("druck").onclick=()=>{ try{ window.print(); }catch(err){} };
   document.getElementById("hm3").onclick=home;
   window.scrollTo(0,0);
 }
