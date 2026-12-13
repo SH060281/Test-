@@ -1,0 +1,1693 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Englisch Klasse 5 – Unit 2: Homes and families</title>
+<meta name="description" content="Interaktive Übungsseite Englisch Klasse 5 (Gymnasium G9), passend zu Unit 2 „Homes and families“: simple present (he, she, it – das s muss mit), don't/doesn't, Fragen mit do/does, Daily life, Vokabeltrainer, Lückentexte, Schreibwerkstatt und Abschlusstest.">
+<meta name="theme-color" content="#0f5e6e">
+<style>
+  :root{
+    --blau:#0f5e6e; --blau2:#1b8a9b; --hell:#f2f7f8; --orange:#f28c28; --orange-hell:#fff1e2;
+    --rot:#d1343e; --rot-hell:#fdecee; --gruen:#1f8a4c; --gruen-hell:#e5f6ec; --gelb:#fff6d6; --gelb-rand:#e9c46a;
+    --lila:#6c3fb5; --text:#1b1f24; --grau:#5b6573; --rand:#d3dfe3; --radius:16px;
+  }
+  *{box-sizing:border-box}
+  html{font-size:18px}
+  body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;color:var(--text);background:var(--hell);line-height:1.55}
+  header{background:linear-gradient(90deg,#0f5e6e,#1b8a9b 70%,#f28c28);color:#fff;padding:10px 18px;position:sticky;top:0;z-index:5;box-shadow:0 2px 6px rgba(0,0,0,.15)}
+  .kopf{max-width:940px;margin:0 auto;display:flex;align-items:center;gap:12px;justify-content:space-between}
+  .kopf h1{font-size:1.08rem;margin:0;font-weight:700}
+  .kopf h1 span{display:block;font-weight:400;font-size:.8rem;opacity:.92}
+  .home-btn{background:rgba(255,255,255,.18);color:#fff;border:1px solid rgba(255,255,255,.45);border-radius:12px;padding:8px 13px;font:inherit;font-size:.9rem;cursor:pointer;white-space:nowrap}
+  .home-btn:hover{background:rgba(255,255,255,.3)}
+  main{max-width:940px;margin:0 auto;padding:18px 14px 60px}
+  h2{color:var(--blau);margin:.4em 0 .5em;font-size:1.5rem}
+  h3{color:var(--blau);margin:1.2em 0 .4em;font-size:1.15rem}
+  a{color:var(--blau2)}
+  .intro{background:#fff;border-radius:var(--radius);padding:16px 18px;border:1px solid var(--rand);margin-bottom:16px}
+  .hero{display:flex;gap:16px;align-items:center;flex-wrap:wrap}
+  .hero .maskottchen{font-size:3.4rem;line-height:1}
+  .hero .sprechblase{flex:1 1 300px;background:var(--orange-hell);border:2px solid var(--orange);border-radius:18px;padding:10px 16px;position:relative;font-weight:600}
+  .gesamt{display:flex;align-items:center;gap:10px;margin-top:12px;font-size:.9rem;color:var(--grau)}
+  .karten{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:14px}
+  .karte{background:#fff;border:2px solid var(--rand);border-radius:var(--radius);padding:15px;cursor:pointer;text-align:left;font:inherit;color:inherit;display:flex;flex-direction:column;gap:4px;transition:transform .1s,box-shadow .1s}
+  .karte:hover,.karte:focus-visible{transform:translateY(-2px);box-shadow:0 6px 16px rgba(15,94,110,.15);outline:none;border-color:var(--blau2)}
+  .karte .ico{font-size:2rem}
+  .karte strong{font-size:1.04rem;color:var(--blau)}
+  .karte small{color:var(--grau)}
+  .karte .best{font-size:.85rem;color:var(--gruen);font-weight:700}
+  .karte .sterne-k{font-size:1.05rem;letter-spacing:2px}
+  .karte.spezial{background:linear-gradient(135deg,#0f5e6e,#1b8a9b);color:#fff;border:none}
+  .karte.spezial.o{background:linear-gradient(135deg,#d96f0c,#f6a04d)}
+  .karte.spezial.g{background:linear-gradient(135deg,#166534,#2a9d5c)}
+  .karte.spezial.l{background:linear-gradient(135deg,#4c2a85,#7c4fc4)}
+  .karte.spezial.r{background:linear-gradient(135deg,#a3202a,#d1343e)}
+  .karte.spezial strong,.karte.spezial small,.karte.spezial .best{color:#fff}
+  .abschnitt-titel{margin:26px 0 10px;color:var(--blau);font-size:.95rem;text-transform:uppercase;letter-spacing:.06em;font-weight:800}
+
+  /* Kästen */
+  .wissen,.merke,.achtung,.beispiel,.deutsch,.profi{border-radius:14px;padding:12px 16px;margin:14px 0}
+  .wissen{background:#e6f3f5;border-left:7px solid var(--blau2)}
+  .merke{background:var(--gelb);border-left:7px solid var(--gelb-rand)}
+  .achtung{background:var(--rot-hell);border-left:7px solid var(--rot)}
+  .beispiel{background:var(--gruen-hell);border-left:7px solid var(--gruen)}
+  .deutsch{background:#f3f3f3;border-left:7px solid #222}
+  .profi{background:#f1ecfa;border-left:7px solid var(--lila)}
+  .kasten-titel{display:block;font-weight:800;font-size:.8rem;text-transform:uppercase;letter-spacing:.06em;margin-bottom:4px}
+  .wissen .kasten-titel{color:var(--blau)} .merke .kasten-titel{color:#8a6100}
+  .achtung .kasten-titel{color:var(--rot)} .beispiel .kasten-titel{color:var(--gruen)}
+  .deutsch .kasten-titel{color:#222} .profi .kasten-titel{color:var(--lila)}
+  .wissen p:first-of-type,.merke p:first-of-type{margin-top:0}
+  .wissen p:last-child,.merke p:last-child,.achtung p:last-child,.beispiel p:last-child,.deutsch p:last-child,.profi p:last-child{margin-bottom:0}
+  .s{color:var(--rot);font-weight:800}
+  .gf{color:var(--blau2);font-weight:700}
+  .en{font-style:italic}
+  mark{background:#ffe08a;padding:0 2px;border-radius:3px}
+  .pfeil{color:var(--orange);font-weight:800}
+  table.tab{border-collapse:collapse;margin:8px 0;width:100%;background:#fff;font-size:.95rem}
+  table.tab th,table.tab td{border:1px solid var(--rand);padding:6px 10px;text-align:left;vertical-align:top}
+  table.tab th{background:#e3f0f2;color:var(--blau)}
+  .scroll{overflow-x:auto}
+  .chips{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0 14px}
+  .chip{background:#fff;border:2px solid var(--rand);border-radius:999px;padding:5px 13px;font:inherit;font-size:.88rem;cursor:pointer;color:var(--blau)}
+  .chip:hover{border-color:var(--blau2)}
+  .chip.an{background:var(--blau);color:#fff;border-color:var(--blau)}
+  ul.eng{margin:4px 0;padding-left:22px} ul.eng li{margin:4px 0}
+  .reim{font-size:1.35rem;font-weight:800;color:var(--blau);text-align:center;margin:8px 0}
+  .reim .s{font-size:1.6rem}
+  .konj{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:8px;margin:10px 0}
+  .konj div{background:#fff;border:2px solid var(--rand);border-radius:12px;padding:7px 10px;text-align:center;font-weight:600}
+  .konj div.hs{border-color:var(--rot);background:var(--rot-hell)}
+
+  /* Buttons */
+  .btn{display:inline-block;background:var(--blau);color:#fff;border:none;border-radius:12px;padding:11px 20px;font:inherit;font-weight:700;cursor:pointer;margin:4px 6px 4px 0}
+  .btn:hover{background:var(--blau2)}
+  .btn.zweit{background:#fff;color:var(--blau);border:2px solid var(--blau)}
+  .btn.klein{padding:6px 12px;font-size:.88rem}
+  .btn.orange{background:var(--orange)} .btn.orange:hover{background:#d9760f}
+  .btn.gruen{background:var(--gruen)}
+  .btn:disabled{opacity:.45;cursor:default}
+  .hoer{background:#fff;border:2px solid var(--blau2);color:var(--blau);border-radius:999px;font:inherit;font-size:.85rem;padding:1px 8px;cursor:pointer;vertical-align:middle}
+  .hoer:hover{background:#e6f3f5}
+
+  /* Quiz */
+  .leiste{display:flex;align-items:center;gap:10px;margin:6px 0 14px;font-size:.9rem;color:var(--grau)}
+  .balken{flex:1;height:12px;background:#d9e6e9;border-radius:7px;overflow:hidden}
+  .balken div{height:100%;background:var(--gruen);transition:width .3s}
+  .frage{background:#fff;border:2px solid var(--rand);border-radius:var(--radius);padding:18px}
+  .frage .art{font-size:.8rem;text-transform:uppercase;letter-spacing:.05em;color:var(--grau);font-weight:800}
+  .frage .q{font-size:1.1rem;margin:6px 0 10px;font-weight:600}
+  .vorgabe{background:#f6fafb;border:2px dashed var(--blau2);border-radius:12px;padding:10px 14px;margin:8px 0 12px;font-size:1.1rem;font-weight:600}
+  .vorgabe.fehler{border-color:var(--rot);background:var(--rot-hell)}
+  input.satz{width:100%;font:inherit;font-size:1.08rem;border:2px solid var(--rand);border-radius:12px;padding:10px 13px}
+  input.satz:focus{outline:none;border-color:var(--blau2);box-shadow:0 0 0 3px #cfe8ec}
+  input.satz.richtig{border-color:var(--gruen);background:var(--gruen-hell)}
+  input.satz.falsch{border-color:var(--rot);background:var(--rot-hell)}
+  .opts{display:grid;gap:9px;margin-top:10px}
+  .opts.zwei-sp{grid-template-columns:1fr 1fr}
+  .opt{background:#fff;border:2px solid var(--rand);border-radius:12px;padding:11px 14px;text-align:left;font:inherit;font-size:1.04rem;cursor:pointer;color:var(--text)}
+  .opt:hover:not(:disabled){border-color:var(--blau2);background:#f4fafb}
+  .opt:disabled{cursor:default}
+  .opt.gewaehlt{border-color:var(--blau2);background:#e3f0f2;font-weight:700}
+  .opt.richtig{border-color:var(--gruen);background:var(--gruen-hell)}
+  .opt.falsch{border-color:var(--rot);background:var(--rot-hell)}
+  input.luecke,select.luecke{font:inherit;font-size:1.02rem;border:none;border-bottom:3px solid var(--blau2);background:#e8f3f5;padding:2px 8px;width:7.5em;max-width:68vw;border-radius:7px 7px 0 0;text-align:center}
+  input.luecke::placeholder{color:#7a99a0;font-style:italic;font-size:.9rem}
+  input.luecke:focus,select.luecke:focus{outline:2px solid #8cc6cf}
+  .richtig.luecke{border-color:var(--gruen)!important;background:var(--gruen-hell)!important}
+  .falsch.luecke{border-color:var(--rot)!important;background:var(--rot-hell)!important}
+  .lueckentext{font-size:1.06rem;line-height:2.4}
+  .lueckentext p{margin:0 0 .6em}
+  table.grid{border-collapse:collapse;margin:8px 0;width:100%}
+  table.grid td{padding:7px 8px;border-bottom:1px solid var(--rand);vertical-align:middle}
+  .zone{min-height:56px;border:2px dashed var(--rand);border-radius:12px;padding:8px;display:flex;flex-wrap:wrap;gap:7px;margin:8px 0;align-items:center}
+  .zone.ziel{background:#f4fafb}
+  .zone .leer{color:var(--grau);font-size:.9rem}
+  .tile{background:#fff;border:2px solid var(--blau2);color:var(--blau);border-radius:10px;padding:6px 12px;font:inherit;font-size:1.02rem;font-weight:700;cursor:pointer}
+  .sortzeile{display:flex;align-items:center;gap:8px;flex-wrap:wrap;padding:7px 0;border-bottom:1px solid #e6eef0}
+  .sortzeile .wort{min-width:8em;font-weight:700;font-size:1.05rem}
+  .sortzeile .knopf{background:#fff;border:2px solid var(--rand);border-radius:10px;padding:4px 12px;font:inherit;cursor:pointer}
+  .sortzeile .knopf.an{background:var(--blau);color:#fff;border-color:var(--blau)}
+  .sortzeile .knopf.richtig{background:var(--gruen);border-color:var(--gruen);color:#fff}
+  .sortzeile .knopf.falsch{background:var(--rot);border-color:var(--rot);color:#fff}
+  .fb{margin-top:16px;border-radius:14px;padding:14px 16px;animation:ein .25s ease}
+  @keyframes ein{from{opacity:0;transform:translateY(5px)}to{opacity:1}}
+  .fb.ok{background:var(--gruen-hell);border:2px solid var(--gruen)}
+  .fb.halb{background:var(--orange-hell);border:2px solid var(--orange)}
+  .fb.nein{background:#fff;border:2px solid var(--rot)}
+  .fb h4{margin:0 0 6px;font-size:1.12rem}
+  .fb.ok h4{color:var(--gruen)} .fb.nein h4{color:var(--rot)} .fb.halb h4{color:#b35a00}
+  .fb .abs{margin:10px 0 0;padding:9px 12px;border-radius:10px}
+  .fb .tipp{background:var(--gelb)}
+  .fb .loesung{background:var(--gruen-hell)}
+  .fb .regel{background:#e6f3f5}
+  .fb .abs b.t{display:block;margin-bottom:3px}
+  .weiter{margin-top:14px}
+  .ergebnis{text-align:center}
+  .ergebnis .gross{font-size:3rem;font-weight:800;color:var(--blau);margin:6px 0}
+  .sterne{font-size:2.2rem;letter-spacing:4px}
+  .review{text-align:left;background:#fff;border:1px solid var(--rand);border-radius:12px;padding:10px 14px;margin:10px 0}
+  .review.ok{border-left:7px solid var(--gruen)} .review.nein{border-left:7px solid var(--rot)} .review.halb{border-left:7px solid var(--orange)}
+  .mini{font-size:.85rem;color:var(--grau)}
+  .konfetti{position:fixed;top:-20px;font-size:1.6rem;animation:fall 2.2s linear forwards;pointer-events:none;z-index:50}
+  @keyframes fall{to{transform:translateY(105vh) rotate(540deg);opacity:.6}}
+
+  /* Vokabeltrainer */
+  .karteikarte{perspective:1000px;max-width:520px;margin:14px auto;cursor:pointer;height:230px}
+  .kk-innen{position:relative;width:100%;height:100%;transition:transform .5s;transform-style:preserve-3d}
+  .karteikarte.um .kk-innen{transform:rotateY(180deg)}
+  .kk-seite{position:absolute;inset:0;backface-visibility:hidden;-webkit-backface-visibility:hidden;border-radius:18px;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:18px 22px;text-align:center;font-size:1.35rem;font-weight:700;box-shadow:0 6px 18px rgba(15,94,110,.16)}
+  .kk-vorn{background:#fff;border:3px solid var(--blau2);color:var(--blau)}
+  .kk-hinten{background:var(--blau);color:#fff;transform:rotateY(180deg)}
+  .kk-seite .em{font-size:2.4rem}
+  .kk-seite small{display:block;margin-top:8px;font-size:.85rem;font-weight:400;opacity:.85}
+  .boxen{display:flex;gap:8px;justify-content:center;flex-wrap:wrap;margin:8px 0}
+  .boxen span{background:#fff;border:2px solid var(--rand);border-radius:10px;padding:4px 10px;font-size:.85rem}
+  .vokliste td:first-child{font-weight:700;color:var(--blau)}
+
+  /* Lesen / Schreiben */
+  .lesetext{background:#fff;border:2px solid var(--rand);border-radius:var(--radius);padding:14px 18px;font-size:1.06rem;line-height:1.75}
+  textarea.frei{width:100%;min-height:280px;font:inherit;font-size:1.05rem;line-height:1.7;border:2px solid var(--rand);border-radius:12px;padding:10px 12px}
+  textarea.frei:focus{outline:none;border-color:var(--blau2)}
+  .bausteine{display:flex;flex-wrap:wrap;gap:6px;margin:6px 0 10px}
+  .bausteine button{background:#fff;border:2px solid var(--blau2);color:var(--blau);border-radius:999px;padding:3px 11px;font:inherit;font-size:.86rem;cursor:pointer}
+  .bausteine button:hover{background:#e6f3f5}
+  .plan{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:10px}
+  .plan .slot{background:#fff;border:2px solid var(--rand);border-radius:14px;padding:10px}
+  .plan .slot h4{margin:0 0 6px;color:var(--blau)}
+  .plan .slot .gewaehlt{min-height:1.5em;font-size:.92rem;color:var(--gruen);font-weight:700}
+  .analyse{background:#fff;border:2px solid var(--rand);border-radius:var(--radius);padding:14px 18px}
+  .analyse .text-mark{line-height:1.9;font-size:1.04rem;background:#fafcfc;border-radius:10px;padding:10px 12px;border:1px solid var(--rand);white-space:pre-wrap}
+  .analyse mark.f{background:#ffd0d4;border-bottom:3px solid var(--rot)}
+  .analyse mark.v{background:#d8f1e2}
+  .analyse mark.z{background:#ffe9c7}
+  .analyse li{margin:5px 0}
+  .ok-zeile{color:var(--gruen);font-weight:700} .nein-zeile{color:#b35a00;font-weight:700}
+  .zwei{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+  @media (max-width:700px){.zwei{grid-template-columns:1fr}.opts.zwei-sp{grid-template-columns:1fr}}
+
+  /* Spiel */
+  .blitz{text-align:center}
+  .blitz .aufgabe{font-size:1.8rem;font-weight:800;color:var(--blau);margin:14px 0}
+  .blitz .uhr{font-size:2.1rem;font-weight:800}
+  .blitz .opts{max-width:460px;margin:10px auto}
+  .maschine{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin:10px 0}
+  .maschine span{background:#fff;border:2px solid var(--blau2);border-radius:12px;padding:8px 14px;font-weight:800;font-size:1.15rem;color:var(--blau)}
+  .maschine span.modus{border-color:var(--orange);color:#b35a00}
+
+  /* Blätter / Checkliste */
+  .blatt{background:#fff;border:1px solid var(--rand);border-radius:var(--radius);padding:16px 20px;margin:16px 0}
+  .blatt h3{margin-top:.2em;border-bottom:3px solid var(--orange);padding-bottom:4px}
+  .check-liste label{display:flex;gap:10px;align-items:flex-start;padding:6px 4px;border-bottom:1px solid #eef3f4;cursor:pointer}
+  .check-liste input{width:20px;height:20px;margin-top:3px;flex:none}
+  .druck-linie{display:none}
+  .spick{columns:2;column-gap:18px}
+  .spick > div{break-inside:avoid}
+  @media (max-width:700px){.spick{columns:1}}
+
+  .loes{color:var(--gruen);font-weight:800;margin:0 3px}
+  .bausteine button.an{background:var(--blau);color:#fff;border-color:var(--blau)}
+  .nur-druck{display:none}
+  .vokliste.abdecken td:nth-child(2){filter:blur(6px);cursor:pointer;user-select:none}
+  .vokliste.abdecken td.auf{filter:none}
+  summary{cursor:pointer}
+  footer{text-align:center;color:var(--grau);font-size:.8rem;padding:20px}
+  @media (max-width:520px){html{font-size:16.5px}.frage .q{font-size:1.04rem}.kopf h1 span{display:none}.kopf h1{font-size:.98rem}}
+  @media print{
+    header,footer,.btn,.no-print,.chips,.hoer{display:none!important}
+    body{background:#fff;font-size:11pt}
+    main{max-width:none;padding:0}
+    .blatt{border:none;padding:0;margin:0 0 14px}
+    .blatt.neu{break-before:page}
+    .wissen,.merke,.achtung,.beispiel,.deutsch,.profi,table,.konj{-webkit-print-color-adjust:exact;print-color-adjust:exact;break-inside:avoid}
+    .druck-linie{display:block;border-bottom:1px solid #999;height:1.9em}
+    .vokliste.abdecken td:nth-child(2){color:transparent;filter:none}
+    body.druck-schreib main > *:not(.nur-druck){display:none!important}
+    body.druck-schreib .nur-druck{display:block}
+  }
+</style>
+</head>
+<body>
+<header>
+  <div class="kopf">
+    <h1>🇬🇧 Englisch 5 · Unit 2: Homes and families <span>Simple present · do/does · Daily life · Home &amp; family · Vokabeln</span></h1>
+    <button class="home-btn" id="homeBtn" type="button">🏠 Start</button>
+  </div>
+</header>
+<main id="app"><noscript>Bitte JavaScript aktivieren, um die Übungen zu nutzen.</noscript></main>
+<footer>Begleitende Übungsseite zu Unit 2 des Lehrwerks Access 1 (G9) – kein offizielles Material des Verlags.<br>Ohne Anmeldung · Es werden keine Daten gesendet · Dein Lernstand bleibt nur auf diesem Gerät gespeichert.</footer>
+
+<script>
+"use strict";
+/* =====================================================================
+   HILFSFUNKTIONEN FÜR DIE INHALTE
+   ===================================================================== */
+const box = (art, titel, inhalt) => `<div class="${art}"><span class="kasten-titel">${titel}</span>${inhalt}</div>`;
+const W  = (t,i)=>box("wissen","📘 Wissen"+(t?": "+t:""),i);
+const M  = (t,i)=>box("merke","📌 Merke"+(t?": "+t:""),i);
+const A  = (t,i)=>box("achtung","⚠️ Achtung – typischer Fehler"+(t?": "+t:""),i);
+const B  = (t,i)=>box("beispiel","✏️ Beispiele"+(t?": "+t:""),i);
+const DE = (t,i)=>box("deutsch","🇩🇪 Anders als im Deutschen"+(t?": "+t:""),i);
+const PR = (t,i)=>box("profi","🚀 Für Profis"+(t?": "+t:""),i);
+const tab = (kopf, zeilen)=>`<div class="scroll"><table class="tab"><tr>${kopf.map(k=>`<th>${k}</th>`).join("")}</tr>${zeilen.map(z=>`<tr>${z.map(c=>`<td>${c}</td>`).join("")}</tr>`).join("")}</table></div>`;
+const S_ = t => `<span class="s">${t}</span>`;
+
+/* =====================================================================
+   AUFGABEN – hier können Aufgaben ergänzt oder geändert werden
+   ---------------------------------------------------------------------
+   mc    : {t:"mc", q:"Frage", o:["RICHTIGE Antwort zuerst","falsch",…], e:"Erklärung"}   (fix:true = Reihenfolge nicht mischen)
+   gap   : {t:"gap", q:"Arbeitsauftrag (optional)", l:"Text mit {Lösung|andere Lösung#Hinweis in der Lücke}", e:"…"}
+   tr    : {t:"tr", q:"Arbeitsauftrag", pre:"Vorgabe-Satz", a:["Lösung mit {a|b} Varianten"], e:"…", fehler:true (Vorgabe ist ein Fehler-Satz)}
+   ord   : {t:"ord", q:"Arbeitsauftrag", tiles:["Wörter","in","richtiger","Reihenfolge"], a:["weitere richtige Sätze"], e:"…"}
+   match : {t:"match", q:"Arbeitsauftrag", pairs:[["links","rechts"],…], e:"…"}
+   sort  : {t:"sort", q:"Arbeitsauftrag", cats:["A","B"], items:[["Wort",0],["Wort",1],…], say:true, e:"…"}
+   Kurzformen (doesn't = does not …) werden automatisch als gleichwertig erkannt.
+   ===================================================================== */
+
+const TOPICS = [
+/* ---------------------------------------------------------------- 1 */
+{ id:"s", ico:"🐍", titel:"He, she, it – das s muss mit!", kurz:"Simple present: Aussagesätze bilden",
+  tipp:`Bei <b>he, she, it</b> (und allem, was du durch he, she oder it ersetzen kannst: <i>Abby, my dad, the dog …</i>) bekommt das Verb ein ${S_("-s")}. Bei allen anderen nicht.`,
+  wissen:()=>`
+  ${W("Wann benutzt du das simple present?",`<p>Mit dem <b>simple present</b> (einfache Gegenwart) erzählst du, was <b>regelmäßig</b> oder <b>immer</b> passiert: deinen Tagesablauf, Gewohnheiten, Hobbys und Tatsachen.</p>
+    <p class="en">I wake up at 7 o'clock every morning. · My dad reads the paper at the weekend. · Skip sleeps in a basket.</p>`)}
+  <div class="reim">He, she, it – das ${S_("s")} muss mit! 🐍</div>
+  <div class="konj">
+    <div>I play</div><div>you play</div><div class="hs">he play${S_("s")}</div><div class="hs">she play${S_("s")}</div>
+    <div class="hs">it play${S_("s")}</div><div>we play</div><div>you play</div><div>they play</div>
+  </div>
+  ${M("Der Ersetz-Trick",`<p>Statt <i>he, she, it</i> steht oft ein <b>Name</b> oder ein <b>Nomen</b>. Frag dich: <b>Kann ich es durch he, she oder it ersetzen?</b> Dann muss das ${S_("s")} mit!</p>
+    ${tab(["Subjekt","ersetzt durch","Verb"],[
+      ["Abby","she","Abby feed<span class='s'>s</span> Skip."],
+      ["My dad","he","My dad read<span class='s'>s</span> the paper."],
+      ["The cat","it","The cat sleep<span class='s'>s</span> on the sofa."],
+      ["Abby and Maya","they","Abby and Maya go sailing. <b>(kein s!)</b>"],
+      ["My parents","they","My parents like tea. <b>(kein s!)</b>"]])}`)}
+  ${A("Zwei Personen = they = kein s",`<p><span class="en">Tim <b>and</b> Lucy</span> sind zwei Personen – also <b>they</b>. Dann gibt es <b>kein</b> -s: <span class="en">Tim and Lucy <b>play</b> football.</span></p>
+    <p>Und bei <b>I</b> gibt es auch nie ein -s: <span class="en">I <b>play</b></span> – nicht <span class="en">I plays</span>!</p>`)}
+  ${DE("",`<p>Im Deutschen hat fast jede Person eine eigene Endung: ich spiel<b>e</b>, du spiel<b>st</b>, er spiel<b>t</b>, wir spiel<b>en</b> … Im Englischen gibt es nur <b>eine einzige</b> Endung: das ${S_("-s")} bei he, she, it. Das ist leicht – man vergisst es nur schnell!</p>`)}`,
+  items:[
+    {t:"mc", q:"Welcher Satz ist richtig?", o:["She plays football.","She play football.","She playes football."], e:"she → das s muss mit: plays"},
+    {t:"mc", q:"Welcher Satz ist richtig?", o:["I play football.","I plays football.","I playes football."], e:"Bei I gibt es kein -s."},
+    {t:"gap", q:"Setze die richtige Form ein.", l:"Abby {feeds#feed} her dog Skip every morning.", e:"Abby = she → feeds"},
+    {t:"gap", q:"Setze die richtige Form ein.", l:"I {wake#wake} up at 6 o'clock.", e:"I → kein -s"},
+    {t:"gap", q:"Setze die richtige Form ein.", l:"My dad {reads#read} the paper in the kitchen.", e:"my dad = he → reads"},
+    {t:"gap", q:"Setze die richtige Form ein.", l:"We {play#play} games at the weekend.", e:"we → kein -s"},
+    {t:"gap", q:"Setze die richtige Form ein.", l:"The cat {sleeps#sleep} on the sofa.", e:"the cat = it → sleeps"},
+    {t:"gap", q:"Setze die richtige Form ein.", l:"Abby and Maya {go#go} sailing on Saturdays.", e:"Abby and Maya = they → kein -s"},
+    {t:"gap", q:"Setze die richtige Form ein.", l:"My grandma {lives#live} on a farm.", e:"my grandma = she → lives"},
+    {t:"gap", q:"Setze die richtige Form ein.", l:"You {sit#sit} on the sofa and {watch#watch} TV.", e:"you → kein -s (bei beiden Verben)"},
+    {t:"gap", q:"Setze die richtige Form ein.", l:"Tim {thinks#think} he's so cool.", e:"Tim = he → thinks"},
+    {t:"gap", q:"Setze die richtige Form ein.", l:"My friends {text#text} me in the evening.", e:"my friends = they → kein -s"},
+    {t:"gap", q:"Setze die richtige Form ein.", l:"Our dog {runs#run} in the garden and {plays#play} with a ball.", e:"our dog = it → runs, plays"},
+    {t:"gap", q:"Setze die richtige Form ein.", l:"My parents {like#like} tea, but my sister {likes#like} juice.", e:"my parents = they → like · my sister = she → likes"},
+    {t:"mc", q:"My brother and I ___ in the garden.", o:["play","plays"], e:"My brother and I = we → kein -s"},
+    {t:"mc", q:"The twins ___ TV after school.", o:["watch","watches"], e:"the twins = they → kein -s"},
+    {t:"mc", q:"Wann bekommt das Verb im simple present ein -s?", o:["bei he, she, it – und bei Namen oder Dingen, die man durch he, she, it ersetzen kann","bei allen Personen in der Mehrzahl","nur bei I","bei you und they"], e:"He, she, it – das s muss mit!"},
+    {t:"sort", q:"Bekommt das Verb ein -s? Ordne zu.", cats:["mit -s","ohne -s"], items:[["My mum",0],["The dog",0],["Tom and I",1],["My friends",1],["Lucy",0],["We",1],["It",0],["You",1],["The twins",1],["My grandpa",0],["I",1],["Mr Blackwell",0]], e:"Ersetz-Trick: he / she / it → mit -s. I, you, we, they → ohne -s."},
+    {t:"tr", q:"Schreibe den Satz neu mit dem Subjekt in Klammern.", pre:"I feed the cat in the morning. (Tom)", a:["Tom feeds the cat in the morning"], e:"Tom = he → feeds"},
+    {t:"tr", q:"Schreibe den Satz neu mit dem Subjekt in Klammern.", pre:"We go for a walk after dinner. (My grandpa)", a:["My grandpa goes for a walk after dinner"], e:"my grandpa = he → goes (go + es!)"},
+    {t:"tr", q:"Finde den Fehler und schreibe den Satz richtig.", fehler:true, pre:"My sister play the guitar.", a:["My sister plays the guitar"], e:"my sister = she → plays"},
+    {t:"tr", q:"Finde den Fehler und schreibe den Satz richtig.", fehler:true, pre:"They plays games in the living room.", a:["They play games in the living room"], e:"they → kein -s"}
+  ]},
+/* ---------------------------------------------------------------- 2 */
+{ id:"schreibung", ico:"✍️", titel:"-s, -es oder -ies? Schreiben & Aussprechen", kurz:"watches, goes, tidies, has … und wie man das s spricht",
+  tipp:`Meistens nur ${S_("-s")}. Nach <b>s, sh, ch, x</b> und bei <b>go, do</b> → ${S_("-es")}. Mitlaut + y → ${S_("-ies")}. Und: have → ${S_("has")}.`,
+  wissen:()=>`
+  ${W("Die Schreib-Regeln",`${tab(["Regel","Beispiele"],[
+      ["<b>Normalfall:</b> + s","play → play<span class='s'>s</span>, read → read<span class='s'>s</span>, sleep → sleep<span class='s'>s</span>"],
+      ["Nach <b>s, ss, sh, ch, x</b>: + es <br><small>(sonst könnte man es nicht aussprechen)</small>","watch → watch<span class='s'>es</span>, wash → wash<span class='s'>es</span>, fix → fix<span class='s'>es</span>, kiss → kiss<span class='s'>es</span>"],
+      ["<b>go</b> und <b>do</b>: + es","go → go<span class='s'>es</span>, do → do<span class='s'>es</span>"],
+      ["<b>Mitlaut + y</b>: y wird zu <b>ies</b>","tidy → tid<span class='s'>ies</span>, carry → carr<span class='s'>ies</span>, study → stud<span class='s'>ies</span>, fly → fl<span class='s'>ies</span>"],
+      ["<b>Selbstlaut (a, e, o, u) + y</b>: nur + s","play → play<span class='s'>s</span>, say → say<span class='s'>s</span>, buy → buy<span class='s'>s</span>, enjoy → enjoy<span class='s'>s</span>"],
+      ["<b>have</b> ist besonders","have → <span class='s'>has</span>"]])}`)}
+  ${A("",`<p><span class="en">he <s>haves</s></span> → <b>he has</b> · <span class="en">she <s>plaies</s></span> → <b>she plays</b> (a + y!) · <span class="en">it <s>gos</s></span> → <b>it goes</b> · <span class="en">he <s>watchs</s></span> → <b>he watches</b></p>`)}
+  ${W("So klingt das -s",`<p>Das -s klingt nicht immer gleich. Hör es dir an (🔊):</p>
+    ${tab(["Laut","wann?","Beispiele"],[
+      ["<b>[s]</b> – scharf wie eine Schlange 🐍","nach p, t, k, f","sleep<b>s</b> <button class='hoer' data-say='sleeps'>🔊</button>, eat<b>s</b> <button class='hoer' data-say='eats'>🔊</button>, wake<b>s</b> <button class='hoer' data-say='wakes'>🔊</button>, walk<b>s</b>"],
+      ["<b>[z]</b> – summend wie eine Biene 🐝","nach Selbstlauten und den meisten anderen Lauten","play<b>s</b> <button class='hoer' data-say='plays'>🔊</button>, read<b>s</b> <button class='hoer' data-say='reads'>🔊</button>, come<b>s</b> <button class='hoer' data-say='comes'>🔊</button>, feed<b>s</b>"],
+      ["<b>[ɪz]</b> – eine Silbe mehr","nach Zischlauten: s, z, sh, ch, x, (d)ge","watch<b>es</b> <button class='hoer' data-say='watches'>🔊</button>, wash<b>es</b> <button class='hoer' data-say='washes'>🔊</button>, dance<b>s</b> <button class='hoer' data-say='dances'>🔊</button>, use<b>s</b>"]])}`)}`,
+  items:[
+    {t:"gap", q:"Schreibe die Form für he / she / it.", l:"watch → she {watches}", e:"nach ch → -es"},
+    {t:"gap", q:"Schreibe die Form für he / she / it.", l:"go → he {goes}", e:"go → goes"},
+    {t:"gap", q:"Schreibe die Form für he / she / it.", l:"tidy → she {tidies}", e:"Mitlaut (d) + y → -ies"},
+    {t:"gap", q:"Schreibe die Form für he / she / it.", l:"play → it {plays}", e:"Selbstlaut (a) + y → nur -s"},
+    {t:"gap", q:"Schreibe die Form für he / she / it.", l:"have → he {has}", e:"have → has (Sonderform)"},
+    {t:"gap", q:"Schreibe die Form für he / she / it.", l:"wash → she {washes}", e:"nach sh → -es"},
+    {t:"gap", q:"Schreibe die Form für he / she / it.", l:"do → he {does}", e:"do → does"},
+    {t:"gap", q:"Schreibe die Form für he / she / it.", l:"carry → she {carries}", e:"Mitlaut (r) + y → -ies"},
+    {t:"gap", q:"Schreibe die Form für he / she / it.", l:"say → he {says}", e:"Selbstlaut (a) + y → nur -s"},
+    {t:"gap", q:"Schreibe die Form für he / she / it.", l:"fix → it {fixes}", e:"nach x → -es"},
+    {t:"mc", q:"Welche Form ist richtig geschrieben?", o:["studies","studys","studyes"], e:"Mitlaut (d) + y → ies"},
+    {t:"mc", q:"Welche Form ist richtig geschrieben?", o:["buys","buies","buyes"], e:"Selbstlaut (u) + y → nur -s"},
+    {t:"mc", q:"Welche Form ist richtig geschrieben?", o:["catches","catchs","catchies"], e:"nach ch → -es"},
+    {t:"gap", q:"Setze die richtige Form ein.", l:"My dad {has#have} a cup of tea and {watches#watch} the news.", e:"have → has · watch → watches"},
+    {t:"gap", q:"Setze die richtige Form ein.", l:"Abby {goes#go} upstairs and {tidies#tidy} her room.", e:"go → goes · tidy → tidies"},
+    {t:"gap", q:"Setze die richtige Form ein.", l:"Mum {does#do} the shopping and Dad {carries#carry} the bags.", e:"do → does · carry → carries"},
+    {t:"sort", q:"Hör genau hin (🔊): Wie klingt das s?", say:true, cats:["[s] 🐍","[z] 🐝","[ɪz]"], items:[["sleeps",0],["eats",0],["walks",0],["plays",1],["reads",1],["comes",1],["feeds",1],["watches",2],["washes",2],["dances",2]], e:"[s] nach p, t, k · [ɪz] nach Zischlauten (ch, sh, ce) · sonst [z]"},
+    {t:"tr", q:"Finde den Fehler und schreibe den Satz richtig.", fehler:true, pre:"Skip haves a basket in Abby's room.", a:["Skip has a basket in Abby's room"], e:"have → has"},
+    {t:"tr", q:"Finde den Fehler und schreibe den Satz richtig.", fehler:true, pre:"Lucy plaies football with her friends.", a:["Lucy plays football with her friends"], e:"a + y → nur -s: plays"}
+  ]},
+/* ---------------------------------------------------------------- 3 */
+{ id:"nicht", ico:"🚫", titel:"Verneinung mit don't & doesn't", kurz:"I don't like … · She doesn't like …",
+  tipp:`I, you, we, they + <b>don't</b> + Grundform. He, she, it + <b>doesn't</b> + Grundform. Das ${S_("s")} ist zu does gehüpft – das Verb bleibt ohne s!`,
+  wissen:()=>`
+  ${W("So verneinst du im simple present",`<p>Du brauchst ein Hilfsverb: <b>do not = don't</b> oder <b>does not = doesn't</b>. Danach kommt das Verb in der <b>Grundform</b> (ohne s).</p>
+    ${tab(["Person","Verneinung","Beispiel"],[
+      ["I, you, we, they","<b>don't</b> + Grundform","I <b>don't like</b> fish. · They <b>don't watch</b> TV."],
+      ["he, she, it (Abby, my dad, the cat …)","<b>does<span class='s'>n't</span></b> + Grundform","She <b>doesn't like</b> fish. · Skip <b>doesn't sleep</b> in the kitchen."]])}`)}
+  ${M("Das hüpfende s 🐍",`<p class="en" style="font-size:1.1rem">She like${S_("s")} tea. <span class="pfeil">→</span> She doe${S_("s")}n't like tea.</p>
+    <p>Das ${S_("s")} hüpft vom Verb zu <b>does</b>. Es darf <b>nur einmal</b> im Satz vorkommen! Also <b>nie</b>: <s>She doesn't likes</s>.</p>`)}
+  ${A("",`<p><b>he / she / it + don't</b> ist falsch: <s>He don't like</s> → <b>He doesn't like</b>.</p>
+    <p>Bei <b>am, is, are</b> und <b>can</b> brauchst du <b>kein</b> don't/doesn't: <span class="en">She <b>isn't</b> happy. · I <b>can't</b> swim. · We <b>aren't</b> at home.</span></p>`)}
+  ${DE("",`<p>Im Deutschen sagst du einfach „Sie mag <b>keinen</b> Tee“ oder „Er spielt <b>nicht</b>“. Im Englischen geht das nicht: <s>He plays not</s> / <s>He not plays</s> sind falsch. Du brauchst immer <b>don't / doesn't</b>: <b>He doesn't play.</b></p>`)}
+  ${B("",`<p class="en">Abby <b>doesn't have</b> a sister. · We <b>don't go</b> to school at the weekend. · My dad <b>doesn't have</b> time. · My cats <b>don't like</b> the rain.</p>`)}`,
+  items:[
+    {t:"mc", q:"She ___ like fish.", o:["doesn't","don't","isn't"], e:"she → doesn't"},
+    {t:"mc", q:"We ___ watch TV in the morning.", o:["don't","doesn't","not"], e:"we → don't"},
+    {t:"mc", q:"Tom doesn't ___ football.", o:["play","plays","playing"], e:"Nach doesn't steht die Grundform – das s ist schon bei does!"},
+    {t:"gap", q:"Verneine mit don't oder doesn't.", l:"Skip {doesn't sleep#not / sleep} in the living room.", e:"Skip = he → doesn't + Grundform"},
+    {t:"gap", q:"Verneine mit don't oder doesn't.", l:"I {don't watch#not / watch} TV in the morning.", e:"I → don't + Grundform"},
+    {t:"gap", q:"Verneine mit don't oder doesn't.", l:"My parents {don't like#not / like} dogs in the living room.", e:"my parents = they → don't"},
+    {t:"gap", q:"Verneine mit don't oder doesn't.", l:"Abby {doesn't have#not / have} a sister.", e:"Abby = she → doesn't have (nicht: doesn't has)"},
+    {t:"gap", q:"Verneine mit don't oder doesn't.", l:"We {don't go#not / go} to school at the weekend.", e:"we → don't go"},
+    {t:"gap", q:"Verneine mit don't oder doesn't.", l:"My grandpa {doesn't live#not / live} in Plymouth.", e:"my grandpa = he → doesn't live"},
+    {t:"gap", q:"Verneine mit don't oder doesn't.", l:"The cat {doesn't eat#not / eat} crabs. It eats fish.", e:"the cat = it → doesn't eat"},
+    {t:"gap", q:"Verneine mit don't oder doesn't.", l:"Tim and Abby {don't play#not / play} games in the kitchen.", e:"Tim and Abby = they → don't"},
+    {t:"tr", q:"Verneine den Satz.", pre:"Maya likes the sofa.", a:["Maya doesn't like the sofa"], e:"likes → doesn't like (das s hüpft zu does)"},
+    {t:"tr", q:"Verneine den Satz.", pre:"My friends text me at night.", a:["My friends don't text me at night"], e:"my friends = they → don't text"},
+    {t:"tr", q:"Verneine den Satz.", pre:"Dad watches TV in the kitchen.", a:["Dad doesn't watch TV in the kitchen"], e:"watches → doesn't watch"},
+    {t:"tr", q:"Verneine den Satz.", pre:"Grandma has a dog.", a:["Grandma doesn't have a dog"], e:"has → doesn't have"},
+    {t:"tr", q:"Finde den Fehler und schreibe den Satz richtig.", fehler:true, pre:"He don't like fish.", a:["He doesn't like fish"], e:"he → doesn't"},
+    {t:"tr", q:"Finde den Fehler und schreibe den Satz richtig.", fehler:true, pre:"She doesn't likes tea.", a:["She doesn't like tea"], e:"Nach doesn't: Grundform ohne s"},
+    {t:"tr", q:"Finde den Fehler und schreibe den Satz richtig.", fehler:true, pre:"Tom plays not football.", a:["Tom doesn't play football"], e:"Verneinung immer mit don't / doesn't + Grundform"},
+    {t:"tr", q:"Finde den Fehler und schreibe den Satz richtig.", fehler:true, pre:"I doesn't have a brother.", a:["I don't have a brother"], e:"I → don't"},
+    {t:"mc", q:"Welcher Satz ist richtig?", o:["She isn't happy.","She doesn't happy.","She don't happy."], e:"Bei is / am / are brauchst du kein doesn't."}
+  ]},
+/* ---------------------------------------------------------------- 4 */
+{ id:"fragen", ico:"❓", titel:"Fragen mit do & does + Kurzantworten", kurz:"Do you …? Does she …? – Yes, she does.",
+  tipp:`<b>Do</b> + I/you/we/they + Grundform? <b>Does</b> + he/she/it + Grundform? Kurzantwort: Yes, I <b>do</b>. / No, she <b>doesn't</b>.`,
+  wissen:()=>`
+  ${W("Ja/Nein-Fragen",`<p>Auch für Fragen brauchst du <b>do</b> oder <b>does</b>. Es steht <b>ganz vorne</b>. Das Verb steht in der <b>Grundform</b>.</p>
+    ${tab(["Fragewort","do / does","Person","Grundform","Rest"],[
+      ["","<b>Do</b>","you","like","tea?"],["","<b>Do</b>","your friends","play","football?"],
+      ["","<b>Does</b>","Abby","have","a dog?"],["","<b>Does</b>","the cat","sleep","on the sofa?"],
+      ["<b>Where</b>","<b>do</b>","you","live?",""],["<b>What</b>","<b>does</b>","Maya","drink?",""],["<b>When</b>","<b>does</b>","your dad","get up?",""]])}`)}
+  ${M("Kurzantworten (short answers)",`${tab(["Frage","ja","nein"],[
+      ["Do you like tea?","Yes, I <b>do</b>.","No, I <b>don't</b>."],
+      ["Do they go sailing?","Yes, they <b>do</b>.","No, they <b>don't</b>."],
+      ["Does Abby have a dog?","Yes, she <b>does</b>.","No, she <b>doesn't</b>."],
+      ["Does Skip sleep in the kitchen?","Yes, he <b>does</b>.","No, he <b>doesn't</b>."]])}
+    <p>In der Kurzantwort steht ein <b>Pronomen</b> (I, he, she, it, we, they) – kein Name. Einfach nur <i>„Yes.“</i> klingt unhöflich.</p>`)}
+  ${A("",`<p><s>Does she likes tea?</s> → <b>Does she like tea?</b> (das s ist schon bei does)<br>
+    <s>Likes Maya tea?</s> → <b>Does Maya like tea?</b> (nicht wie im Deutschen „Mag Maya Tee?“)<br>
+    <s>Do he play?</s> → <b>Does he play?</b></p>`)}
+  ${DE("",`<p>Im Deutschen stellst du einfach das Verb nach vorne: „<b>Spielst</b> du Fußball?“ Im Englischen geht das (außer bei am/is/are und can) <b>nicht</b>. Du brauchst <b>Do / Does</b>: <b>Do</b> you play football?</p>`)}
+  ${PR("Fragen ohne do",`<p>Bei <b>am, is, are</b> und <b>can</b> brauchst du kein do: <span class="en"><b>Is</b> Abby at home? – Yes, she is. · <b>Can</b> you swim? – No, I can't.</span></p>`)}`,
+  items:[
+    {t:"mc", q:"___ you like tea?", o:["Do","Does","Are"], e:"you → Do"},
+    {t:"mc", q:"___ Abby have a dog?", o:["Does","Do","Is"], e:"Abby = she → Does"},
+    {t:"mc", q:"Does Maya ___ in Plymouth?", o:["live","lives","living"], e:"Nach does: Grundform"},
+    {t:"gap", q:"Setze do oder does ein.", l:"{Does} your mum work on Saturdays?", e:"your mum = she → Does"},
+    {t:"gap", q:"Setze do oder does ein.", l:"{Do} your friends play football?", e:"your friends = they → Do"},
+    {t:"gap", q:"Setze do oder does ein.", l:"{Does} the cat sleep on the sofa?", e:"the cat = it → Does"},
+    {t:"gap", q:"Setze do oder does ein.", l:"Where {do} you live?", e:"you → do"},
+    {t:"gap", q:"Setze do oder does ein.", l:"What {does} Abby have for breakfast?", e:"Abby = she → does"},
+    {t:"gap", q:"Ergänze die Kurzantwort.", l:"Does Skip sleep in Abby's room? – Yes, {he does}.", e:"Skip = he → Yes, he does."},
+    {t:"gap", q:"Ergänze die Kurzantwort.", l:"Do Abby and Maya go sailing? – Yes, {they do}.", e:"Abby and Maya = they → Yes, they do."},
+    {t:"gap", q:"Ergänze die Kurzantwort.", l:"Do you live in London? – No, {I don't}.", e:"you → I: No, I don't."},
+    {t:"gap", q:"Ergänze die Kurzantwort.", l:"Does your dad cook dinner? – No, {he doesn't}.", e:"your dad = he → No, he doesn't."},
+    {t:"gap", q:"Ergänze die Kurzantwort.", l:"Does Mink like the sofa? – Yes, {she does}.", e:"Mink (die Katze) – hier „she“ → Yes, she does."},
+    {t:"ord", q:"Bilde eine Frage.", tiles:["Does","Maya","like","tea","?"], e:"Does + Person + Grundform + Rest"},
+    {t:"ord", q:"Bilde eine Frage.", tiles:["Where","does","your","grandma","live","?"], e:"Fragewort + does + Person + Grundform"},
+    {t:"ord", q:"Bilde eine Frage.", tiles:["When","do","you","get","up","?"], e:"Fragewort + do + Person + Grundform"},
+    {t:"tr", q:"Mach aus dem Satz eine Frage.", pre:"Tim watches TV.", a:["Does Tim watch TV"], e:"watches → Does … watch"},
+    {t:"tr", q:"Mach aus dem Satz eine Frage.", pre:"They go sailing.", a:["Do they go sailing"], e:"they → Do"},
+    {t:"tr", q:"Mach aus dem Satz eine Frage.", pre:"Your dad reads the paper.", a:["Does your dad read the paper"], e:"reads → Does … read"},
+    {t:"tr", q:"Finde den Fehler und schreibe den Satz richtig.", fehler:true, pre:"Does she likes tea?", a:["Does she like tea"], e:"Nach does: Grundform"},
+    {t:"tr", q:"Finde den Fehler und schreibe den Satz richtig.", fehler:true, pre:"Likes Maya the sofa?", a:["Does Maya like the sofa"], e:"Fragen brauchen do/does: Does Maya like …?"},
+    {t:"tr", q:"Finde den Fehler und schreibe den Satz richtig.", fehler:true, pre:"Do he play football?", a:["Does he play football"], e:"he → Does"}
+  ]},
+/* ---------------------------------------------------------------- 5 */
+{ id:"zeit", ico:"⏰", titel:"Signalwörter, Satzstellung & in / at / on", kurz:"always, often … · in the morning, at night, on Monday",
+  tipp:`always, usually, often, sometimes, never stehen <b>vor</b> dem Verb (aber <b>nach</b> am/is/are). <b>in</b> the morning · <b>at</b> night · <b>at</b> the weekend · <b>on</b> Monday.`,
+  wissen:()=>`
+  ${W("Signalwörter für das simple present",`<p>Diese Wörter zeigen: Es passiert regelmäßig → simple present!</p>
+    <p><b>always</b> (immer) · <b>usually</b> (normalerweise) · <b>often</b> (oft) · <b>sometimes</b> (manchmal) · <b>never</b> (nie)<br>
+    <b>every</b> day / morning / week · <b>on</b> Mondays · <b>at</b> the weekend · <b>in</b> the evening</p>`)}
+  ${M("Wo steht always, often, never …?",`<p><b>Vor</b> dem Verb: <span class="en">I <b>always</b> get up at 7. · Skip <b>often</b> plays in the garden. · We <b>never</b> watch TV in the morning.</span></p>
+    <p><b>Nach</b> am / is / are: <span class="en">Abby <b>is always</b> happy.</span></p>
+    <p>Zeitangaben wie <i>in the morning, at the weekend, every day</i> stehen am <b>Ende</b> oder am <b>Anfang</b> des Satzes.</p>`)}
+  ${A("",`<p><s>I go always to school.</s> → <b>I always go to school.</b> (Im Deutschen: „Ich gehe immer …“ – im Englischen anders!)</p>`)}
+  ${W("in, at oder on?",`${tab(["in","at","on"],[
+      ["in the morning<br>in the afternoon<br>in the evening","at night<br>at the weekend<br>at 7 o'clock","on Monday (am Montag)<br>on Mondays (montags)<br>on Saturday"],
+      ["in Dean Street (ohne Hausnummer)<br>in the kitchen","at 14 Dean Street (mit Hausnummer)<br>at home","on the sofa<br>on the floor"]])}
+    <p class="mini">Wochentage schreibt man im Englischen immer groß: Monday, Tuesday, Wednesday, Thursday, Friday, Saturday, Sunday.</p>`)}`,
+  items:[
+    {t:"gap", q:"in, at oder on?", l:"{in} the morning", e:"in the morning"},
+    {t:"gap", q:"in, at oder on?", l:"{at} night", e:"at night (nicht: in the night)"},
+    {t:"gap", q:"in, at oder on?", l:"{at} the weekend", e:"at the weekend"},
+    {t:"gap", q:"in, at oder on?", l:"{on} Monday", e:"Tage → on"},
+    {t:"gap", q:"in, at oder on?", l:"Mink plays {at} night and sleeps on the sofa {in} the morning.", e:"at night · in the morning"},
+    {t:"gap", q:"in, at oder on?", l:"We go sailing {on} Saturdays.", e:"Tage → on"},
+    {t:"gap", q:"in, at oder on?", l:"Abby lives {in} Beach Road. Lucy lives {at} 8 Beach Road.", e:"ohne Hausnummer: in · mit Hausnummer: at"},
+    {t:"gap", q:"in, at oder on?", l:"I wake up {at} 6 o'clock.", e:"Uhrzeit → at"},
+    {t:"mc", q:"Welcher Satz ist richtig?", o:["I always get up at 7 o'clock.","I get always up at 7 o'clock.","I get up always at 7 o'clock."], e:"always steht vor dem Verb."},
+    {t:"mc", q:"Welcher Satz ist richtig?", o:["Abby is never late.","Abby never is late.","Abby is late never."], e:"Bei is steht never dahinter."},
+    {t:"ord", q:"Bilde einen Satz.", tiles:["I","often","play","football","in","the","afternoon"], a:["In the afternoon I often play football","In the afternoon, I often play football"], e:"often vor dem Verb, Zeitangabe ans Ende (oder an den Anfang)"},
+    {t:"ord", q:"Bilde einen Satz.", tiles:["My","dad","never","reads","the","paper","in","the","morning"], a:["In the morning my dad never reads the paper","In the morning, my dad never reads the paper"], e:"never vor dem Verb · my dad → reads"},
+    {t:"ord", q:"Bilde einen Satz.", tiles:["Skip","sometimes","sleeps","on","the","sofa"], e:"sometimes vor dem Verb"},
+    {t:"tr", q:"Baue das Wort in Klammern richtig ein.", pre:"We have breakfast in the kitchen. (usually)", a:["We usually have breakfast in the kitchen"], e:"usually vor dem Verb"},
+    {t:"tr", q:"Baue das Wort in Klammern richtig ein.", pre:"My sister is tired in the morning. (always)", a:["My sister is always tired in the morning"], e:"nach is"},
+    {t:"tr", q:"Finde den Fehler und schreibe den Satz richtig.", fehler:true, pre:"I go never to bed at 10 o'clock.", a:["I never go to bed at 10 o'clock"], e:"never vor das Verb"},
+    {t:"mc", q:"Welches Wort ist KEIN Signalwort für das simple present?", o:["now","every day","usually","on Saturdays"], e:"now (jetzt) passt zu etwas, das gerade im Moment passiert – das lernst du später."}
+  ]},
+/* ---------------------------------------------------------------- 6 */
+{ id:"pronomen", ico:"👉", titel:"Extra: me, him, her, us, them", kurz:"Can you see her? Please help us.",
+  tipp:`Nach dem Verb (und nach Wörtern wie <i>with, for</i>) steht die <b>Objektform</b>: me, you, him, her, it, us, them.`,
+  wissen:()=>`
+  ${W("Subjekt- und Objektform",`${tab(["Subjekt (wer tut etwas?)","Objekt (wen? wem?)","Beispiel"],[
+      ["I","<b>me</b>","Can you help <b>me</b>?"],["you","<b>you</b>","I can see <b>you</b>."],["he","<b>him</b>","Skip is nice. I like <b>him</b>."],
+      ["she","<b>her</b>","Look, there's Abby. Can you see <b>her</b>?"],["it","<b>it</b>","Where's my phone? I can't find <b>it</b>."],
+      ["we","<b>us</b>","We're here. Please help <b>us</b>!"],["they","<b>them</b>","My cousins are cool. I often text <b>them</b>."]])}`)}
+  ${M("",`<p><b>Subjekt</b> = vor dem Verb (wer?) · <b>Objekt</b> = nach dem Verb oder nach with / for / to … (wen? wem?)</p>`)}`,
+  items:[
+    {t:"gap", q:"Setze das richtige Wort ein.", l:"Look, there's Abby. Can you see {her}?", e:"Abby → her"},
+    {t:"gap", q:"Setze das richtige Wort ein.", l:"We're in the garden. Please help {us}!", e:"we → us"},
+    {t:"gap", q:"Setze das richtige Wort ein.", l:"Tim is my brother. I often play games with {him}.", e:"Tim → him"},
+    {t:"gap", q:"Setze das richtige Wort ein.", l:"My cousins live in London. I text {them} every day.", e:"my cousins → them"},
+    {t:"gap", q:"Setze das richtige Wort ein.", l:"Where's my tea? I can't see {it}.", e:"my tea → it"},
+    {t:"gap", q:"Setze das richtige Wort ein.", l:"I'm in the kitchen. Can you help {me}?", e:"I → me"},
+    {t:"mc", q:"Skip is a great dog. Abby feeds ___ every morning.", o:["him","he","his"], e:"Objektform von he: him"},
+    {t:"mc", q:"My grandma lives on a farm. We often visit ___.", o:["her","she","them"], e:"my grandma → her"},
+    {t:"mc", q:"___ always plays football with us.", o:["He","Him","His"], e:"Am Satzanfang (Subjekt): He"},
+    {t:"match", q:"Ordne die Objektform zu.", pairs:[["I","me"],["he","him"],["she","her"],["we","us"],["they","them"]], e:"I–me, he–him, she–her, we–us, they–them"}
+  ]},
+/* ---------------------------------------------------------------- 7 */
+{ id:"woerter", ico:"🏠", titel:"Wörter-Rätsel: Home & family", kurz:"Zimmer, Möbel, Familie – Rätsel und Zuordnungen", vok:true,
+  tipp:`Lerne Wörter in <b>Gruppen</b> (Zimmer, Möbel, Familie, Tagesablauf) – am besten mit einer <b>Mindmap</b>.`,
+  wissen:()=>`
+  ${W("Welches Zimmer?",`${tab(["Zimmer","Was macht man dort?"],[
+      ["🛏️ bedroom","You sleep there. – I sleep in my bedroom."],["🛁 bathroom","You wash and have a shower there."],
+      ["🍳 kitchen","You make tea and cook there."],["🍽️ dining room","You have dinner there."],
+      ["🛋️ living room","You watch TV and sit on the sofa there."],["🌳 garden","Dogs play there. There are trees and flowers."]])}
+    <p><b>upstairs</b> = oben / nach oben · <b>downstairs</b> = unten / nach unten</p>`)}
+  ${W("Familie (family)",`${tab(["englisch","deutsch","englisch","deutsch"],[
+      ["mother / mum","Mutter / Mama","father / dad","Vater / Papa"],["sister","Schwester","brother","Bruder"],
+      ["grandmother / grandma","Großmutter / Oma","grandfather / grandpa","Großvater / Opa"],
+      ["aunt","Tante","uncle","Onkel"],["cousin","Cousin, Cousine","twins","Zwillinge"],
+      ["married (to)","verheiratet (mit)","divorced","geschieden"]])}
+    ${M("",`<p><b>grand-</b> = <b>Groß-</b>: grandmother = Großmutter · <b>married to</b> = verheiratet <b>mit</b> · <b>the Blackwell family</b> = Familie Blackwell</p>`)}`)}`,
+  items:[
+    {t:"mc", q:"You sleep here.", o:["bedroom","kitchen","garden","dining room"], e:"bedroom = Schlafzimmer"},
+    {t:"mc", q:"You make a cup of tea here.", o:["kitchen","bedroom","bathroom","garden"], e:"kitchen = Küche"},
+    {t:"mc", q:"You watch TV and sit on the sofa here.", o:["living room","bathroom","kitchen","garden"], e:"living room = Wohnzimmer"},
+    {t:"mc", q:"You have a shower here.", o:["bathroom","bedroom","living room","dining room"], e:"bathroom = Badezimmer"},
+    {t:"mc", q:"Your dog plays here. There are trees and flowers.", o:["garden","kitchen","bedroom","floor"], e:"garden = Garten"},
+    {t:"mc", q:"You have dinner at a big table here.", o:["dining room","bathroom","bedroom","garden"], e:"dining room = Esszimmer"},
+    {t:"mc", q:"Your mother's sister is your …", o:["aunt","uncle","cousin","grandma"], e:"aunt = Tante"},
+    {t:"mc", q:"Your father's brother is your …", o:["uncle","aunt","cousin","grandpa"], e:"uncle = Onkel"},
+    {t:"mc", q:"Your uncle's daughter is your …", o:["cousin","aunt","sister","twin"], e:"cousin = Cousine"},
+    {t:"mc", q:"Your mother's father is your …", o:["grandpa","uncle","dad","cousin"], e:"grandpa / grandfather = Opa"},
+    {t:"mc", q:"Two children with the same birthday and the same mum are …", o:["twins","cousins","parents","people"], e:"twins = Zwillinge"},
+    {t:"mc", q:"A man with no wife is …", o:["single","married","divorced","dead"], e:"single = ledig, alleinstehend"},
+    {t:"match", q:"Was gehört wohin? Ordne zu.", pairs:[["bed","bedroom"],["sofa","living room"],["shower","bathroom"],["cup of tea","kitchen"],["trees","garden"]], e:"bed–bedroom, sofa–living room, shower–bathroom, tea–kitchen, trees–garden"},
+    {t:"match", q:"Ordne die deutsche Bedeutung zu.", pairs:[["armchair","Sessel"],["shelf","Regal"],["basket","Korb"],["floor","Fußboden"],["lamp","Lampe"],["toy","Spielzeug"]], e:"armchair = Sessel, shelf = Regal, basket = Korb, floor = Fußboden, lamp = Lampe, toy = Spielzeug"},
+    {t:"match", q:"Was ist das Gegenteil?", pairs:[["upstairs","downstairs"],["big","small"],["wake up","fall asleep"],["after breakfast","before breakfast"],["married","single"]], e:"upstairs ↔ downstairs, big ↔ small, wake up ↔ fall asleep, after ↔ before, married ↔ single"},
+    {t:"gap", q:"Ergänze das fehlende Wort.", l:"My grandma and grandpa live on a {farm} with lots of animals.", e:"farm = Bauernhof"},
+    {t:"gap", q:"Ergänze das fehlende Wort.", l:"Can I have a {cup} of tea, please?", e:"a cup of tea = eine Tasse Tee"},
+    {t:"gap", q:"Ergänze das fehlende Wort.", l:"My bedroom is {upstairs}, and the kitchen is downstairs.", e:"upstairs = oben"}
+  ]},
+/* ---------------------------------------------------------------- 8 */
+{ id:"mehrzahl", ico:"👥", titel:"Besondere Mehrzahl", kurz:"shelf → shelves, man → men, fish → fish …", vok:true,
+  tipp:`Merke dir die Sonderfälle: men, women, people, shelves, families, trophies, potatoes – und <b>fish</b> bleibt fish.`,
+  wissen:()=>`
+  ${W("Normal: + s",`<p>one room → two room<b>s</b> · one sofa → two sofa<b>s</b> · one twin → two twin<b>s</b></p>`)}
+  ${M("Die Sonderfälle",`${tab(["Einzahl","Mehrzahl","Regel"],[
+      ["family, trophy","famil<span class='s'>ies</span>, troph<span class='s'>ies</span>","Mitlaut + y → ies"],
+      ["toy, boy, day","toy<span class='s'>s</span>, boy<span class='s'>s</span>, day<span class='s'>s</span>","Selbstlaut + y → nur s"],
+      ["shelf","shel<span class='s'>ves</span>","f → ves"],["potato","potato<span class='s'>es</span>","o → oes"],
+      ["man, woman","m<span class='s'>e</span>n, wom<span class='s'>e</span>n","ganz anders"],["person","<span class='s'>people</span>","ganz anders"],
+      ["child","<span class='s'>children</span>","ganz anders"],["fish","fish","bleibt gleich!"]])}`)}`,
+  items:[
+    {t:"gap", q:"Schreibe die Mehrzahl.", l:"one shelf – two {shelves}", e:"shelf → shelves"},
+    {t:"gap", q:"Schreibe die Mehrzahl.", l:"one man – three {men}", e:"man → men"},
+    {t:"gap", q:"Schreibe die Mehrzahl.", l:"one woman – two {women}", e:"woman → women"},
+    {t:"gap", q:"Schreibe die Mehrzahl.", l:"one person – four {people}", e:"person → people"},
+    {t:"gap", q:"Schreibe die Mehrzahl.", l:"one fish – ten {fish}", e:"fish bleibt fish"},
+    {t:"gap", q:"Schreibe die Mehrzahl.", l:"one family – two {families}", e:"Mitlaut + y → ies"},
+    {t:"gap", q:"Schreibe die Mehrzahl.", l:"one trophy – lots of {trophies}", e:"Mitlaut + y → ies"},
+    {t:"gap", q:"Schreibe die Mehrzahl.", l:"one toy – lots of {toys}", e:"Selbstlaut + y → nur s"},
+    {t:"gap", q:"Schreibe die Mehrzahl.", l:"one potato – three {potatoes}", e:"potato → potatoes"},
+    {t:"mc", q:"Abby has lots of sailing ___.", o:["trophies","trophys","trophyes"], e:"trophy → trophies"},
+    {t:"mc", q:"There are three ___ in the garden.", o:["people","persons","peoples"], e:"person → people"}
+  ]}
+];
+TOPICS.forEach(t=>t.items.forEach(q=>q.topic=t.id));
+
+/* =====================================================================
+   LÜCKENTEXTE – Verben in der richtigen Form einsetzen
+   ===================================================================== */
+const LUECKEN = [
+ { id:"ella", ico:"🎒", titel:"Ella's school day", stufe:"leicht", fokus:"Aussagen: mit oder ohne -s?",
+   text:`Ella {lives#live} in Plymouth with her mum, her dad and her brother Jack. Every morning, Ella {wakes#wake} up at half past six. Her mum {makes#make} breakfast in the kitchen, and her dad {reads#read} the paper.
+Jack {sleeps#sleep} till seven o'clock – he {hates#hate} mornings! After breakfast, Ella {feeds#feed} her cat Pepper. Then she {walks#walk} to school with her friends. They always {meet#meet} at the corner of Hill Road.
+In the afternoon, Ella and Jack {play#play} in the garden. In the evening, the family {sits|sit#sit} at the table in the dining room and they {have#have} dinner together.` },
+ { id:"joe", ico:"🚜", titel:"Grandpa Joe's farm", stufe:"mittel", fokus:"Schreibung: -es, -ies, has",
+   text:`Grandpa Joe {lives#live} on a farm near Wembury. He {gets#get} up very early. First, he {washes#wash} his face. Then he {goes#go} out and {feeds#feed} the animals. His dog Rex {watches#watch} the sheep.
+At ten o'clock, Grandpa {has#have} a cup of tea. Grandma {says#say}: "You work too much, Joe!" In the afternoon, he {tidies#tidy} the barn and {fixes#fix} the old tractor. Then he {carries#carry} the eggs into the kitchen.
+My cousins and I often {visit#visit} Grandpa at the weekend. We {help#help} him on the farm. Grandma {does#do} the shopping and {cooks#cook} a big lunch for us. Yummy!` },
+ { id:"sonntag", ico:"😴", titel:"Not on Sundays!", stufe:"mittel", fokus:"Verneinung: don't / doesn't",
+   text:`It's Sunday. Lily {doesn't go#not / go} to school today. She {doesn't wake#not / wake} up at six o'clock – she sleeps till ten! Her parents {don't work#not / work} at the weekend, so they have a big breakfast.
+Lily's brother Ben is fourteen. He {doesn't get#not / get} up before twelve o'clock. The dog, Bobby, {doesn't like#not / like} the rain, so Lily and Bobby {don't go#not / go} for a walk.
+Lily: "Mum, I {don't want#not / want} to watch TV. Can we play a game?" Mum: "Sorry, I {don't have#not / have} time now. Ask Dad!" But Dad {doesn't play#not / play} games on Sundays – he reads the paper.` },
+ { id:"interview", ico:"🎤", titel:"An interview with Max", stufe:"mittel", fokus:"Fragen & Kurzantworten",
+   text:`Reporter: {Do#do / does} you live in Plymouth, Max?
+Max: Yes, I {do#Kurzantwort}. I live at 5 Park Road.
+Reporter: {Do#do / does} you have brothers or sisters?
+Max: Yes, I {do#Kurzantwort}. I have a sister, Emma.
+Reporter: {Does#do / does} Emma go to your school?
+Max: No, she {doesn't#Kurzantwort}. She goes to a school in Wembury.
+Reporter: What {does#do / does} Emma do at the weekend?
+Max: She {goes#go} sailing. She {loves#love} it!
+Reporter: {Do#do / does} you go sailing too?
+Max: No, I {don't#Kurzantwort}. I {play#play} football.
+Reporter: {Does#do / does} your dad play football too?
+Max: Yes, he {does#Kurzantwort}! We {play#play} together in the park on Sundays.` },
+ { id:"crazy", ico:"🤪", titel:"My crazy family", stufe:"schwer", fokus:"Alles gemischt",
+   text:`Hi, I'm Tom and I {have#have} a crazy family! My mum {loves#love} music. She {sings#sing} in the kitchen every morning. My dad {doesn't sing#not / sing} – he {reads#read} the paper and {drinks#drink} lots of tea.
+My twin sisters, Amy and Kate, {play#play} football in the garden every day. Our dog Bobby always {runs#run} after the ball. Bobby {doesn't sleep#not / sleep} in his basket – he {sleeps#sleep} on my bed!
+My grandma {lives#live} with us too. She {watches#watch} TV till twelve o'clock at night. And me? I {don't watch#not / watch} TV. I {text#text} my friends or I {read#read} a book.
+{Does#do / does} your family sound crazy too? Tell me about it!` },
+ { id:"sunny", ico:"🦭", titel:"Sunny the seal", stufe:"leicht", fokus:"Tagesablauf eines Tieres",
+   text:`Sunny is a seal. She {lives#live} in the sea near Plymouth. Every morning, she {wakes#wake} up on her rock. Her friends {wake#wake} up too.
+Then Sunny {has#have} breakfast – a big plate of crabs! After breakfast, Sunny and her friends {swim#swim} and {play#play} in the water.
+Sunny {doesn't like#not / like} big boats. They are too loud! In the evening, the seals {catch#catch} fish. At night, Sunny {sits#sit} on her rock and {looks#look} at the stars. Then she {falls#fall} asleep.` }
+];
+
+/* =====================================================================
+   LESETEXTE mit Fragen
+   ===================================================================== */
+const LESEN = [
+ { id:"parkers", ico:"👨‍👩‍👧‍👦", titel:"Meet the Parkers", fokus:"Familie",
+   text:`Hi! I'm Jade Parker and I'm eleven. I live at 22 Hill Road in Plymouth with my mum, my dad and my little brother Leo. Leo is six and he's really funny.
+My mum is a nurse. She works in a hospital, and sometimes she works at night. My dad works at home. He cooks dinner every day – yummy!
+My grandma and grandpa live on a farm near Wembury. They have two horses, three dogs and lots of chickens. We often visit them at the weekend.
+My mum's sister, Aunt Kim, is married to Uncle Raj. They have twins – my cousins Mia and Max. They are eight.
+My dad's sister, Aunt Lucy, is divorced. She lives in London with her cat. She doesn't have children.`,
+   fragen:[
+    {t:"mc", fix:true, q:"Jade lives in Hill Road.", o:["right","wrong"], e:"„I live at 22 Hill Road“ – richtig."},
+    {t:"mc", fix:true, q:"Leo is older than Jade.", o:["wrong","right"], e:"Leo is six, Jade is eleven – falsch."},
+    {t:"mc", fix:true, q:"Jade's mum works in a hospital.", o:["right","wrong"], e:"She is a nurse and works in a hospital."},
+    {t:"mc", fix:true, q:"Jade's grandparents live in Plymouth.", o:["wrong","right"], e:"They live on a farm near Wembury."},
+    {t:"mc", fix:true, q:"Aunt Lucy is married.", o:["wrong","right"], e:"Aunt Lucy is divorced."},
+    {t:"mc", q:"Who is Uncle Raj?", o:["Aunt Kim's husband","Jade's grandpa","Jade's brother","Aunt Lucy's husband"], e:"Aunt Kim is married to Uncle Raj."},
+    {t:"mc", q:"Mia and Max are Jade's …", o:["cousins","sisters","aunts","grandparents"], e:"„my cousins Mia and Max“"},
+    {t:"gap", q:"Ergänze die Kurzantwort.", l:"Does Jade's dad cook dinner every day? – Yes, {he does}.", e:"He cooks dinner every day."},
+    {t:"gap", q:"Ergänze die Kurzantwort.", l:"Does Aunt Lucy have children? – No, {she doesn't}.", e:"She doesn't have children."},
+    {t:"tr", q:"Beantworte die Frage mit einem ganzen Satz.", pre:"Where does Aunt Lucy live?", a:["{She|Aunt Lucy} lives in London{ with her cat|}"], e:"Aunt Lucy = she → lives"}
+   ]},
+ { id:"noah", ico:"⛵", titel:"Noah's Saturday", fokus:"Tagesablauf",
+   text:`On Saturdays I don't get up early. I wake up at nine o'clock and I stay in bed till ten. Then I go downstairs into the kitchen. My dad always makes pancakes on Saturdays.
+After breakfast, I feed our rabbits in the garden. In the afternoon, my sister Ruby and I go sailing. Ruby is a great sailor – she has lots of trophies on the shelf in her bedroom! I don't have any trophies, but I love sailing.
+In the evening, we have dinner in the dining room. Then we play games in the living room. My mum always wins! At night, I read a book in bed. I usually fall asleep at ten.`,
+   fragen:[
+    {t:"mc", fix:true, q:"Noah gets up early on Saturdays.", o:["wrong","right"], e:"„On Saturdays I don't get up early.“"},
+    {t:"mc", fix:true, q:"Noah's dad makes pancakes on Saturdays.", o:["right","wrong"], e:"„My dad always makes pancakes on Saturdays.“"},
+    {t:"mc", fix:true, q:"The rabbits live in the kitchen.", o:["wrong","right"], e:"Noah feeds the rabbits in the garden."},
+    {t:"mc", fix:true, q:"Noah has lots of trophies.", o:["wrong","right"], e:"Ruby has lots of trophies. Noah doesn't have any."},
+    {t:"mc", fix:true, q:"The family plays games in the living room.", o:["right","wrong"], e:"„Then we play games in the living room.“"},
+    {t:"mc", q:"Where are Ruby's trophies?", o:["on the shelf in her bedroom","in the kitchen","in the garden","on the floor"], e:"„on the shelf in her bedroom“"},
+    {t:"gap", q:"Ergänze den Satz über Noah (he!).", l:"Noah {wakes#wake} up at nine o'clock and {stays#stay} in bed till ten.", e:"Noah = he → wakes, stays"},
+    {t:"gap", q:"Ergänze den Satz über Noah (he!).", l:"After breakfast, he {feeds#feed} the rabbits. He {doesn't have#not / have} any trophies.", e:"feeds · doesn't have"},
+    {t:"gap", q:"Ergänze die Kurzantwort.", l:"Does Noah's mum always win? – Yes, {she does}.", e:"My mum always wins!"},
+    {t:"tr", q:"Beantworte die Frage mit einem ganzen Satz.", pre:"When does Noah usually fall asleep?", a:["{He|Noah} usually falls asleep at {ten|10}{ o'clock|}"], e:"he → falls · usually vor dem Verb"}
+   ]}
+];
+
+/* =====================================================================
+   VOKABELN Unit 2 (en, de, Kategorie, Emoji, Beispiel)
+   ===================================================================== */
+const KATEG = {haus:"🏠 Haus & Zimmer", dinge:"🛋️ Möbel & Dinge", familie:"👨‍👩‍👧 Familie", alltag:"⏰ Daily life", zeit:"📅 Zeit & kleine Wörter", mehr:"💬 Weitere Wörter", essen:"🍲 Essen (Part C)"};
+const V = (en,de,k,i,ex,a)=>({en,de,k,i:i||"",ex:ex||"",a:a||null});
+const VOKABELN = [
+  V("house","Haus","haus","🏠","Let's go on a tour of my house."),
+  V("road","Straße (Landstraße; Straße in Orten)","haus","🛣️","I live in Beach Road."),
+  V("a tour of my house","ein Rundgang durch mein Haus","haus","🚶"),
+  V("garden","Garten","haus","🌳","The dog plays in the garden."),
+  V("upstairs","oben; nach oben","haus","⬆️","My bedroom is upstairs."),
+  V("downstairs","unten; nach unten","haus","⬇️","The kitchen is downstairs."),
+  V("bedroom","Schlafzimmer","haus","🛏️","I sleep in my bedroom."),
+  V("bathroom","Badezimmer, Bad","haus","🛁"),
+  V("dining room","Esszimmer","haus","🍽️","We have dinner in the dining room."),
+  V("kitchen","Küche","haus","🍳","Dad is in the kitchen."),
+  V("living room","Wohnzimmer","haus","🛋️","We watch TV in the living room."),
+  V("into the kitchen","in die Küche (hinein)","haus","➡️","Let's go into the kitchen."),
+  V("floor","Fußboden","haus","🟫","His basket is on the floor."),
+  V("farm","Bauernhof, Farm","haus","🚜","My grandma lives on a farm."),
+  V("armchair","Sessel","dinge","💺"),
+  V("bed","Bett","dinge","🛏️"),
+  V("lamp","Lampe","dinge","💡"),
+  V("shelf","Regal","dinge","📚","Abby's trophies are on the shelf.",["shelf"]),
+  V("sofa","Sofa","dinge","🛋️","Our cat sleeps on the sofa."),
+  V("table","Tisch","dinge","🪵"),
+  V("toy","Spielzeug","dinge","🧸"),
+  V("TV","Fernsehen, Fernsehgerät","dinge","📺","",["TV","television"]),
+  V("basket","Korb","dinge","🧺","My dog sleeps in his basket."),
+  V("trophy","Pokal; Trophäe","dinge","🏆","She has lots of trophies."),
+  V("paper","Zeitung","dinge","📰","Dad always reads the paper."),
+  V("chair","Stuhl","dinge","🪑"),
+  V("clock","Uhr (Wanduhr)","dinge","🕰️"),
+  V("cupboard","Schrank","dinge","🗄️"),
+  V("desk","Schreibtisch","dinge","🖥️"),
+  V("door","Tür","dinge","🚪"),
+  V("window","Fenster","dinge","🪟"),
+  V("picture","Bild","dinge","🖼️"),
+  V("family","Familie","familie","👨‍👩‍👧","the Blackwell family = Familie Blackwell"),
+  V("uncle","Onkel","familie","👨","your father's or your mother's brother"),
+  V("aunt","Tante","familie","👩","your father's or your mother's sister"),
+  V("cousin","Cousin, Cousine","familie","🧒"),
+  V("person","Person","familie","🧍","one person – two people"),
+  V("grandma","Oma","familie","👵"),
+  V("grandpa","Opa","familie","👴"),
+  V("grandmother","Großmutter","familie","👵"),
+  V("grandfather","Großvater","familie","👴"),
+  V("family tree","(Familien-)Stammbaum","familie","🌳"),
+  V("tree","Baum","familie","🌲"),
+  V("dead","tot","familie","🕊️"),
+  V("divorced","geschieden","familie","💔"),
+  V("married (to)","verheiratet (mit)","familie","💍","Kim is married to Raj.",["married to","married"]),
+  V("single","ledig, alleinstehend","familie","🙋"),
+  V("twins","Zwillinge","familie","👯"),
+  V("man","Mann","familie","👨","one man – two men"),
+  V("woman","Frau","familie","👩","one woman – two women"),
+  V("(to) wake up","aufwachen","alltag","⏰","Wake up! It's time for school."),
+  V("(to) fall asleep","einschlafen","alltag","😴"),
+  V("(to) have breakfast","frühstücken","alltag","🥣"),
+  V("(to) have lunch","zu Mittag essen","alltag","🥪"),
+  V("(to) have dinner","zu Abend essen","alltag","🍝"),
+  V("(to) watch TV","fernsehen","alltag","📺"),
+  V("(to) play","spielen","alltag","⚽","In the afternoon we play football."),
+  V("(to) sit","sitzen; sich setzen","alltag","🪑"),
+  V("(to) text a friend","einem Freund / einer Freundin eine SMS schicken","alltag","📱"),
+  V("(to) go sailing","segeln; segeln gehen","alltag","⛵"),
+  V("(to) make","machen; herstellen","alltag","🛠️","I can make a cup of tea for you."),
+  V("(to) sleep","schlafen","alltag","💤"),
+  V("(to) feed","füttern","alltag","🐶","Can I feed the rabbits?"),
+  V("(to) go for a walk","einen Spaziergang machen, spazieren gehen","alltag","🚶"),
+  V("(to) run","rennen, laufen","alltag","🏃"),
+  V("(to) do sport","Sport treiben","alltag","🏅","On Saturdays I always do sport."),
+  V("(to) tell sb. about sth.","jemandem von etwas erzählen","alltag","🗣️","Tell me about your family.",["tell about","tell somebody about something","tell sb about sth"]),
+  V("sport","Sport; Sportart","alltag","🏆"),
+  V("dinner","Abendessen, Abendbrot","alltag","🍽️"),
+  V("a plate of …","ein Teller …","alltag","🍽️","a plate of crabs"),
+  V("a cup of …","eine Tasse …","alltag","☕","a cup of tea"),
+  V("tea","Tee","alltag","🍵"),
+  V("crab","Krebs","alltag","🦀"),
+  V("fish","Fisch","alltag","🐟","one fish – two fish"),
+  V("rock","Fels, Felsen","alltag","🪨"),
+  V("in the morning","morgens, am Morgen","zeit","🌅"),
+  V("in the afternoon","nachmittags, am Nachmittag","zeit","🌤️"),
+  V("in the evening","abends, am Abend","zeit","🌆"),
+  V("at night","nachts, in der Nacht","zeit","🌙"),
+  V("at the weekend","am Wochenende","zeit","🎉","There's no school at weekends."),
+  V("on Monday","am Montag","zeit","📅"),
+  V("on Mondays","montags, an Montagen","zeit","📅"),
+  V("after breakfast","nach dem Frühstück","zeit","🍳"),
+  V("till 12 o'clock","bis 12 Uhr","zeit","🕛","On Sundays I often sleep till 10 o'clock.",["till 12 o'clock","till twelve o'clock","till 12"]),
+  V("often","oft","zeit","🔁","We often do sport on Saturdays."),
+  V("near here","(hier) in der Nähe","zeit","📍","Is there a sports shop near here?"),
+  V("small","klein","mehr","🐭","big ↔ small"),
+  V("task","Aufgabe","mehr","📝"),
+  V("her","sie; ihr","mehr","👧","Look, there's Abby. Can you see her?"),
+  V("us","uns","mehr","👫","Please help us."),
+  V("no …","kein …, keine …","mehr","🚫","There's no school at weekends.",["no"]),
+  V("of course","natürlich, selbstverständlich","mehr","👍"),
+  V("away","weg, fort","mehr","👋","Go away!"),
+  V("mad","verrückt","mehr","🤪"),
+  V("so cool","so cool","mehr","😎","",["so cool"]),
+  V("pronunciation","Aussprache","mehr","🗣️"),
+  V("all","alles; alle","mehr","💯"),
+  V("…, you know.","…, weißt du.","mehr","💬","We're a big family, you know.",["you know"]),
+  V("Well, …","Nun, … / Also, … / Na ja, …","mehr","🤔","",["well"]),
+  V("he doesn't have time","er hat keine Zeit","mehr","⌛","",["he doesn't have time","he does not have time"]),
+  V("What's for lunch?","Was gibt es zum Mittagessen?","essen","🍽️","",["what's for lunch","what is for lunch"]),
+  V("roast beef","Roastbeef, Rinderbraten","essen","🥩"),
+  V("potato","Kartoffel","essen","🥔","one potato – two potatoes"),
+  V("yummy","lecker","essen","😋"),
+  V("vegetables","Gemüse","essen","🥦"),
+  V("soup","Suppe","essen","🍲"),
+  V("dessert","Nachtisch, Dessert","essen","🍮"),
+  V("fruit salad","Obstsalat","essen","🍓"),
+  V("ice cream","Eis, Eiscreme","essen","🍦"),
+  V("I'd like …","Ich hätte gern … / Ich möchte …","essen","🙋","",["i'd like","i would like"])
+];
+const VOK_TEST = VOKABELN.filter(w=>w.k!=="essen");
+
+/* =====================================================================
+   SCHREIBWERKSTATT – Bausteine
+   ===================================================================== */
+const PLAN_SLOTS = [
+  {id:"morgen", t:"🌅 In the morning", act:["wake up","get up","have a shower","have breakfast","feed the dog","feed the cat","go to school","text my friends","brush my teeth"]},
+  {id:"mittag", t:"🌤️ In the afternoon", act:["have lunch","do my homework","play football","go sailing","do sport","meet my friends","go for a walk","play games","read a book"]},
+  {id:"abend", t:"🌆 In the evening", act:["have dinner","watch TV","help my mum","help my dad","tidy my room","play with my brother","play with my sister","text my friends","read a book"]},
+  {id:"nacht", t:"🌙 At night / at the weekend", act:["go to bed","fall asleep","sleep till 10 o'clock","visit my grandma","go sailing","have a big breakfast","play in the garden"]}
+];
+const BAUSTEINE = [
+  ["Anfang", ["Hi, my name is ","I'm ten years old. ","I'm eleven years old. ","I live in ","This is my day: ","My mum / dad … "]],
+  ["Reihenfolge", ["First, ","Then ","After that, ","After breakfast, ","After school, ","Finally, "]],
+  ["Zeit", ["In the morning, ","In the afternoon, ","In the evening, ","At night, ","At the weekend, ","On Mondays, ","At 7 o'clock ","every day"]],
+  ["Wie oft?", ["always ","usually ","often ","sometimes ","never "]],
+  ["Verbinden", [" and "," but "," because "," with my friends"," with my family"]],
+  ["Schluss", ["I like my day because ","My favourite part of the day is ","At the weekend I don't ","That's my day! "]]
+];
+const MUSTER = {
+ ich:`Hi, my name is Lena and I'm ten years old. I live in Plymouth with my mum, my dad and my brother Paul.
+On school days I always wake up at half past six. First, I have a shower. Then I have breakfast with my family in the kitchen. My dad often makes pancakes – yummy! After breakfast, I feed our cat Mimi and I go to school with my friends.
+In the afternoon, I do my homework at my desk. After that, I usually meet my friends or I play football in the park. On Mondays, I go sailing.
+In the evening, we have dinner in the dining room. Then I watch TV in the living room or I text my friends. I never go to bed before nine o'clock. At night, I read a book in bed and then I fall asleep.
+I like my day because I have lots of time for my friends!`,
+ er:`This is my brother Paul. He is fourteen and he loves sport.
+Every morning, Paul wakes up at seven o'clock. He doesn't like mornings! He has a quick breakfast and then he goes to school by bike.
+After school, he usually plays football with his friends. On Tuesdays and Thursdays, he does karate. In the afternoon, he does his homework – but not always!
+In the evening, Paul has dinner with the family. After dinner, he often watches TV or he plays games in his bedroom. He never tidies his room. Mum always says: "Paul, your room is a mess!"
+At the weekend, Paul sleeps till twelve o'clock. Does he help in the house? No, he doesn't!`
+};
+
+/* =====================================================================
+   ICH-KANN-LISTE
+   ===================================================================== */
+const CHECK = [
+  "Ich weiß, wann ich das simple present benutze (Tagesablauf, Gewohnheiten).",
+  "Ich vergesse das -s bei he, she, it nicht – auch nicht bei Namen (Abby plays …).",
+  "Ich kann die Schreibregeln: watches, goes, does, tidies, plays, has.",
+  "Ich kann Sätze mit don't und doesn't verneinen – ohne s nach doesn't.",
+  "Ich kann Fragen mit Do … ? und Does … ? stellen.",
+  "Ich kann Kurzantworten geben: Yes, she does. / No, I don't.",
+  "Ich weiß, wo always, often, sometimes, never im Satz stehen.",
+  "Ich kann in / at / on bei Zeitangaben richtig benutzen.",
+  "Ich kenne die Wörter für Zimmer, Möbel und Familienmitglieder.",
+  "Ich kann einen kurzen Text über meinen Tag schreiben (ca. 60–100 Wörter).",
+  "Ich kann über den Tag einer anderen Person schreiben (he / she + s!)."
+];
+
+/* =====================================================================
+   PROGRAMM – ab hier nur ändern, wenn man sich mit JavaScript auskennt
+   ===================================================================== */
+const app = document.getElementById("app");
+const PREFIX = "en5-unit2-";
+const store = {
+  get(k){ try{ return JSON.parse(localStorage.getItem(PREFIX+k)); }catch(e){ return null; } },
+  set(k,v){ try{ localStorage.setItem(PREFIX+k, JSON.stringify(v)); }catch(e){} }
+};
+function esc(s){ return String(s).replace(/[&<>"]/g, c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c])); }
+function shuffle(a){ a=a.slice(); for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]];} return a; }
+function pick(a){ return a[Math.floor(Math.random()*a.length)]; }
+function auswahl(a,n){ const idx=shuffle(a.map((_,i)=>i)).slice(0,n).sort((x,y)=>x-y); return idx.map(i=>a[i]); }
+const cap = s => s ? s.charAt(0).toUpperCase()+s.slice(1) : s;
+const nachOben = ()=>window.scrollTo(0,0);
+const ohneHTML = s => String(s).replace(/<[^>]*>/g,"").replace(/&nbsp;/g," ");
+const fmt = n => (Math.round(n*10)/10).toString().replace(".",",");
+TOPICS.forEach(t=>t.items.forEach((q,i)=>q.id=t.id+"-"+i));
+const ITEM_BY_ID = {}; TOPICS.forEach(t=>t.items.forEach(q=>ITEM_BY_ID[q.id]=q));
+const GRAMMATIK = ["s","schreibung","nicht","fragen","zeit"];
+
+/* ---------- Vorlesen (Sprachausgabe des Browsers) ---------- */
+const KANN_HOEREN = "speechSynthesis" in window && typeof SpeechSynthesisUtterance!=="undefined";
+let STIMME = null;
+function stimmeWaehlen(){ try{ const v=speechSynthesis.getVoices(); STIMME = v.find(x=>/en[-_]GB/i.test(x.lang)) || v.find(x=>/^en/i.test(x.lang)) || null; }catch(e){} }
+if(KANN_HOEREN){ stimmeWaehlen(); speechSynthesis.onvoiceschanged = stimmeWaehlen; }
+function sag(t, rate){
+  if(!KANN_HOEREN) return;
+  const txt = String(t).replace(/\(to\)\s*/g,"").replace(/\bsb\.\s*/g,"somebody ").replace(/\bsth\./g,"something").replace(/…|\.\.\./g,"").replace(/\(pl\)/g,"");
+  const u = new SpeechSynthesisUtterance(txt); u.lang="en-GB"; if(STIMME) u.voice=STIMME; u.rate=rate||0.85;
+  speechSynthesis.cancel(); speechSynthesis.speak(u);
+}
+const hoerBtn = (t,label) => KANN_HOEREN ? `<button class="hoer" type="button" data-say="${esc(t)}" title="Anhören" aria-label="Anhören: ${esc(t)}">🔊${label?" "+label:""}</button>` : "";
+document.addEventListener("click", e=>{ const b=e.target.closest("[data-say]"); if(b){ e.preventDefault(); e.stopPropagation(); sag(b.dataset.say); } }, true);
+
+/* ---------- Vergleichen von Antworten ---------- */
+function norm(s){
+  s = " "+String(s).toLowerCase()+" ";
+  s = s.replace(/[’‘`´]/g,"'").replace(/[“”„"«»]/g," ");
+  s = s.replace(/\bcan't\b/g,"can not").replace(/\bcannot\b/g,"can not").replace(/\bwon't\b/g,"will not")
+       .replace(/n't\b/g," not").replace(/'m\b/g," am").replace(/'re\b/g," are").replace(/'ll\b/g," will")
+       .replace(/\b(he|she|it|that|what|there|who|where)'s\b/g,"$1 is").replace(/\blet's\b/g,"let us").replace(/\bi'd\b/g,"i would");
+  s = s.replace(/…|\.\.\./g," ").replace(/[.,!?;:()]/g," ").replace(/\s+/g," ").trim();
+  return s;
+}
+function expand(p){
+  let out=[""]; const re=/\{([^}]*)\}|([^{]+)/g; let m;
+  while((m=re.exec(p))){ if(m[2]!=null){ const t=m[2]; out=out.map(o=>o+t); } else { const alts=m[1].split("|"); out=out.flatMap(o=>alts.map(a=>o+a)); } }
+  return out;
+}
+function lev(a,b){ const m=a.length,n=b.length; if(Math.abs(m-n)>3) return 9; const d=[]; for(let i=0;i<=m;i++){d[i]=[i];} for(let j=1;j<=n;j++) d[0][j]=j;
+  for(let i=1;i<=m;i++) for(let j=1;j<=n;j++) d[i][j]=Math.min(d[i-1][j]+1,d[i][j-1]+1,d[i-1][j-1]+(a[i-1]===b[j-1]?0:1)); return d[m][n]; }
+
+/* ---------- Verbformen ---------- */
+const VERBEN = ("wake get have go play watch read eat drink sleep feed text make like love live sit run swim help do meet walk tidy cook take come sing dance listen ride brush wash write study work start finish leave catch fly buy need want know think say see look clean open close sail visit call talk fall stay use learn put find wear hate enjoy chat draw paint jump climb carry cry hurry try practise fix kiss miss teach push hope win lose stand wait thank answer ask laugh smile shout tell give bring show rain sound").split(" ");
+function dritte(v){ if(v==="have") return "has"; if(v==="do") return "does"; if(v==="go") return "goes"; if(/(s|sh|ch|x|z)$/.test(v)) return v+"es"; if(/[^aeiou]y$/.test(v)) return v.slice(0,-1)+"ies"; return v+"s"; }
+const DRITTE={}, GRUND={}, FALSCH={};
+VERBEN.forEach(v=>{ DRITTE[v]=dritte(v); GRUND[dritte(v)]=v; });
+VERBEN.forEach(v=>{ const r=DRITTE[v]; [v+"s", v+"es", v.replace(/y$/,"ies")].forEach(f=>{ if(f!==r && f!==v && !GRUND[f] && !DRITTE[f]) FALSCH[f]=r; }); });
+Object.assign(FALSCH,{haves:"has", dos:"does", gos:"goes", doese:"does"});
+function regelFuer(w){
+  if(w==="has") return "(have → has)"; if(w==="goes"||w==="does") return "(go → goes, do → does)";
+  if(/ies$/.test(w)) return "(Mitlaut + y → ies)"; if(/[aeiou]ys$/.test(w)) return "(Selbstlaut + y → nur s)";
+  if(/(s|sh|ch|x|z)es$/.test(w)) return "(nach s, sh, ch, x → es)"; return "";
+}
+function diagnose(u, e){
+  if(!u) return "Du hast noch nichts eingegeben.";
+  const tips=[];
+  if(/\b(doesnt|dont|isnt|arent|cant|wont|didnt)\b/.test(u)){ tips.push("Denk an den <b>Apostroph</b>: doesn<b>'</b>t, don<b>'</b>t, isn<b>'</b>t, can<b>'</b>t."); u = norm(u.replace(/\b(does|do|is|are|did)nt\b/g,"$1n't").replace(/\bcant\b/g,"can't").replace(/\bwont\b/g,"won't")); }
+  const uw=u.split(" "), ew=e.split(" ");
+  if(/\bnot\b/.test(u) && !/\b(do|does|did|is|am|are|can|was|were|will)\s+not\b/.test(u) && /\b(do|does) not\b/.test(e))
+    tips.push("Für die Verneinung brauchst du <b>don't</b> oder <b>doesn't</b> + Grundform – nicht einfach „not“.");
+  if(/^(do|does)\b/.test(e) && !/^(do|does)\b/.test(u) && ew.length>3)
+    tips.push("Fragen im simple present beginnen mit <b>Do</b> oder <b>Does</b> (nicht wie im Deutschen mit dem Verb).");
+  if(uw.length===ew.length){
+    for(let i=0;i<uw.length;i++){
+      const a=uw[i], b=ew[i]; if(a===b) continue;
+      const davor = ew.slice(Math.max(0,i-3),i);
+      if(FALSCH[a]===b) tips.push(`<b>${esc(a)}</b> ist falsch geschrieben – richtig: <b>${b}</b> ${regelFuer(b)}`);
+      else if(GRUND[b]===a) tips.push(`Bei <b>he, she, it</b> (oder einem Namen) muss das <b>-s</b> mit: <b>${b}</b> statt <i>${esc(a)}</i>.`);
+      else if(GRUND[a]===b || (FALSCH[a] && GRUND[FALSCH[a]]===b)){
+        if(davor.includes("does")||davor.includes("do")) tips.push(`Nach <b>does / doesn't / don't</b> steht die <b>Grundform</b> ohne s: <b>${b}</b>. Das s ist schon zu does gehüpft! 🐍`);
+        else tips.push(`Hier gehört <b>kein -s</b> hin: <b>${b}</b>. Bei I, you, we, they (und zwei Personen) hat das s frei.`);
+      }
+      else if(a==="do"&&b==="does") tips.push("Bei <b>he, she, it</b> (und Namen) heißt es <b>does</b> / <b>doesn't</b>.");
+      else if(a==="does"&&b==="do") tips.push("Bei <b>I, you, we, they</b> heißt es <b>do</b> / <b>don't</b>.");
+      else if(["in","at","on"].includes(a)&&["in","at","on"].includes(b)) tips.push(`Hier passt <b>${b}</b>, nicht <i>${esc(a)}</i>. (in the morning · at night · at the weekend · on Monday · at 7 o'clock)`);
+      else if(["me","him","her","us","them","it","you","he","she","we","they","i","his"].includes(a) && ["me","him","her","us","them","it","you","he","she","we","they","i"].includes(b)) tips.push(`Überlege: Wer ist gemeint? Hier passt <b>${b}</b>.`);
+      else if(["yes","no"].includes(a)===false && lev(a,b)<=2 && b.length>3) tips.push(`Schau dir <i>${esc(a)}</i> noch mal genau an – achte auf die Schreibung.`);
+    }
+  }
+  if(tips.length===0 && uw.length===ew.length && uw.slice().sort().join(" ")===ew.slice().sort().join(" "))
+    tips.push("Alle Wörter stimmen – aber die <b>Reihenfolge</b> nicht. Tipp: always/often/never stehen <b>vor</b> dem Verb, bei Fragen kommt do/does nach vorne.");
+  if(tips.length===0 && ew.length>uw.length && ew.some(w=>w==="does"||w==="do") && !uw.some(w=>w==="does"||w==="do"))
+    tips.push("Hier fehlt <b>do</b> oder <b>does</b>.");
+  return [...new Set(tips)].join("<br>");
+}
+
+/* ---------- Lob & Konfetti ---------- */
+const LOB = ["Super! 🎉","Klasse! ⭐","Richtig! 👍","Spitze! 🚀","Toll gemacht! 🌟","Yes! Great! 🎉","Perfect! 💯","Well done! 👏"];
+function konfetti(){ const z=["🎉","⭐","🌟","🎊","✨","🐍"]; for(let i=0;i<26;i++){ const s=document.createElement("span"); s.className="konfetti"; s.textContent=pick(z); s.style.left=Math.random()*100+"vw"; s.style.animationDelay=(Math.random()*0.8)+"s"; document.body.appendChild(s); setTimeout(()=>s.remove(),3200); } }
+
+/* ---------- Fehlerliste & Vokabel-Boxen ---------- */
+function merkeFehler(q, sc){
+  const id = q.id || (q.w ? "v:"+q.w.en : null); if(!id) return;
+  let f = store.get("fehler")||[];
+  if(sc<1){ if(!f.includes(id)) f.push(id); } else f = f.filter(x=>x!==id);
+  store.set("fehler", f);
+  if(q.w){ const b=store.get("boxen")||{}; b[q.w.en] = sc>=1 ? Math.min(3,(b[q.w.en]||0)+1) : 0; store.set("boxen",b); }
+}
+
+/* =====================================================================
+   AUFGABEN DARSTELLEN UND PRÜFEN
+   ===================================================================== */
+const ART = {mc:"Wähle die richtige Antwort", gap:"Fülle die Lücken", tr:"Schreibe den ganzen Satz", ord:"Bringe die Wörter in die richtige Reihenfolge", match:"Ordne zu", sort:"Ordne zu", voc:"Wie heißt das auf Englisch?"};
+function satzZeichen(s){ return /^(do|does|where|what|when|who|how|why|is|are|can)\b/i.test(s.trim()) ? s.trim()+"?" : s.trim()+"."; }
+function ordText(tiles){ return tiles.join(" ").replace(/\s+([?.!,])/g,"$1"); }
+function loesungText(q){
+  switch(q.t){
+    case "mc": return q.o[0];
+    case "gap": return q.l.replace(/\{([^}]*)\}/g,(m,inh)=>"<b>"+inh.split("#")[0].split("|")[0]+"</b>").replace(/\n/g,"<br>");
+    case "tr": return "<b>"+esc(satzZeichen(cap(expand(q.a[0])[0])))+"</b>";
+    case "ord": return "<b>"+esc(ordText(q.tiles))+"</b>";
+    case "match": return q.pairs.map(p=>`${p[0]} → <b>${p[1]}</b>`).join(" · ");
+    case "sort": return q.cats.map((c,ci)=>`${c}: <b>${q.items.filter(x=>x[1]===ci).map(x=>x[0]).join(", ")}</b>`).join(" · ");
+    case "voc": return `<b>${esc(q.w.en)}</b>`;
+  }
+  return "";
+}
+function vokAntworten(w){
+  const basis = [w.en.replace(/\(to\)\s*/g,"").replace(/\s*\(to\)/g,""), w.en.replace(/\(to\)/g,"to")];
+  return [...new Set([...basis, ...(w.a||[])].map(norm))];
+}
+
+function renderItem(root, q, kopf, test, done){
+  let versuch=0, a1=null, fertig=false;
+  let T;
+  if(q.t==="mc") T = typMC(q, test);
+  else if(q.t==="gap") T = typGap(q);
+  else if(q.t==="tr") T = typTr(q);
+  else if(q.t==="ord") T = typOrd(q);
+  else if(q.t==="match") T = typMatch(q);
+  else if(q.t==="sort") T = typSort(q);
+  else if(q.t==="voc") T = typVoc(q);
+  root.innerHTML = kopf + `<div class="frage">
+      <div class="art">${q.art || ART[q.t]}</div>
+      ${q.q?`<div class="q">${q.q}</div>`:""}
+      ${T.html}
+      <div class="no-print" style="margin-top:12px">${(q.t==="mc" && !test)?"":`<button class="btn orange" id="chk" type="button">${test?"Antwort speichern ▶":"Prüfen ✔"}</button>`}</div>
+      <div id="fb" aria-live="polite"></div></div>`;
+  const fb = root.querySelector("#fb"), chk = root.querySelector("#chk");
+  T.init(root, auswerten);
+  if(chk) chk.onclick = auswerten;
+  function abschluss(sc, kopfzeile, klasse, extra){
+    fertig = true; if(chk) chk.style.display="none"; T.lock();
+    fb.innerHTML = `<div class="fb ${klasse}"><h4>${kopfzeile}</h4>${extra}
+      <div class="weiter"><button class="btn" id="nx" type="button">Weiter ▶</button></div></div>`;
+    const nx = fb.querySelector("#nx"); nx.focus({preventScroll:true});
+    nx.onclick = ()=>{ merkeFehler(q, sc); done(sc, {antwort:T.antwort(), loesung:loesungText(q)}); };
+  }
+  function auswerten(){
+    if(fertig) return;
+    const r = T.check(); versuch++;
+    if(test){ fertig=true; T.lock(); merkeFehler(q, r.anteil); done(r.anteil, {antwort:T.antwort(), loesung:loesungText(q)}); return; }
+    const regel = q.e ? `<div class="abs regel"><b class="t">💡 Darum:</b>${q.e}</div>` : "";
+    if(r.anteil===1){
+      const sc = versuch===1 ? 1 : a1 + (1-a1)/2;
+      abschluss(sc, versuch===1 ? pick(LOB) : "Jetzt stimmt's! 👍", "ok", regel + (q.w&&q.w.ex?`<div class="abs regel"><b class="t">Beispiel:</b><span class="en">${esc(q.w.ex)}</span> ${hoerBtn(q.w.ex)}</div>`:""));
+    } else if(versuch===1){
+      a1 = r.anteil; T.retry();
+      fb.innerHTML = `<div class="fb halb"><h4>${r.anteil>0?"Fast! Ein Teil stimmt schon.":"Noch nicht ganz …"} Versuch es noch einmal! 💪</h4>
+        ${r.tips?`<div class="abs tipp"><b class="t">🔎 Tipp:</b>${r.tips}</div>`:""}</div>`;
+    } else {
+      const sc = a1 + (r.anteil-a1)/2;
+      T.zeigLoesung();
+      abschluss(sc, r.anteil>0 ? "Teilweise richtig – schau dir die Lösung an:" : "Schade! So ist es richtig:", "nein",
+        `<div class="abs loesung"><b class="t">✔ Lösung:</b>${loesungText(q)}</div>${regel}`);
+    }
+  }
+}
+
+/* --- Multiple Choice --- */
+function typMC(q, test){
+  const reihe = ["right","wrong"];
+  const opts = q.fix ? q.o.slice().sort((a,b)=>reihe.indexOf(a)-reihe.indexOf(b)) : shuffle(q.o);
+  let gew = null; let root, aus;
+  return {
+    html: `<div class="opts ${opts.length===2?"zwei-sp":""}">${opts.map((o,i)=>`<button class="opt" type="button" data-i="${i}">${o}</button>`).join("")}</div>`,
+    init(r, auswerten){ root=r; aus=auswerten; root.querySelectorAll(".opt").forEach(b=>b.onclick=()=>{
+      if(b.disabled) return; root.querySelectorAll(".opt").forEach(x=>x.classList.remove("gewaehlt")); b.classList.add("gewaehlt"); gew = opts[+b.dataset.i];
+      if(!test) aus(); }); },
+    check(){ const ok = gew===q.o[0];
+      if(!test){ const b=[...root.querySelectorAll(".opt")].find(x=>opts[+x.dataset.i]===gew); if(b){ b.classList.remove("gewaehlt"); b.classList.add(ok?"richtig":"falsch"); if(!ok) b.disabled=true; } }
+      return {anteil: ok?1:0, tips: ok?"":(gew==null?"Wähle eine Antwort aus.":"")}; },
+    retry(){}, lock(){ root.querySelectorAll(".opt").forEach(b=>b.disabled=true); },
+    zeigLoesung(){ root.querySelectorAll(".opt").forEach(b=>{ if(opts[+b.dataset.i]===q.o[0]) b.classList.add("richtig"); }); },
+    antwort(){ return gew==null?"–":gew; }
+  };
+}
+/* --- Lückentext --- */
+function typGap(q){
+  const gaps=[]; let root;
+  let html = q.l.replace(/\{([^}]*)\}/g,(m,inh)=>{
+    const [ans,hint]=inh.split("#"); const alts=ans.split("|"); const i=gaps.length; gaps.push({alts,hint});
+    const len = Math.max(...alts.map(a=>a.length), 4);
+    return `<input class="luecke" data-g="${i}" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" style="width:${Math.min(len*0.62+1.6,15)}em" aria-label="Lücke ${i+1}${hint?" – "+esc(hint):""}">${hint?` <span class="mini">(${esc(hint)})</span>`:""}<span class="loes" data-l="${i}"></span>`;
+  });
+  html = `<div class="lueckentext"><p>${html.replace(/\n/g,"</p><p>")}</p></div>`;
+  const inputs = ()=>[...root.querySelectorAll("input.luecke")];
+  return {
+    html,
+    init(r, aus){ root=r; const ins=inputs();
+      ins.forEach((inp,i)=>inp.addEventListener("keydown",e=>{ if(e.key==="Enter"){ e.preventDefault();
+        const nxt = ins.slice(i+1).find(x=>!x.readOnly && !x.value.trim()); if(nxt) nxt.focus(); else aus(); } }));
+      if(ins.length && ins.length<6) ins[0].focus({preventScroll:true}); },
+    check(){ let ok=0; const tips=[];
+      inputs().forEach((inp,i)=>{ const g=gaps[i]; const v=norm(inp.value);
+        const r = g.alts.map(norm).includes(v); inp.classList.toggle("richtig",r); inp.classList.toggle("falsch",!r);
+        if(r){ ok++; inp.readOnly=true; } else { const d=diagnose(v, norm(g.alts[0])); if(d) tips.push((gaps.length>1?`Lücke ${i+1}: `:"")+d); } });
+      return {anteil: ok/gaps.length, tips: [...new Set(tips)].slice(0,4).join("<br>")}; },
+    retry(){ const f=inputs().find(x=>x.classList.contains("falsch")); if(f){ f.focus(); f.select(); } },
+    lock(){ inputs().forEach(i=>i.readOnly=true); },
+    zeigLoesung(){ inputs().forEach((inp,i)=>{ if(inp.classList.contains("falsch")) root.querySelector(`[data-l="${i}"]`).innerHTML=` <span class="loes">✔ ${esc(gaps[i].alts[0])}</span>`; }); },
+    antwort(){ return inputs().map(i=>i.value.trim()||"–").join(" · "); }
+  };
+}
+/* --- ganzer Satz --- */
+function typTr(q){
+  let root; const kand = [...new Set(q.a.flatMap(expand).map(norm))];
+  return {
+    html: `${q.pre?`<div class="vorgabe ${q.fehler?"fehler":""}">${q.fehler?"❌ ":""}${q.pre}</div>`:""}
+      <input class="satz" id="satz" autocomplete="off" autocapitalize="sentences" autocorrect="off" spellcheck="false" placeholder="Schreibe hier den ganzen Satz …" aria-label="Deine Antwort">`,
+    init(r, aus){ root=r; const i=root.querySelector("#satz"); i.focus({preventScroll:true}); i.addEventListener("keydown",e=>{ if(e.key==="Enter"){ e.preventDefault(); aus(); } }); },
+    check(){ const inp=root.querySelector("#satz"); const v=norm(inp.value); const ok=kand.includes(v);
+      inp.classList.toggle("richtig",ok); inp.classList.toggle("falsch",!ok);
+      let tips=""; if(!ok){ const best = kand.slice().sort((a,b)=>lev(v,a)-lev(v,b))[0]; tips = diagnose(v,best);
+        if(!tips && q.fehler && norm(q.pre)===v) tips="Du hast den Satz nur abgeschrieben – es ist ein <b>Fehler</b> darin versteckt!"; }
+      return {anteil: ok?1:0, tips}; },
+    retry(){ const i=root.querySelector("#satz"); i.focus(); },
+    lock(){ root.querySelector("#satz").readOnly=true; },
+    zeigLoesung(){}, antwort(){ return root.querySelector("#satz").value.trim()||"–"; }
+  };
+}
+/* --- Wörter ordnen --- */
+function typOrd(q){
+  let root; let quelle = shuffle(q.tiles.map((t,i)=>({t,i}))); if(quelle.map(x=>x.t).join(" ")===q.tiles.join(" ")) quelle.reverse();
+  let ziel = [];
+  const kand = [ordText(q.tiles), ...(q.a||[])].map(norm);
+  function zeichne(){
+    const z=root.querySelector("#ziel"), s=root.querySelector("#quelle");
+    z.innerHTML = ziel.length ? ziel.map((x,k)=>`<button class="tile" type="button" data-z="${k}">${esc(x.t)}</button>`).join("") : `<span class="leer">Tippe die Wörter in der richtigen Reihenfolge an …</span>`;
+    s.innerHTML = quelle.map((x,k)=>`<button class="tile" type="button" data-q="${k}">${esc(x.t)}</button>`).join("") || `<span class="leer">✔ alle Wörter benutzt</span>`;
+    z.querySelectorAll("[data-z]").forEach(b=>b.onclick=()=>{ if(root.dataset.lock) return; quelle.push(ziel.splice(+b.dataset.z,1)[0]); zeichne(); });
+    s.querySelectorAll("[data-q]").forEach(b=>b.onclick=()=>{ if(root.dataset.lock) return; ziel.push(quelle.splice(+b.dataset.q,1)[0]); zeichne(); });
+  }
+  return {
+    html: `<div class="zone ziel" id="ziel"></div><div class="zone" id="quelle"></div>`,
+    init(r){ root=r; delete root.dataset.lock; zeichne(); },
+    check(){ const satz = ordText(ziel.map(x=>x.t)); const ok = quelle.length===0 && kand.includes(norm(satz));
+      root.querySelector("#ziel").style.borderColor = ok?"var(--gruen)":"var(--rot)";
+      let tips = quelle.length ? "Benutze <b>alle</b> Wörter." : diagnose(norm(satz), kand[0]);
+      return {anteil: ok?1:0, tips}; },
+    retry(){}, lock(){ root.dataset.lock="1"; }, zeigLoesung(){},
+    antwort(){ return ordText(ziel.map(x=>x.t))||"–"; }
+  };
+}
+/* --- Zuordnen (Auswahllisten) --- */
+function typMatch(q){
+  let root; const rechts = shuffle(q.pairs.map(p=>p[1]));
+  return {
+    html: `<table class="grid">${q.pairs.map((p,i)=>`<tr><td><b>${esc(p[0])}</b></td><td><select class="luecke" data-m="${i}" style="width:auto;min-width:10em"><option value="">– wählen –</option>${rechts.map(r=>`<option>${esc(r)}</option>`).join("")}</select> <span class="loes" data-l="${i}"></span></td></tr>`).join("")}</table>`,
+    init(r){ root=r; },
+    check(){ let ok=0; root.querySelectorAll("select").forEach((s,i)=>{ const r=s.value===q.pairs[i][1]; s.classList.toggle("richtig",r); s.classList.toggle("falsch",!r); if(r){ ok++; s.disabled=true; } });
+      return {anteil: ok/q.pairs.length, tips: ok<q.pairs.length?"Die rot markierten Zuordnungen stimmen noch nicht.":""}; },
+    retry(){}, lock(){ root.querySelectorAll("select").forEach(s=>s.disabled=true); },
+    zeigLoesung(){ root.querySelectorAll("select").forEach((s,i)=>{ if(s.classList.contains("falsch")) root.querySelector(`[data-l="${i}"]`).innerHTML=`<span class="loes">✔ ${esc(q.pairs[i][1])}</span>`; }); },
+    antwort(){ return [...root.querySelectorAll("select")].map((s,i)=>q.pairs[i][0]+" → "+(s.value||"–")).join(" · "); }
+  };
+}
+/* --- Sortieren --- */
+function typSort(q){
+  let root; const items = shuffle(q.items); const wahl = items.map(()=>null);
+  return {
+    html: `<div>${items.map((it,i)=>`<div class="sortzeile"><span class="wort">${esc(it[0])} ${q.say?hoerBtn(it[0]):""}</span>${q.cats.map((c,ci)=>`<button type="button" class="knopf" data-i="${i}" data-c="${ci}">${esc(c)}</button>`).join("")}</div>`).join("")}</div>`,
+    init(r){ root=r; root.querySelectorAll(".knopf").forEach(b=>b.onclick=()=>{ if(b.disabled) return; const i=+b.dataset.i; wahl[i]=+b.dataset.c;
+      root.querySelectorAll(`.knopf[data-i="${i}"]`).forEach(x=>{ x.classList.toggle("an", x===b); x.classList.remove("falsch"); }); }); },
+    check(){ let ok=0; items.forEach((it,i)=>{ const r = wahl[i]===it[1];
+        root.querySelectorAll(`.knopf[data-i="${i}"]`).forEach(x=>{ x.classList.remove("an"); if(+x.dataset.c===wahl[i]) x.classList.add(r?"richtig":"falsch"); if(r) x.disabled=true; });
+        if(r) ok++; });
+      return {anteil: ok/items.length, tips: ok<items.length ? (wahl.includes(null)?"Ordne <b>alle</b> Wörter zu. ":"")+"Die rot markierten stimmen noch nicht." : ""}; },
+    retry(){}, lock(){ root.querySelectorAll(".knopf").forEach(b=>b.disabled=true); },
+    zeigLoesung(){ items.forEach((it,i)=>root.querySelectorAll(`.knopf[data-i="${i}"]`).forEach(x=>{ if(+x.dataset.c===it[1]) x.classList.add("richtig"); })); },
+    antwort(){ return items.map((it,i)=>it[0]+": "+(wahl[i]==null?"–":q.cats[wahl[i]])).join(" · "); }
+  };
+}
+/* --- Vokabel schreiben --- */
+function typVoc(q){
+  let root; const ok = vokAntworten(q.w);
+  return {
+    html: q.hoer ? `<div class="vorgabe" style="text-align:center"><button class="btn" type="button" data-say="${esc(q.w.en)}">🔊 Anhören</button><br><span class="mini">Hör zu und schreibe das englische Wort / den Ausdruck.</span></div>
+        <input class="satz" id="satz" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" placeholder="englisch …">`
+      : `<div class="vorgabe">${q.w.i} ${esc(q.w.de)}</div><input class="satz" id="satz" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" placeholder="englisch …">`,
+    init(r, aus){ root=r; const i=root.querySelector("#satz"); i.focus({preventScroll:true}); i.addEventListener("keydown",e=>{ if(e.key==="Enter"){ e.preventDefault(); aus(); } }); if(q.hoer) setTimeout(()=>sag(q.w.en),300); },
+    check(){ const inp=root.querySelector("#satz"); const v=norm(inp.value); const r=ok.includes(v);
+      inp.classList.toggle("richtig",r); inp.classList.toggle("falsch",!r);
+      let tips=""; if(!r){ const d=Math.min(...ok.map(o=>lev(v,o)));
+        if(!v) tips="Schreib etwas hinein – raten ist erlaubt!";
+        else if(d<=2) tips=`Fast! Nur ${d===1?"ein Buchstabe":"zwei Buchstaben"} ${d===1?"ist":"sind"} falsch. Achte genau auf die Schreibung.`;
+        else tips = q.hoer ? "Hör noch einmal genau hin. 🔊" : `Tipp: Das Wort beginnt mit <b>${esc(q.w.en.replace(/\(to\)\s*/,"").charAt(0))}…</b>`; }
+      return {anteil: r?1:0, tips}; },
+    retry(){ root.querySelector("#satz").focus(); },
+    lock(){ root.querySelector("#satz").readOnly=true; },
+    zeigLoesung(){}, antwort(){ return root.querySelector("#satz").value.trim()||"–"; }
+  };
+}
+
+/* =====================================================================
+   QUIZ-ABLAUF
+   ===================================================================== */
+let S = null; let timer = null;
+function stopAlles(){ if(timer){ clearInterval(timer); timer=null; } document.onkeydown=null; document.body.classList.remove("druck-schreib"); if(KANN_HOEREN) try{speechSynthesis.cancel();}catch(e){} }
+function startQuiz(list, title, id, opt){
+  stopAlles(); opt=opt||{};
+  S = {list, title, id, test:!!opt.test, kontext:opt.kontext||"", zurueck:opt.zurueck||home, i:0, score:0, log:[]};
+  renderQ(); nachOben();
+}
+function renderQ(){
+  const q = S.list[S.i]; const n=S.list.length;
+  const kopf = `<h2>${S.test?"🏆 ":""}${esc(S.title)}</h2>
+    <div class="leiste"><span>Aufgabe ${S.i+1} von ${n}</span><div class="balken"><div style="width:${S.i/n*100}%"></div></div><span>${S.test?"":fmt(S.score)+" P."}</span></div>
+    ${S.kontext?`<details class="lesetext" ${n>1?"open":""} style="margin-bottom:12px"><summary><b>📖 Text</b> (zum Auf- und Zuklappen) ${hoerBtn(ohneHTML(S.kontext),"vorlesen")}</summary><div style="margin-top:8px">${S.kontext}</div></details>`:""}`;
+  renderItem(app, q, kopf, S.test, (sc, info)=>{
+    S.score += sc; S.log.push({q, sc, info});
+    if(S.i < n-1){ S.i++; renderQ(); if(!S.kontext) nachOben(); } else ergebnis();
+  });
+}
+function note(p){ return p>=92?"1":p>=81?"2":p>=67?"3":p>=50?"4":p>=30?"5":"6"; }
+function sterne(p){ return p>=90?3:p>=75?2:p>=50?1:0; }
+function sterneHTML(n){ return "⭐".repeat(n)+"☆".repeat(3-n); }
+function ergebnis(){
+  const n=S.list.length; const p=Math.round(S.score/n*100);
+  if(S.id){ const alt=store.get("best-"+S.id); if(alt==null||p>alt) store.set("best-"+S.id,p); }
+  if(S.test){ const h=store.get("testlog")||[]; h.push({d:new Date().toLocaleDateString("de-DE"), p}); store.set("testlog",h.slice(-10)); }
+  const fehler = S.log.filter(x=>x.sc<1);
+  const spruch = p>=90?"Ausgezeichnet! Du bist ein echter Profi! 🏆":p>=75?"Sehr gut! Nur noch ein paar Kleinigkeiten. 💪":p>=50?"Gut gemacht! Übe die Fehler noch einmal. 🙂":"Nicht aufgeben! Lies dir die Regeln noch einmal durch und versuch es erneut. 🍀";
+  app.innerHTML = `<div class="ergebnis intro"><h2>${S.test?"🏆 Dein Testergebnis":"Geschafft! 🎉"}</h2>
+    <div class="sterne">${sterneHTML(sterne(p))}</div><div class="gross">${p} %</div>
+    <p>${fmt(S.score)} von ${n} Punkten · ${spruch}</p>
+    ${S.test?`<p><b>Ungefähre Note: ${note(p)}</b><br><span class="mini">(nur eine grobe Orientierung – deine Lehrkraft bewertet vielleicht anders)</span></p>`:""}
+    <div class="no-print">
+      ${fehler.length?`<button class="btn orange" id="fw">🔁 Nur die Fehler üben (${fehler.length})</button>`:""}
+      <button class="btn" id="nochmal">Nochmal</button><button class="btn zweit" id="zur">Zurück</button></div></div>
+    ${fehler.length?`<h3>${S.test?"Hier lagst du daneben":"Das solltest du dir noch einmal ansehen"}:</h3>`+fehler.map(x=>`<div class="review ${x.sc>0?"halb":"nein"}">
+      <span class="mini">${ART[x.q.t]}${x.q.q?": "+esc(ohneHTML(x.q.q)).slice(0,140):""}</span>
+      ${x.q.pre?`<div><i>${esc(ohneHTML(x.q.pre))}</i></div>`:""}
+      ${x.q.t==="voc"?`<div><i>${esc(x.q.w.de)}</i></div>`:""}
+      <div>Deine Antwort: <span style="color:var(--rot)">${esc(x.info.antwort)}</span></div>
+      <div>Richtig: ${x.info.loesung}</div>${x.q.e?`<div class="mini">💡 ${x.q.e}</div>`:""}</div>`).join(""):""}
+    ${S.test && fehler.length===0?`<p style="text-align:center">Kein einziger Fehler – wow! 🌟</p>`:""}`;
+  if(p>=90) konfetti();
+  const alt = S;
+  document.getElementById("nochmal").onclick=()=>{ if(alt.test) startTest(); else startQuiz(alt.list.map(q=>q), alt.title, alt.id, {kontext:alt.kontext, zurueck:alt.zurueck}); };
+  document.getElementById("zur").onclick=()=>alt.zurueck();
+  const fw=document.getElementById("fw"); if(fw) fw.onclick=()=>startQuiz(fehler.map(x=>x.q), "Fehler üben", null, {kontext:alt.kontext, zurueck:alt.zurueck});
+  nachOben();
+}
+
+/* =====================================================================
+   STARTSEITE
+   ===================================================================== */
+function home(){
+  stopAlles(); S=null;
+  const best = id => store.get("best-"+id);
+  const st = id => { const b=best(id); return b!=null?`<span class="sterne-k">${sterneHTML(sterne(b))}</span><span class="best">Bestes Ergebnis: ${b} %</span>`:`<span class="sterne-k" style="opacity:.45">☆☆☆</span>`; };
+  const alle = [...TOPICS.map(t=>t.id), ...LUECKEN.map(x=>"luecke-"+x.id), ...LESEN.map(x=>"lesen-"+x.id), "test"];
+  const gesamt = Math.round(alle.reduce((s,id)=>s+(best(id)||0),0)/alle.length);
+  const fehler = (store.get("fehler")||[]).filter(id=>ITEM_BY_ID[id]||(id.startsWith("v:")&&VOKABELN.some(w=>"v:"+w.en===id)));
+  const boxen = store.get("boxen")||{}; const sicher = VOKABELN.filter(w=>(boxen[w.en]||0)>=2).length;
+  let h = `<div class="intro"><div class="hero"><div class="maskottchen" aria-hidden="true">🐍</div>
+      <div class="sprechblase">Hi, I'm Sid, the s-snake! Hier übst du alles für <b>Unit 2 „Homes and families“</b>. Und denk immer an mich: <b>He, she, it – das s muss mit!</b></div></div>
+      <div class="gesamt"><span>Dein Fortschritt:</span><div class="balken"><div style="width:${gesamt}%"></div></div><b>${gesamt} %</b></div>
+      <details style="margin-top:10px"><summary><b>🗺️ So gehst du am besten vor</b></summary><ol class="eng">
+        <li>Lies den <b>Merkzettel</b> (oder die Infoblätter).</li><li>Übe die <b>Grammatik-Themen 1–5</b> der Reihe nach.</li>
+        <li>Lerne jeden Tag <b>10 Minuten Vokabeln</b> im Vokabeltrainer.</li><li>Mach die <b>Lückentexte</b> und <b>Lesetexte</b>.</li>
+        <li>Schreib in der <b>Schreibwerkstatt</b> deinen Text „My day“.</li><li>Schreib den <b>Abschlusstest</b> und wiederhole danach deine <b>Fehler</b>.</li></ol></details></div>
+
+    <div class="abschnitt-titel">📌 Erst verstehen</div><div class="karten">
+      <button class="karte spezial o" data-go="merk"><span class="ico">🧠</span><strong>Merkzettel</strong><small>Alle Regeln auf einen Blick – mit Eselsbrücken. Auch zum Ausdrucken.</small></button>
+      <button class="karte spezial o" data-go="info"><span class="ico">📄</span><strong>Infoblätter</strong><small>Ausführliche Erklärungen, Wortliste und Schreib-Leitfaden zum Ausdrucken</small></button>
+    </div>
+    <div class="abschnitt-titel">✏️ Grammatik üben</div><div class="karten">`;
+  TOPICS.filter(t=>!t.vok).forEach((t,i)=>{ h += `<button class="karte" data-t="${t.id}"><span class="ico">${t.ico}</span><strong>${i+1}. ${t.titel}</strong><small>${t.kurz}</small><small>${t.items.length} Aufgaben</small>${st(t.id)}</button>`; });
+  h += `<button class="karte spezial" data-go="maschine"><span class="ico">🎰</span><strong>Satz-Maschine</strong><small>Unendlich viele Sätze: Aussage, Verneinung oder Frage selbst bilden</small>${store.get("maschine")?`<span class="best">${store.get("maschine")} Sätze richtig</span>`:""}</button>
+      <button class="karte spezial" data-go="mix"><span class="ico">🎲</span><strong>Gemischtes Training</strong><small>15 zufällige Aufgaben aus allen Grammatik-Themen</small>${best("mix")!=null?`<span class="best">Bestes Ergebnis: ${best("mix")} %</span>`:""}</button>
+    </div>
+    <div class="abschnitt-titel">📚 Wortschatz</div><div class="karten">
+      <button class="karte spezial g" data-go="vok"><span class="ico">🗂️</span><strong>Vokabeltrainer</strong><small>${VOKABELN.length} Wörter: Karteikarten, Schreiben, Quiz, Hören, Wortliste</small><span class="best">${sicher} Wörter sitzen schon</span></button>`;
+  TOPICS.filter(t=>t.vok).forEach(t=>{ h += `<button class="karte" data-t="${t.id}"><span class="ico">${t.ico}</span><strong>${t.titel}</strong><small>${t.kurz}</small><small>${t.items.length} Aufgaben</small>${st(t.id)}</button>`; });
+  h += `</div><div class="abschnitt-titel">📖 Lückentexte: Verben richtig einsetzen</div><div class="karten">`;
+  LUECKEN.forEach(x=>{ const n=(x.text.match(/\{/g)||[]).length; h += `<button class="karte" data-luecke="${x.id}"><span class="ico">${x.ico}</span><strong>${esc(x.titel)}</strong><small>${x.fokus} · ${n} Lücken · ${x.stufe}</small>${st("luecke-"+x.id)}</button>`; });
+  h += `</div><div class="abschnitt-titel">👀 Lesen & verstehen</div><div class="karten">`;
+  LESEN.forEach(x=>{ h += `<button class="karte" data-lesen="${x.id}"><span class="ico">${x.ico}</span><strong>${esc(x.titel)}</strong><small>Lesetext zum Thema ${x.fokus} · ${x.fragen.length} Fragen</small>${st("lesen-"+x.id)}</button>`; });
+  h += `</div><div class="abschnitt-titel">✍️ Schreiben, 🎮 Spielen & 🏆 Testen</div><div class="karten">
+      <button class="karte spezial l" data-go="schreib"><span class="ico">✍️</span><strong>Schreibwerkstatt „My day“</strong><small>Ideen sammeln, Text schreiben – mit automatischer Textprüfung und Mustertexten</small></button>
+      <button class="karte spezial l" data-go="blitz"><span class="ico">⚡</span><strong>Verb-Blitz</strong><small>60 Sekunden: Wie viele Verbformen schaffst du?</small>${store.get("blitz")!=null?`<span class="best">Rekord: ${store.get("blitz")} Punkte</span>`:""}</button>
+      ${fehler.length?`<button class="karte spezial o" data-go="fehler"><span class="ico">🔁</span><strong>Meine Fehler wiederholen</strong><small>${fehler.length} Aufgaben, bei denen du dich vertan hast</small></button>`:""}
+      <button class="karte spezial r" data-go="test"><span class="ico">🏆</span><strong>Abschlusstest</strong><small>25 Aufgaben aus Grammatik und Vokabeln – Auswertung mit Notenorientierung</small>${best("test")!=null?`<span class="best">Bestes Ergebnis: ${best("test")} %</span>`:""}</button>
+      <button class="karte spezial g" data-go="check"><span class="ico">✅</span><strong>Das kann ich schon!</strong><small>Checkliste: Bin ich fit für die Klassenarbeit?</small></button>
+    </div>
+    <p class="mini" style="margin-top:20px">Dein Fortschritt wird nur auf diesem Gerät gespeichert. <a href="#" id="reset">Fortschritt zurücksetzen</a> <span id="resetFrage" hidden>– Wirklich alles löschen? <a href="#" id="resetJa">Ja, löschen</a> · <a href="#" id="resetNein">Nein</a></span></p>`;
+  app.innerHTML = h;
+  app.querySelectorAll("[data-t]").forEach(b=>b.onclick=()=>topicPage(b.dataset.t));
+  app.querySelectorAll("[data-luecke]").forEach(b=>b.onclick=()=>lueckenStart(b.dataset.luecke));
+  app.querySelectorAll("[data-lesen]").forEach(b=>b.onclick=()=>lesenPage(b.dataset.lesen));
+  const ziele = {merk:merkPage, info:infoPage, vok:vokPage, schreib:schreibPage, blitz:blitzPage, maschine:maschinePage, mix:startMix, test:startTest, check:checkPage, fehler:fehlerStart};
+  app.querySelectorAll("[data-go]").forEach(b=>b.onclick=()=>ziele[b.dataset.go]());
+  const frage=document.getElementById("resetFrage");
+  document.getElementById("reset").onclick=e=>{ e.preventDefault(); frage.hidden=false; };
+  document.getElementById("resetNein").onclick=e=>{ e.preventDefault(); frage.hidden=true; };
+  document.getElementById("resetJa").onclick=e=>{ e.preventDefault(); try{ Object.keys(localStorage).filter(k=>k.startsWith(PREFIX)).forEach(k=>localStorage.removeItem(k)); }catch(err){} home(); };
+  nachOben();
+}
+
+/* ---------- Themenseite ---------- */
+function topicPage(id){
+  stopAlles();
+  const t = TOPICS.find(x=>x.id===id); const n=t.items.length;
+  app.innerHTML = `<h2>${t.ico} ${t.titel}</h2>
+    <div class="chips no-print"><button class="chip" id="go1">▶ Direkt zu den Übungen (${n})</button></div>
+    ${t.wissen()}
+    ${M("Kurz gesagt",`<p>${t.tipp}</p>`)}
+    <div class="no-print" style="margin-top:18px"><button class="btn orange" id="go">Alle ${n} Aufgaben üben ▶</button>
+    ${n>10?`<button class="btn zweit" id="go10">10 zufällige Aufgaben</button>`:""}
+    <button class="btn zweit" id="back">Zurück zur Übersicht</button></div>`;
+  const zur = ()=>topicPage(id);
+  const go=()=>startQuiz(t.items, t.titel, t.id, {zurueck:zur});
+  document.getElementById("go").onclick=go; document.getElementById("go1").onclick=go;
+  const g10=document.getElementById("go10"); if(g10) g10.onclick=()=>startQuiz(auswahl(t.items,10), t.titel+" (10 Aufgaben)", null, {zurueck:zur});
+  document.getElementById("back").onclick=home;
+  nachOben();
+}
+function startMix(){
+  const pool = TOPICS.filter(t=>GRAMMATIK.includes(t.id)).flatMap(t=>t.items).filter(q=>!q.say);
+  startQuiz(shuffle(pool).slice(0,15), "Gemischtes Training", "mix");
+}
+function vokItem(w, art){
+  if(art==="mc"){
+    const gleich = VOKABELN.filter(x=>x!==w && x.k===w.k && x.de!==w.de); const rest = VOKABELN.filter(x=>x!==w && x.de!==w.de);
+    const falsch = shuffle(gleich.length>=3?gleich:rest).slice(0,3).map(x=>x.de);
+    return {t:"mc", art:"Was bedeutet das auf Deutsch?", q:`${w.i} <span class="en" style="font-size:1.25rem">${esc(w.en)}</span> ${hoerBtn(w.en)}`, o:[w.de,...falsch], w, e:w.ex?`<span class="en">${esc(w.ex)}</span>`:""};
+  }
+  return {t:"voc", w, hoer:art==="hoer", art:art==="hoer"?"Hören & Schreiben":"Wie heißt das auf Englisch?", e:""};
+}
+function fehlerStart(){
+  const f = store.get("fehler")||[];
+  const list = f.map(id=>{ if(ITEM_BY_ID[id]) return ITEM_BY_ID[id]; const w=VOKABELN.find(x=>"v:"+x.en===id); return w?vokItem(w,"voc"):null; }).filter(Boolean);
+  if(!list.length){ home(); return; }
+  startQuiz(shuffle(list).slice(0,20), "Meine Fehler wiederholen", null);
+}
+
+/* ---------- Lückentexte & Lesetexte ---------- */
+function lueckenStart(id){
+  const x = LUECKEN.find(y=>y.id===id);
+  const q = {t:"gap", art:"Lückentext · "+x.fokus, q:"Setze die Verben in der richtigen Form ein. In Klammern steht die Grundform. Achte auf he, she, it – und auf don't / doesn't!", l:x.text, e:"He, she, it – das s muss mit! Nach don't / doesn't / does steht die Grundform."};
+  startQuiz([q], x.ico+" "+x.titel, "luecke-"+id);
+}
+function lesenPage(id){
+  stopAlles();
+  const x = LESEN.find(y=>y.id===id);
+  const html = x.text.split("\n").map(p=>`<p>${esc(p)}</p>`).join("");
+  app.innerHTML = `<h2>${x.ico} ${esc(x.titel)}</h2>
+    <p>Lies den Text genau. ${KANN_HOEREN?"Du kannst ihn dir auch vorlesen lassen. ":""}Danach beantwortest du ${x.fragen.length} Fragen – der Text bleibt dabei sichtbar.</p>
+    <div class="no-print">${hoerBtn(x.text,"Text vorlesen")}</div>
+    <div class="lesetext" style="margin-top:10px">${html}</div>
+    <div class="no-print" style="margin-top:14px"><button class="btn orange" id="los">Fragen beantworten ▶</button><button class="btn zweit" id="back">Zurück</button></div>`;
+  document.getElementById("los").onclick=()=>startQuiz(x.fragen, x.titel, "lesen-"+id, {kontext:html, zurueck:()=>lesenPage(id)});
+  document.getElementById("back").onclick=home;
+  nachOben();
+}
+
+/* =====================================================================
+   VOKABELTRAINER
+   ===================================================================== */
+function vokPage(){
+  stopAlles();
+  let kat = store.get("vokkat") || Object.keys(KATEG).filter(k=>k!=="essen");
+  const boxen = store.get("boxen")||{};
+  const woerter = ()=>VOKABELN.filter(w=>kat.includes(w.k));
+  function zeichne(){
+    const ws = woerter(); const z=[0,0,0,0]; ws.forEach(w=>z[Math.min(3,boxen[w.en]||0)]++);
+    app.innerHTML = `<h2>🗂️ Vokabeltrainer Unit 2</h2>
+      <p>Wähle die Wortgruppen aus, die du üben willst:</p>
+      <div class="chips">${Object.entries(KATEG).map(([k,t])=>`<button class="chip ${kat.includes(k)?"an":""}" data-k="${k}">${t}</button>`).join("")}</div>
+      <div class="boxen"><span>📦 neu / nochmal: <b>${z[0]}</b></span><span>🙂 1× gewusst: <b>${z[1]}</b></span><span>😀 2× gewusst: <b>${z[2]}</b></span><span>🏆 sitzt: <b>${z[3]}</b></span></div>
+      <p class="mini" style="text-align:center">Es kommen immer zuerst die Wörter dran, die du noch nicht so gut kannst.</p>
+      <div class="karten">
+        <button class="karte" data-m="karten"><span class="ico">🃏</span><strong>Karteikarten</strong><small>Karte umdrehen, selbst prüfen: gewusst oder nochmal?</small></button>
+        <button class="karte" data-m="voc"><span class="ico">⌨️</span><strong>Schreiben</strong><small>Deutsch → Englisch: Schreib das Wort richtig.</small></button>
+        <button class="karte" data-m="mc"><span class="ico">✅</span><strong>Quiz</strong><small>Englisch → Deutsch: Wähle die richtige Bedeutung.</small></button>
+        ${KANN_HOEREN?`<button class="karte" data-m="hoer"><span class="ico">🎧</span><strong>Hören & Schreiben</strong><small>Hör das Wort und schreib es auf.</small></button>`:""}
+        <button class="karte" data-m="liste"><span class="ico">📋</span><strong>Wortliste</strong><small>Alle Wörter zum Lesen, Anhören, Abdecken und Ausdrucken</small></button>
+      </div>
+      <p class="no-print"><button class="btn zweit" id="back">Zurück zur Übersicht</button></p>`;
+    app.querySelectorAll("[data-k]").forEach(b=>b.onclick=()=>{ const k=b.dataset.k; kat = kat.includes(k)? kat.filter(x=>x!==k) : [...kat,k]; if(!kat.length) kat=[k]; store.set("vokkat",kat); zeichne(); });
+    app.querySelectorAll("[data-m]").forEach(b=>b.onclick=()=>{
+      const m=b.dataset.m; const ws=woerter();
+      const reihe = shuffle(ws).sort((a,b)=>(boxen[a.en]||0)-(boxen[b.en]||0)).slice(0,15);
+      if(m==="karten") karteikarten(reihe);
+      else if(m==="liste") wortliste();
+      else startQuiz(shuffle(reihe).map(w=>vokItem(w,m)), m==="mc"?"Vokabel-Quiz":m==="hoer"?"Hören & Schreiben":"Vokabeln schreiben", null, {zurueck:vokPage});
+    });
+    document.getElementById("back").onclick=home;
+  }
+  zeichne(); nachOben();
+}
+function karteikarten(reihe){
+  stopAlles();
+  let i=0, deVorn=store.get("kkde")||false, gewusst=0; const stapel=reihe.slice();
+  function zeig(){
+    if(i>=stapel.length){ app.innerHTML=`<div class="intro ergebnis"><h2>Stapel geschafft! 🎉</h2><p>${gewusst} von ${reihe.length} Wörtern wusstest du gleich beim ersten Mal.</p>
+      <button class="btn" id="neu">Neuer Stapel</button><button class="btn zweit" id="zur">Zum Vokabeltrainer</button></div>`;
+      if(gewusst===reihe.length) konfetti();
+      document.getElementById("neu").onclick=()=>{ const b=store.get("boxen")||{}; karteikarten(shuffle(reihe).sort((x,y)=>(b[x.en]||0)-(b[y.en]||0))); };
+      document.getElementById("zur").onclick=vokPage; return; }
+    const w=stapel[i];
+    const vorn = deVorn ? `<span class="em">${w.i}</span>${esc(w.de)}<small>Tippe zum Umdrehen</small>` : `<span class="em">${w.i}</span>${esc(w.en)}<small>Tippe zum Umdrehen</small>`;
+    const hinten = deVorn ? `${esc(w.en)}${w.ex?`<small>${esc(w.ex)}</small>`:""}` : `${esc(w.de)}${w.ex?`<small>${esc(w.ex)}</small>`:""}`;
+    app.innerHTML = `<h2>🃏 Karteikarten</h2>
+      <div class="leiste"><span>Karte ${i+1} von ${stapel.length}</span><div class="balken"><div style="width:${i/stapel.length*100}%"></div></div></div>
+      <div class="chips"><button class="chip ${!deVorn?"an":""}" id="en">Englisch zuerst</button><button class="chip ${deVorn?"an":""}" id="de">Deutsch zuerst</button></div>
+      <div class="karteikarte" id="kk" tabindex="0" role="button" aria-label="Karte umdrehen"><div class="kk-innen"><div class="kk-seite kk-vorn">${vorn}</div><div class="kk-seite kk-hinten">${hinten}</div></div></div>
+      <p style="text-align:center">${hoerBtn(w.en,"Anhören")}</p>
+      <p style="text-align:center" id="knoepfe" hidden><button class="btn gruen" id="ja">✅ Gewusst</button><button class="btn orange" id="nein">🔁 Nochmal</button></p>
+      <p style="text-align:center"><button class="btn zweit klein" id="zur">Zum Vokabeltrainer</button></p>`;
+    const kk=document.getElementById("kk");
+    const dreh=()=>{ kk.classList.toggle("um"); document.getElementById("knoepfe").hidden=false; if(kk.classList.contains("um")&&deVorn) sag(w.en); };
+    kk.onclick=dreh; kk.onkeydown=e=>{ if(e.key===" "||e.key==="Enter"){ e.preventDefault(); dreh(); } };
+    document.getElementById("en").onclick=()=>{ deVorn=false; store.set("kkde",false); zeig(); };
+    document.getElementById("de").onclick=()=>{ deVorn=true; store.set("kkde",true); zeig(); };
+    document.getElementById("ja").onclick=()=>{ const b=store.get("boxen")||{}; if(!w._nochmal){ b[w.en]=Math.min(3,(b[w.en]||0)+1); gewusst++; } store.set("boxen",b); i++; zeig(); };
+    document.getElementById("nein").onclick=()=>{ const b=store.get("boxen")||{}; b[w.en]=0; store.set("boxen",b); w._nochmal=true; stapel.push(w); i++; zeig(); };
+    document.getElementById("zur").onclick=vokPage;
+  }
+  reihe.forEach(w=>delete w._nochmal);
+  zeig(); nachOben();
+}
+function wortliste(){
+  stopAlles();
+  app.innerHTML = `<h2>📋 Wortliste Unit 2</h2>
+    <p class="no-print">Tipp: Schalte „Deutsch abdecken“ ein und tippe auf ein verdecktes Wort, um es aufzudecken. ${KANN_HOEREN?"Mit 🔊 hörst du die Aussprache.":""}</p>
+    <div class="no-print"><button class="btn" id="ab">🙈 Deutsch abdecken</button><button class="btn zweit" id="pr">🖨️ Drucken</button><button class="btn zweit" id="zur">Zum Vokabeltrainer</button></div>
+    <div id="liste">${Object.entries(KATEG).map(([k,t])=>`<div class="blatt"><h3>${t}</h3><div class="scroll"><table class="tab vokliste"><tr><th>Englisch</th><th>Deutsch</th><th>Beispiel / Hinweis</th></tr>
+      ${VOKABELN.filter(w=>w.k===k).map(w=>`<tr><td>${w.i} ${esc(w.en)} ${hoerBtn(w.en)}</td><td>${esc(w.de)}</td><td class="en">${esc(w.ex)}</td></tr>`).join("")}</table></div></div>`).join("")}</div>`;
+  const ab=document.getElementById("ab");
+  ab.onclick=()=>{ const an = !document.querySelector(".vokliste.abdecken"); document.querySelectorAll(".vokliste").forEach(t=>t.classList.toggle("abdecken",an)); document.querySelectorAll(".vokliste td.auf").forEach(td=>td.classList.remove("auf")); ab.textContent = an?"👀 Alles aufdecken":"🙈 Deutsch abdecken"; };
+  document.querySelectorAll(".vokliste td:nth-child(2)").forEach(td=>td.onclick=()=>td.classList.toggle("auf"));
+  document.getElementById("pr").onclick=()=>window.print(); document.getElementById("zur").onclick=vokPage; nachOben();
+}
+
+/* =====================================================================
+   SATZ-MASCHINE (Generator)
+   ===================================================================== */
+const M_PERS = [["I",1],["You",1],["He",3],["She",3],["We",1],["They",1],["Abby",3],["My dad",3],["My grandma",3],["Tim and Maya",1],["My friends",1],["Mr Blackwell",3],["My cousins",1],["Lucy",3]];
+const M_TIER = [["It",3],["The dog",3],["Our cat",3],["The seals",1],["Skip",3],["My rabbits",1]];
+const M_VP = [["play","football"],["watch","TV"],["read","the paper"],["have","breakfast in the kitchen"],["go","sailing"],["do","sport"],["tidy","the living room"],["wash","the car"],["text","a friend"],["make","a cup of tea"],["go","for a walk"],["feed","the cat"],["study","English"],["carry","the basket upstairs"],["fix","the bike"],["sing","in the bathroom"],["watch","films"],["help","in the garden"]];
+const M_TVP = [["sleep","on the sofa"],["eat","fish"],["play","in the garden"],["run","in the park"],["sit","on the floor"],["catch","crabs"]];
+const M_ZEIT = ["in the morning","in the afternoon","in the evening","at night","at the weekend","on Mondays","every day","after breakfast"];
+function maschineAufgabe(modus){
+  const tier = Math.random()<0.25;
+  let [sub,p] = pick(tier?M_TIER:M_PERS); const [v,rest] = pick(tier?M_TVP:M_VP); const zeit=pick(M_ZEIT);
+  let m = modus==="mix" ? pick(["+","+","-","?"]) : modus;
+  if(m==="?" && sub==="I") [sub,p] = ["You",1];
+  const drei = p===3; const subKlein = /^(He|She|It|You|They|We|The|Our|My)\b/.test(sub) ? sub.charAt(0).toLowerCase()+sub.slice(1) : sub;
+  let loes;
+  if(m==="+") loes = `${sub} ${drei?DRITTE[v]:v} ${rest} ${zeit}.`;
+  else if(m==="-") loes = `${sub} ${drei?"doesn't":"don't"} ${v} ${rest} ${zeit}.`;
+  else loes = `${drei?"Does":"Do"} ${subKlein} ${v} ${rest} ${zeit}?`;
+  return {sub, v, rest, zeit, m, loes};
+}
+function maschinePage(){
+  stopAlles();
+  let modus = store.get("mmodus")||"mix"; let richtig=0, gesamt=0, A=null, versuch=0;
+  const MT = {"+":"➕ Aussage","-":"➖ Verneinung","?":"❓ Frage"};
+  function neu(){ A=maschineAufgabe(modus); versuch=0; zeichne(); }
+  function zeichne(){
+    app.innerHTML = `<h2>🎰 Satz-Maschine</h2>
+      <p>Die Maschine gibt dir Bausteine. Bilde daraus einen <b>ganzen Satz</b> im simple present – als <b>Aussage</b> (➕), <b>Verneinung</b> (➖) oder <b>Frage</b> (❓).</p>
+      <div class="chips">${[["mix","🎲 gemischt"],["+","➕ nur Aussagen"],["-","➖ nur Verneinungen"],["?","❓ nur Fragen"]].map(([k,t])=>`<button class="chip ${modus===k?"an":""}" data-mo="${k}">${t}</button>`).join("")}</div>
+      <div class="frage"><div class="maschine"><span>${esc(A.sub)}</span><span>${esc(A.v)} ${esc(A.rest)}</span><span>${esc(A.zeit)}</span><span class="modus">${MT[A.m]}</span></div>
+      <input class="satz" id="satz" autocomplete="off" autocorrect="off" spellcheck="false" placeholder="Schreibe den ganzen Satz …">
+      <div class="no-print" style="margin-top:10px"><button class="btn orange" id="chk">Prüfen ✔</button><button class="btn zweit" id="skip">Andere Aufgabe</button></div>
+      <div id="fb" aria-live="polite"></div></div>
+      <p class="mini" style="margin-top:12px">Heute: <b>${richtig}</b> von <b>${gesamt}</b> richtig · insgesamt schon <b>${store.get("maschine")||0}</b> Sätze richtig gebaut.</p>
+      <p class="no-print"><button class="btn zweit" id="back">Zurück zur Übersicht</button></p>`;
+    app.querySelectorAll("[data-mo]").forEach(b=>b.onclick=()=>{ modus=b.dataset.mo; store.set("mmodus",modus); neu(); });
+    const inp=document.getElementById("satz"); inp.focus({preventScroll:true});
+    inp.onkeydown=e=>{ if(e.key==="Enter"){ e.preventDefault(); const nx=document.getElementById("nx"); if(nx) nx.click(); else pruef(); } };
+    document.getElementById("chk").onclick=pruef; document.getElementById("skip").onclick=neu; document.getElementById("back").onclick=home;
+  }
+  function pruef(){
+    const inp=document.getElementById("satz"), fb=document.getElementById("fb"); const v=norm(inp.value), e=norm(A.loes);
+    versuch++;
+    if(v===e){ inp.classList.add("richtig"); inp.classList.remove("falsch"); if(versuch===1){ richtig++; store.set("maschine",(store.get("maschine")||0)+1); } gesamt++;
+      fb.innerHTML=`<div class="fb ok"><h4>${pick(LOB)}</h4><div class="weiter"><button class="btn" id="nx">Nächster Satz ▶</button></div></div>`;
+      document.getElementById("nx").onclick=neu; document.getElementById("chk").style.display="none"; return; }
+    inp.classList.add("falsch");
+    if(versuch===1){ fb.innerHTML=`<div class="fb halb"><h4>Noch nicht ganz – versuch es noch einmal! 💪</h4><div class="abs tipp"><b class="t">🔎 Tipp:</b>${diagnose(v,e)||"Vergleiche genau mit den Bausteinen. Hast du alle Wörter benutzt?"}</div></div>`; inp.focus(); return; }
+    gesamt++;
+    fb.innerHTML=`<div class="fb nein"><h4>So ist es richtig:</h4><div class="abs loesung"><b>${esc(A.loes)}</b></div>
+      <div class="abs regel">${A.m==="+"?"Aussage: he/she/it → Verb + s, sonst ohne s.":A.m==="-"?"Verneinung: don't / doesn't + Grundform.":"Frage: Do / Does + Person + Grundform + Rest?"}</div>
+      <div class="weiter"><button class="btn" id="nx">Nächster Satz ▶</button></div></div>`;
+    document.getElementById("nx").onclick=neu; document.getElementById("chk").style.display="none";
+  }
+  neu(); nachOben();
+}
+
+/* =====================================================================
+   VERB-BLITZ (Spiel)
+   ===================================================================== */
+const B_SUB = [["he",3],["she",3],["it",3],["I",1],["you",1],["we",1],["they",1],["Abby",3],["my dad",3],["the twins",1],["my mum and I",1],["the cat",3],["Tim",3],["my friends",1]];
+const B_VERB = ["play","watch","go","do","have","tidy","wash","read","feed","study","fix","say","carry","sleep","make","catch","fly","buy","kiss","text"];
+function blitzAufgabe(){
+  const [s,p]=pick(B_SUB); const v=pick(B_VERB); const neg=Math.random()<0.3;
+  const d=DRITTE[v]; const falsch = Object.keys(FALSCH).filter(f=>FALSCH[f]===d);
+  if(neg){ const r = (p===3?"doesn't ":"don't ")+v; return {frage:`${s} + not + ${v}`, r, o:shuffle([r, (p===3?"don't ":"doesn't ")+v, (p===3?"doesn't ":"don't ")+d])}; }
+  const r = p===3?d:v; const andere = p===3 ? [v, falsch[0]||v+"s"] : [d, falsch[0]||v+"es"];
+  return {frage:`${s} + ${v}`, r, o:shuffle([r, ...[...new Set(andere)].filter(x=>x!==r)].slice(0,3))};
+}
+function blitzPage(){
+  stopAlles();
+  const rekord = store.get("blitz");
+  app.innerHTML = `<h2>⚡ Verb-Blitz</h2><div class="intro blitz"><p>Du hast <b>60 Sekunden</b>. Wähle so schnell wie möglich die richtige Verbform!<br>Richtig: <b>+1 Punkt</b> · Falsch: <b>−1 Punkt</b>. Du kannst auch die Tasten <b>1</b>, <b>2</b>, <b>3</b> benutzen.</p>
+    ${rekord!=null?`<p>Dein Rekord: <b>${rekord} Punkte</b></p>`:""}<button class="btn orange" id="los">Los geht's! ▶</button> <button class="btn zweit" id="back">Zurück</button></div>`;
+  document.getElementById("los").onclick=blitzSpiel; document.getElementById("back").onclick=home; nachOben();
+}
+function blitzSpiel(){
+  stopAlles();
+  let zeit=60, pkt=0, anz=0, A=null, sperre=false; const fehler=[];
+  app.innerHTML = `<h2>⚡ Verb-Blitz</h2><div class="intro blitz"><div class="uhr" id="uhr">60</div><div>Punkte: <b id="pkt">0</b></div>
+    <div class="aufgabe" id="auf"></div><div class="opts" id="opts"></div><div id="info" style="min-height:1.6em"></div></div>`;
+  function neu(){ A=blitzAufgabe(); sperre=false; document.getElementById("auf").textContent=A.frage;
+    document.getElementById("opts").innerHTML = A.o.map((o,i)=>`<button class="opt" data-o="${esc(o)}">${i+1}) ${esc(o)}</button>`).join("");
+    document.querySelectorAll("#opts .opt").forEach(b=>b.onclick=()=>wahl(b)); }
+  function wahl(b){ if(sperre) return; sperre=true; anz++; const ok=b.dataset.o===A.r;
+    b.classList.add(ok?"richtig":"falsch");
+    if(ok){ pkt++; document.getElementById("info").textContent="✔"; setTimeout(neu,250); }
+    else { pkt--; fehler.push(A.frage+" → "+A.r); document.querySelectorAll("#opts .opt").forEach(x=>{ if(x.dataset.o===A.r) x.classList.add("richtig"); }); document.getElementById("info").innerHTML=`<b style="color:var(--rot)">Richtig wäre: ${esc(A.r)}</b>`; setTimeout(neu,1300); }
+    document.getElementById("pkt").textContent=pkt; }
+  document.onkeydown=e=>{ const n=+e.key; if(n>=1&&n<=3){ const b=document.querySelectorAll("#opts .opt")[n-1]; if(b) wahl(b); } };
+  timer=setInterval(()=>{ zeit--; const u=document.getElementById("uhr"); if(u) u.textContent=zeit; if(zeit<=0){ clearInterval(timer); timer=null; document.onkeydown=null; ende(); } },1000);
+  function ende(){ const alt=store.get("blitz"); const neuRek = alt==null||pkt>alt; if(neuRek) store.set("blitz",pkt);
+    app.innerHTML = `<h2>⚡ Zeit um!</h2><div class="intro ergebnis"><div class="gross">${pkt} Punkte</div><p>${anz} Antworten · ${neuRek?"🎉 Neuer Rekord!":"Rekord: "+alt+" Punkte"}</p>
+      ${fehler.length?`<div class="review nein" style="max-width:520px;margin:10px auto"><b>Merk dir:</b><br>${[...new Set(fehler)].map(esc).join("<br>")}</div>`:""}
+      <button class="btn orange" id="nochmal">Nochmal</button><button class="btn zweit" id="back">Zur Übersicht</button></div>`;
+    if(neuRek&&pkt>0) konfetti();
+    document.getElementById("nochmal").onclick=blitzSpiel; document.getElementById("back").onclick=home; }
+  neu(); nachOben();
+}
+
+/* =====================================================================
+   SCHREIBWERKSTATT mit Textprüfung
+   ===================================================================== */
+const ZEIT_RE = /\b(in the (?:morning|afternoon|evening)|at night|at the weekends?|at weekends|on (?:monday|tuesday|wednesday|thursday|friday|saturday|sunday)s?|at (?:\d{1,2}(?:[.:]\d{2})?|one|two|three|four|five|six|seven|eight|nine|ten|eleven|twelve) o'clock|at half past \w+|at \d{1,2}[.:]\d{2}|every (?:day|morning|afternoon|evening|night|week|weekend|saturday|sunday)|after (?:breakfast|lunch|dinner|school)|before (?:breakfast|lunch|dinner|school|bed)|till \w+(?: o'clock)?)\b/gi;
+const VERB_RE = /\b(first|then|after that|later|finally|at last|and then|because|but)\b/gi;
+const OFT_RE = /\b(always|usually|often|sometimes|never)\b/gi;
+const TAGE = "monday|tuesday|wednesday|thursday|friday|saturday|sunday";
+const NICHT_NAMEN = new Set("I Then First After In At On My The We They You He She It Every Sometimes Always Usually Often Never Finally Hi Hello This That Our His Her And But Because When What Where Who How Do Does Is Are Can Later Before Today Yes No Well Of Dear Love Bye See Monday Tuesday Wednesday Thursday Friday Saturday Sunday English German Plymouth London Wembury School".split(" "));
+const VOR_SKIP = /\b(does|do|did|doesn't|don't|didn't|can|can't|will|won't|could|should|must|let|lets|help|helps|make|makes|see|sees|watch|watches|hear|with)\s+$/i;
+const UND_SKIP = /(?:\b(?:mum|dad|me|brother|sister|friend|friends|grandma|grandpa|cat|dog|he|she|you|we|I|parents)|\b[A-Z][a-z]+)\s+and\s+$/;
+function analyse(text){
+  const issues=[]; const add=(s,e,msg)=>issues.push({s,e,msg}); let m;
+  const OFT = "(?:always|often|sometimes|never|usually|also|really|still|only)";
+  // 1: fehlendes -s nach he/she/it/my mum … und Namen
+  const SUBJ = "he|she|it|(?:my|our|his|her|your) (?:mum|mom|dad|mother|father|brother|sister|dog|cat|grandma|grandpa|granny|grandmother|grandfather|friend|best friend|teacher|aunt|uncle|cousin|rabbit|hamster|horse|baby|family)(?: \\w+)?|the (?:dog|cat|baby|seal|crab|teacher)";
+  const re1 = new RegExp("\\b("+SUBJ+")\\s+(?:"+OFT+"\\s+)?([a-z]+)\\b","gi");
+  while((m=re1.exec(text))){ const w=m[2].toLowerCase(); const vor=text.slice(Math.max(0,m.index-12),m.index).toLowerCase();
+    if(VOR_SKIP.test(vor) || UND_SKIP.test(text.slice(Math.max(0,m.index-25),m.index))) continue;
+    let sub=m[1];
+    if(/ (\w+)$/.test(sub) && /^(my|our|his|her|your) /i.test(sub)){ const parts=sub.split(" "); const letzt=parts[parts.length-1].toLowerCase(); if(DRITTE[letzt] && parts.length===3){ // "my brother play"
+        const s=m.index+m[0].lastIndexOf(parts[2]); add(s,s+parts[2].length,`<b>${esc(sub)}</b> = he / she → <b>${DRITTE[letzt]}</b> (das s muss mit!)`); re1.lastIndex = s+parts[2].length; continue; } }
+    if(DRITTE[w] && w!=="sound"){ const s=m.index+m[0].length-m[2].length; add(s,s+m[2].length,`<b>${esc(m[1])} ${esc(m[2])}</b> → he / she / it: <b>${DRITTE[w]}</b> (das s muss mit!)`); } }
+  const re1b = new RegExp("\\b([A-Z][a-z]+)\\s+(?:"+OFT+"\\s+)?([a-z]+)\\b","g");
+  while((m=re1b.exec(text))){ const n=m[1], w=m[2]; if(NICHT_NAMEN.has(n) || /s$/.test(n)) continue;
+    const vor=text.slice(Math.max(0,m.index-12),m.index).toLowerCase(); if(VOR_SKIP.test(vor) || /\b(to|in|at|from|on)\s+$/.test(vor) || UND_SKIP.test(text.slice(Math.max(0,m.index-25),m.index))) continue;
+    if(DRITTE[w]){ const s=m.index+m[0].length-w.length; add(s,s+w.length,`Ist <b>${esc(n)}</b> eine Person oder ein Tier? Dann: <b>${esc(n)} ${DRITTE[w]}</b> (he / she / it + s)`); } }
+  // 2: -s nach I/you/we/they
+  const re2 = new RegExp("\\b(I|you|we|they)\\s+(?:"+OFT+"\\s+)?([a-z]+)\\b","gi");
+  while((m=re2.exec(text))){ const w=m[2].toLowerCase(); if(m[1]==="i") continue; const g = GRUND[w] || (FALSCH[w] && GRUND[FALSCH[w]]);
+    if(g){ const s=m.index+m[0].length-m[2].length; add(s,s+m[2].length,`Bei <b>${esc(m[1])}</b> gibt es kein -s: <b>${esc(m[1])} ${g}</b>`); } }
+  // 3: Grundform nach doesn't / don't / does / can
+  const re3 = /\b(doesn't|does not|don't|do not|can|can't|cannot|won't|will)\s+([a-z]+)\b/gi;
+  while((m=re3.exec(text))){ const w=m[2].toLowerCase(); const g=GRUND[w]||(FALSCH[w]&&GRUND[FALSCH[w]]); if(g){ const s=m.index+m[0].length-m[2].length; add(s,s+m[2].length,`Nach <b>${esc(m[1])}</b> steht die Grundform: <b>${g}</b> (das s ist schon bei does!)`); } }
+  const re3b = /\b([Dd]oes|[Dd]o)\s+(he|she|it|you|we|they|I|[A-Z][a-z]+|(?:my|your|his|her|our) \w+)\s+([a-z]+)\b/g;
+  while((m=re3b.exec(text))){ const w=m[3]; const g=GRUND[w]||(FALSCH[w]&&GRUND[FALSCH[w]]); if(g){ const s=m.index+m[0].length-w.length; add(s,s+w.length,`In der Frage mit <b>${m[1]}</b> steht die Grundform: <b>${g}</b>`); } }
+  // 4: he don't / I doesn't
+  const re4 = /\b(he|she|it)\s+(don't|do not)\b/gi; while((m=re4.exec(text))){ const s=m.index+m[1].length+1; add(s,s+m[2].length,`<b>${esc(m[1])}</b> → <b>doesn't</b>`); }
+  const re4b = /\b(I|you|we|they)\s+(doesn't|does not)\b/gi; while((m=re4b.exec(text))){ if(m[1]==="i") continue; const s=m.index+m[1].length+1; add(s,s+m[2].length,`<b>${esc(m[1])}</b> → <b>don't</b>`); }
+  const re4c = /\b(he|she|it)\s+do\s+(?!not\b)/gi; while((m=re4c.exec(text))){ const s=m.index+m[1].length+1; add(s,s+2,`<b>${esc(m[1])}</b> → <b>does</b>`); }
+  // 5: Verneinung ohne do
+  const re5 = /\b(\w+)\s+(not)\s+([a-z]+)\b/gi;
+  while((m=re5.exec(text))){ const a=m[1].toLowerCase(); if(["do","does","did","is","am","are","can","was","were","will","could","would","should","must","or","and","but","why","if","have","has"].includes(a)) continue;
+    if(DRITTE[m[3].toLowerCase()]||GRUND[m[3].toLowerCase()]||DRITTE[a]||GRUND[a]){ const s=m.index+m[1].length+1; add(s,s+3,`Verneinung im simple present: <b>don't / doesn't</b> + Grundform (z. B. <i>She doesn't play.</i>)`); } }
+  // 6: falsche Schreibung
+  const re6 = /\b[a-z]+\b/g; while((m=re6.exec(text))){ if(FALSCH[m[0]]) add(m.index,m.index+m[0].length,`Schreibung: <b>${FALSCH[m[0]]}</b> ${regelFuer(FALSCH[m[0]])}`); }
+  // 7: kleines i
+  const re7 = /(^|[^A-Za-z'])(i)(?=[\s',.!?]|$)/g; while((m=re7.exec(text))){ const s=m.index+m[1].length; add(s,s+1,`<b>I</b> (ich) schreibt man im Englischen immer groß.`); }
+  // 8: Stellung von always / often …
+  const re8 = /\b([a-z]+)\s+(always|often|sometimes|never|usually)\b/gi;
+  while((m=re8.exec(text))){ const w=m[1].toLowerCase(); if(["is","am","are","was","were","can","do","does","don't","doesn't","i","you","we","they","he","she","it","and","but","will"].includes(w)) continue;
+    if(DRITTE[w]||GRUND[w]){ const s=m.index+m[1].length+1; add(s,s+m[2].length,`<b>${esc(m[2])}</b> steht <b>vor</b> dem Verb: <i>I ${m[2].toLowerCase()} ${GRUND[w]||w} …</i>`); } }
+  // 9: Zeitangaben mit Präposition
+  const re9 = [[/\bin the night\b/gi,"Englisch: <b>at night</b>"],[/\b(in|on) the weekends?\b/gi,"Britisches Englisch: <b>at the weekend</b>"],[/\bat the (morning|afternoon|evening)\b/gi,"Englisch: <b>in the</b> morning / afternoon / evening"],[new RegExp("\\b(in|at) (?:"+TAGE+")s?\\b","gi"),"Bei Wochentagen: <b>on</b> Monday, <b>on</b> Saturdays …"],[/\bo\s?clock\b/gi,"Schreibweise: <b>o'clock</b>"]];
+  re9.forEach(([re,msg])=>{ while((m=re.exec(text))) add(m.index,m.index+m[0].length,msg); });
+  const re10 = new RegExp("\\b("+TAGE+")\\b","g"); while((m=re10.exec(text))) add(m.index,m.index+m[0].length,`Wochentage schreibt man groß: <b>${cap(m[0])}</b>`);
+  // 11: Satzanfang klein
+  const re11 = /(^|[.!?]\s+)([a-z])/g; while((m=re11.exec(text))){ const s=m.index+m[1].length; add(s,s+1,"Am Satzanfang schreibt man groß."); }
+  // 12: deutsche Wörter
+  const re12 = /\b(und|dann|ich|aber|mit|morgens|abends|nicht|oder|mein|meine|wir|danach|weil|Schule|Frühstück|Uhr|auch)\b/g; while((m=re12.exec(text))) add(m.index,m.index+m[0].length,`Deutsches Wort? Auf Englisch: ${({und:"and",dann:"then",ich:"I",aber:"but",mit:"with",morgens:"in the morning",abends:"in the evening",nicht:"don't / doesn't",oder:"or",mein:"my",meine:"my",wir:"we",danach:"after that",weil:"because",Schule:"school",Frühstück:"breakfast",Uhr:"o'clock",auch:"too / also"})[m[0]]}`);
+  // überlappende Treffer entfernen
+  issues.sort((a,b)=>a.s-b.s||b.e-a.e); const fix=[]; let ende=-1; issues.forEach(x=>{ if(x.s>=ende){ fix.push(x); ende=x.e; } });
+
+  const woerter = (text.match(/[A-Za-z']+/g)||[]).length;
+  const saetze = text.split(/[.!?]+/).filter(s=>s.trim().split(/\s+/).length>=2).length;
+  const finde = re => [...new Set((text.match(re)||[]).map(s=>s.toLowerCase()))];
+  const zeit = finde(ZEIT_RE), verb = finde(VERB_RE), oft = finde(OFT_RE);
+  const klein = " "+text.toLowerCase().replace(/[’]/g,"'")+" ";
+  const vok = [...new Set(VOKABELN.map(w=>w.en.replace(/\(to\)\s*/,"").replace(/\s*\(to\)/,"").replace(/…|\.\.\.|,/g,"").replace(/\bsb\.|\bsth\./g,"").trim().toLowerCase())
+      .filter(w=>w.length>2 && !["all","her","us","no","well","you know","so cool","play","make","sit","run","sleep","feed"].includes(w))
+      .filter(w=>new RegExp("[^a-z]"+w.replace(/[.*+?^${}()|[\]\\]/g,"\\$&")+"(s|es)?[^a-z]").test(klein)))];
+  const reS = new RegExp("\\b("+SUBJ+"|[A-Z][a-z]+)\\s+(?:"+OFT+"\\s+)?([a-z]+)\\b","gi"); let sOk=0;
+  while((m=reS.exec(text))){ if(GRUND[m[2].toLowerCase()] && !NICHT_NAMEN.has(m[1])) sOk++; }
+  return {issues:fix, woerter, saetze, zeit, verb, oft, vok, sOk};
+}
+function markText(text, issues){
+  let h="", pos=0; issues.forEach((x,i)=>{ h += esc(text.slice(pos,x.s)) + `<mark class="f" title="${esc(ohneHTML(x.msg))}">${esc(text.slice(x.s,x.e))}<sup>${i+1}</sup></mark>`; pos=x.e; });
+  return h + esc(text.slice(pos));
+}
+function schreibPage(){
+  stopAlles();
+  const st = Object.assign({mode:"ich", name:"", plan:{}, text:""}, store.get("schreib")||{});
+  const save = ()=>store.set("schreib",st);
+  function bausteine(){ return BAUSTEINE.map(([g,l])=>{ if(g==="Anfang"&&st.mode==="er") l=["This is ","He is ","She is ","… years old. ","He lives in ","She lives in ","Every day, "]; if(g==="Schluss"&&st.mode==="er") l=["I like my … because ","At the weekend, he doesn't ","At the weekend, she doesn't ","That's a day in the life of … "];
+    return `<div><span class="mini"><b>${g}:</b></span><div class="bausteine">${l.map(t=>`<button type="button" data-ins="${esc(t)}">${esc(t.trim())}</button>`).join("")}</div></div>`; }).join(""); }
+  function zeichne(){
+    const er = st.mode==="er";
+    app.innerHTML = `<h2>✍️ Schreibwerkstatt: ${er?"A day in the life of …":"My day"}</h2>
+      <div class="intro no-print"><p><b>Deine Aufgabe:</b> Schreibe einen Text (ca. <b>60–100 Wörter</b>) ${er?"über den <b>Tag einer anderen Person</b> (deine Mutter, dein Bruder, dein Haustier …)":"über <b>deinen Tag</b>: Was machst du morgens, nachmittags, abends – und am Wochenende?"}</p>
+      <div class="chips"><button class="chip ${!er?"an":""}" data-mode="ich">🙋 My day (I …)</button><button class="chip ${er?"an":""}" data-mode="er">👩‍👦 Eine andere Person (he / she …) – Bonus</button></div>
+      ${er?A("Denk an Sid! 🐍",`<p>Du schreibst über <b>he</b> oder <b>she</b>. Also: She get<span class="s">s</span> up … He watch<span class="s">es</span> TV … She doe<span class="s">s</span>n't like …</p>`):""}</div>
+
+      <h3 class="no-print">Schritt 1: Ideen sammeln 💡</h3>
+      <p class="mini no-print">Tippe an, was ${er?"die Person":"du"} an einem normalen Tag macht. Das sind nur Stichwörter – die Sätze schreibst du selbst!${er?" <b>Achtung:</b> Die Stichwörter stehen in der Grundform – du musst das -s ergänzen.":""}</p>
+      <div class="plan no-print">${PLAN_SLOTS.map(sl=>`<div class="slot"><h4>${sl.t}</h4><div class="bausteine">${sl.act.map(a=>{ const an=(st.plan[sl.id]||[]).includes(a); return `<button type="button" class="${an?"an":""}" data-slot="${sl.id}" data-act="${esc(a)}">${an?"✔ ":""}${esc(a)}</button>`; }).join("")}</div></div>`).join("")}</div>
+
+      <h3 class="no-print">Schritt 2: Schreiben 📝</h3>
+      <details class="no-print" open><summary class="mini"><b>Wortbausteine</b> – antippen, dann werden sie an der Stelle des Cursors eingefügt</summary>${bausteine()}</details>
+      <textarea class="frei no-print" id="txt" spellcheck="false" placeholder="${er?"This is my brother Tom. Every morning, he …":"Hi, my name is … Every morning, I …"}">${esc(st.text)}</textarea>
+      <p class="mini no-print" id="wz"></p>
+      <div class="no-print"><button class="btn orange" id="pruef">🔍 Text prüfen</button><button class="btn zweit" id="druck">🖨️ Drucken</button><button class="btn zweit" id="kopie">📋 Kopieren</button><button class="btn zweit" id="loesch">🗑️ Neu anfangen</button><span id="loeschFrage" hidden> Wirklich löschen? <a href="#" id="loeschJa">Ja</a> · <a href="#" id="loeschNein">Nein</a></span></div>
+      <div id="ana" style="margin-top:14px"></div>
+
+      <h3 class="no-print">Schritt 3: Überarbeiten ✅</h3>
+      <div class="blatt no-print"><b>Checkliste – bevor du abgibst:</b><div class="check-liste">${["Mein Text hat einen Anfang (Wer bin ich? / Über wen schreibe ich?) und einen Schluss.","Ich erzähle der Reihe nach: morning → afternoon → evening → night.","Ich benutze Zeitangaben (in the morning, at 7 o'clock, after school …).","Ich benutze Verbindungswörter (first, then, after that, because …).","Ich benutze always / often / sometimes / never – vor dem Verb.","Ich habe bei he / she / it das -s nicht vergessen.","Meine Verneinungen haben don't / doesn't + Grundform.","Ich habe Wörter aus Unit 2 benutzt (kitchen, breakfast, feed, …).","Ich habe auf Rechtschreibung, Großschreibung (I, Monday) und Satzzeichen geachtet."].map(c=>`<label><input type="checkbox"> <span>${c}</span></label>`).join("")}</div></div>
+      <details class="blatt no-print"><summary><b>👀 Mustertext ansehen</b> (erst selbst schreiben, dann vergleichen!)</summary>
+        <div class="lesetext" style="margin-top:10px">${MUSTER[st.mode].split("\n").map(p=>`<p>${esc(p)}</p>`).join("")}</div>
+        <p>${hoerBtn(MUSTER[st.mode],"vorlesen")}</p><p class="mini">Achte im Mustertext auf: Zeitangaben, Verbindungswörter, always/often/never${er?" und das -s bei he/she":""}.</p></details>
+      <p class="no-print"><button class="btn zweit" id="back">Zurück zur Übersicht</button></p>
+      <div class="nur-druck"><h2>${er?"A day in the life of …":"My day"}</h2><div style="white-space:pre-wrap;font-size:13pt;line-height:1.8">${esc(st.text)}</div>${"<div class='druck-linie'></div>".repeat(6)}</div>`;
+    const ta=document.getElementById("txt"), wz=document.getElementById("wz");
+    const zaehle=()=>{ const n=(ta.value.match(/[A-Za-z']+/g)||[]).length; wz.innerHTML=`<b>${n}</b> Wörter ${n<60?"– Ziel: mindestens 60":n<=110?"✔ gute Länge":"– toll, sehr ausführlich!"}`; };
+    ta.oninput=()=>{ st.text=ta.value; save(); zaehle(); }; zaehle();
+    app.querySelectorAll("[data-mode]").forEach(b=>b.onclick=()=>{ st.mode=b.dataset.mode; save(); zeichne(); });
+    app.querySelectorAll("[data-slot]").forEach(b=>b.onclick=()=>{ const l=st.plan[b.dataset.slot]||[]; const a=b.dataset.act; st.plan[b.dataset.slot] = l.includes(a)?l.filter(x=>x!==a):[...l,a]; save();
+      b.classList.toggle("an"); b.textContent=(b.classList.contains("an")?"✔ ":"")+a; });
+    app.querySelectorAll("[data-ins]").forEach(b=>b.onclick=()=>{ const t=b.dataset.ins; const s=ta.selectionStart??ta.value.length, e=ta.selectionEnd??ta.value.length;
+      ta.value=ta.value.slice(0,s)+t+ta.value.slice(e); ta.selectionStart=ta.selectionEnd=s+t.length; ta.focus(); st.text=ta.value; save(); zaehle(); });
+    document.getElementById("pruef").onclick=()=>zeigAnalyse(ta.value);
+    document.getElementById("druck").onclick=()=>{ document.body.classList.add("druck-schreib"); zeichneDruck(); window.print(); setTimeout(()=>document.body.classList.remove("druck-schreib"),500); };
+    function zeichneDruck(){ const d=app.querySelector(".nur-druck div"); if(d) d.textContent=ta.value; }
+    document.getElementById("kopie").onclick=async()=>{ try{ await navigator.clipboard.writeText(ta.value); document.getElementById("kopie").textContent="✔ Kopiert"; }catch(e){ ta.select(); document.execCommand&&document.execCommand("copy"); } };
+    const lf=document.getElementById("loeschFrage");
+    document.getElementById("loesch").onclick=()=>{ lf.hidden=false; };
+    document.getElementById("loeschNein").onclick=e=>{ e.preventDefault(); lf.hidden=true; };
+    document.getElementById("loeschJa").onclick=e=>{ e.preventDefault(); st.text=""; st.plan={}; save(); zeichne(); };
+    document.getElementById("back").onclick=home;
+  }
+  function zeigAnalyse(text){
+    const ana=document.getElementById("ana");
+    if(text.trim().length<15){ ana.innerHTML=`<div class="analyse"><p>✍️ Schreib zuerst ein paar Sätze – dann kann ich deinen Text prüfen.</p></div>`; return; }
+    const r = analyse(text); const er = st.mode==="er";
+    const zeile = (ok,txt)=>`<li class="${ok?"ok-zeile":"nein-zeile"}">${ok?"✅":"💡"} ${txt}</li>`;
+    ana.innerHTML = `<div class="analyse"><h3 style="margin-top:0">🔍 Rückmeldung zu deinem Text</h3><ul class="eng" style="list-style:none;padding-left:0">
+      ${zeile(r.woerter>=60, `Länge: <b>${r.woerter} Wörter</b> in ${r.saetze} Sätzen ${r.woerter>=60?"– prima!":"– schreib noch etwas mehr (Ziel: 60–100 Wörter)."}`)}
+      ${zeile(r.zeit.length>=3, `Zeitangaben: ${r.zeit.length?r.zeit.map(z=>`<mark class="z">${esc(z)}</mark>`).join(" "):"noch keine"} ${r.zeit.length>=3?"":"– benutze mindestens 3 (in the morning, at 7 o'clock, after school …)."}`)}
+      ${zeile(r.verb.length>=2, `Verbindungswörter: ${r.verb.length?r.verb.map(z=>`<mark class="z">${esc(z)}</mark>`).join(" "):"noch keine"} ${r.verb.length>=2?"":"– benutze z. B. first, then, after that, because."}`)}
+      ${zeile(r.oft.length>=1, `Häufigkeitswörter: ${r.oft.length?r.oft.map(z=>`<mark class="z">${esc(z)}</mark>`).join(" "):"noch keine"} ${r.oft.length?"":"– benutze always, often, sometimes oder never."}`)}
+      ${zeile(r.vok.length>=5, `Wörter aus Unit 2: ${r.vok.length?r.vok.map(z=>`<mark class="v">${esc(z)}</mark>`).join(" "):"noch keine"} ${r.vok.length>=5?"– super Wortschatz!":"– versuche, mehr Unit-2-Wörter zu benutzen."}`)}
+      ${er?zeile(r.sOk>=3, `he / she + Verb mit -s: <b>${r.sOk}×</b> richtig ${r.sOk>=3?"🐍 Sid ist stolz auf dich!":"– denk an das s!"}`):""}
+      ${zeile(r.issues.length===0, r.issues.length?`<b>${r.issues.length} Stelle${r.issues.length>1?"n":""}</b> solltest du dir noch einmal ansehen (rot markiert):`:"Ich habe keine typischen Fehler gefunden. 🎉")}
+      </ul>
+      ${r.issues.length?`<div class="text-mark">${markText(text,r.issues)}</div><ol class="eng" style="margin-top:10px">${r.issues.map(x=>`<li>${x.msg}</li>`).join("")}</ol>`:""}
+      <p class="mini">Hinweis: Die automatische Prüfung findet nur typische Fehler. Sie ersetzt nicht das Lesen durch deine Lehrkraft – lies deinen Text auch selbst noch einmal mit der Checkliste.</p></div>`;
+    if(!r.issues.length && r.woerter>=60) konfetti();
+    ana.scrollIntoView({behavior:"smooth", block:"start"});
+  }
+  zeichne(); nachOben();
+}
+
+/* =====================================================================
+   MERKZETTEL, INFOBLÄTTER, CHECKLISTE
+   ===================================================================== */
+function merkPage(){
+  stopAlles();
+  app.innerHTML = `<h2>🧠 Merkzettel Unit 2</h2>
+    <div class="no-print"><button class="btn" id="pr">🖨️ Drucken</button><button class="btn zweit" id="back">Zurück</button></div>
+    <div class="blatt"><div class="reim">He, she, it – das ${S_("s")} muss mit! 🐍<br><span style="font-size:1rem;color:var(--grau)">I, you, we, they – das s hat frei!</span></div>
+    <div class="spick">
+      <div>${M("1 · Simple present",`<p>Für Gewohnheiten, Tagesablauf, Hobbys, Tatsachen.<br><span class="en">I <b>play</b> · you <b>play</b> · he/she/it <b>play${S_("s")}</b> · we/they <b>play</b></span></p><p>Ersetz-Trick: <i>Abby → she, my dad → he, the dog → it</i> → mit s · <i>Tim and Lucy → they</i> → ohne s</p>`)}</div>
+      <div>${M("2 · Schreibung",`<p>+ s: play<b>s</b>, read<b>s</b><br>s, sh, ch, x + <b>es</b>: watch<b>es</b>, wash<b>es</b>, fix<b>es</b><br>go<b>es</b>, do<b>es</b> · have → <b>has</b><br>Mitlaut + y → <b>ies</b>: tid<b>ies</b>, carr<b>ies</b><br>Selbstlaut + y → <b>s</b>: play<b>s</b>, say<b>s</b></p>`)}</div>
+      <div>${M("3 · Aussprache",`<p>[s] 🐍 nach p, t, k: sleep<b>s</b>, eat<b>s</b><br>[z] 🐝 meistens: play<b>s</b>, read<b>s</b><br>[ɪz] nach Zischlauten: watch<b>es</b>, danc<b>es</b></p>`)}</div>
+      <div>${M("4 · Verneinung",`<p>I/you/we/they <b>don't</b> + Grundform<br>he/she/it <b>doesn't</b> + Grundform</p><p>She like${S_("s")} → She doe${S_("s")}n't like<br><b>Das s hüpft zu does!</b> Nie: <s>doesn't likes</s></p><p>Aber: <i>isn't, aren't, can't</i> – ohne don't!</p>`)}</div>
+      <div>${M("5 · Fragen & Kurzantworten",`<p><b>Do</b> you like tea? – Yes, I <b>do</b>. / No, I <b>don't</b>.<br><b>Does</b> Abby have a dog? – Yes, she <b>does</b>. / No, she <b>doesn't</b>.<br>Where <b>do</b> you live? What <b>does</b> she eat?</p><p>Nach Do/Does: <b>Grundform</b>! Nie: <s>Likes she …?</s></p>`)}</div>
+      <div>${M("6 · Signalwörter & Satzstellung",`<p>always · usually · often · sometimes · never<br>every day · on Mondays · at the weekend</p><p>always & Co. <b>vor</b> dem Verb: <i>I <b>always</b> get up at 7.</i><br>aber <b>nach</b> is/am/are: <i>She <b>is never</b> late.</i></p>`)}</div>
+      <div>${M("7 · in, at, on",`<p><b>in</b> the morning / afternoon / evening<br><b>at</b> night · <b>at</b> the weekend · <b>at</b> 7 o'clock<br><b>on</b> Monday · <b>on</b> Saturdays</p><p><b>in</b> Dean Street · <b>at</b> 14 Dean Street</p>`)}</div>
+      <div>${M("8 · Besondere Mehrzahl",`<p>man → men · woman → women · person → people<br>shelf → shelves · family → families · trophy → trophies<br>potato → potatoes · fish → <b>fish</b></p>`)}</div>
+      <div>${M("9 · Text „My day“ schreiben",`<p><b>Aufbau:</b> Anfang (Wer bin ich?) → morning → afternoon → evening → night → Schluss (Was mag ich?)</p><p><b>Bausteine:</b> First, … Then … After that, … After school, … In the evening, … At night, … Finally, …</p><p><b>Check:</b> s bei he/she/it? don't/doesn't? always vor dem Verb? I groß?</p>`)}</div>
+      <div>${M("10 · Wörter lernen",`<p>Wörter in <b>Gruppen</b> lernen (Zimmer, Möbel, Familie, Tagesablauf) – am besten mit einer <b>Mindmap</b>: Thema in die Mitte, Oberbegriffe (umbrella words) auf die Hauptäste.</p><p>Jeden Tag <b>10 Minuten</b> – laut sprechen und aufschreiben!</p>`)}</div>
+    </div></div>`;
+  document.getElementById("pr").onclick=()=>window.print(); document.getElementById("back").onclick=home; nachOben();
+}
+function infoPage(){
+  stopAlles();
+  const blaetter = [
+    ["Infoblatt 1: Simple present – Aussagesätze", TOPICS[0].wissen()],
+    ["Infoblatt 2: Schreibung und Aussprache des -s", TOPICS[1].wissen()],
+    ["Infoblatt 3: Verneinung mit don't / doesn't", TOPICS[2].wissen()],
+    ["Infoblatt 4: Fragen und Kurzantworten", TOPICS[3].wissen()],
+    ["Infoblatt 5: Signalwörter, Satzstellung, in / at / on", TOPICS[4].wissen()],
+    ["Infoblatt 6: Home & family – Wortschatz", TOPICS[6].wissen()+TOPICS[7].wissen()+TOPICS[5].wissen()],
+    ["Infoblatt 7: Einen Text über den Tagesablauf schreiben", `
+      ${W("So gehst du vor",`<ol class="eng"><li><b>Sammeln:</b> Notiere Stichwörter zu morning, afternoon, evening, night (und weekend).</li><li><b>Ordnen:</b> Bring die Stichwörter in die richtige Reihenfolge.</li><li><b>Schreiben:</b> Bilde aus jedem Stichwort einen Satz. Verbinde die Sätze mit first, then, after that, because …</li><li><b>Überprüfen:</b> Lies deinen Text mit der Checkliste (unten) noch einmal durch.</li></ol>`)}
+      ${tab(["Teil","Was schreibe ich?","Beispiel"],[
+        ["Anfang","Wer bin ich? Wo wohne ich? Mit wem?","Hi, my name is Lena. I'm ten and I live in Plymouth with my family."],
+        ["Morgen","Aufstehen, Frühstück, Schulweg","Every morning, I wake up at half past six. First, I have breakfast in the kitchen."],
+        ["Nachmittag","Hausaufgaben, Hobbys, Freunde","After school, I usually do my homework. Then I play football with my friends."],
+        ["Abend / Nacht","Abendessen, Fernsehen, Schlafengehen","In the evening, we have dinner. At night, I read a book and then I fall asleep."],
+        ["Schluss","Was gefällt mir? Was ist am Wochenende anders?","At the weekend I don't get up early. I love Saturdays!"]])}
+      ${A("Die häufigsten Fehler",`<ul class="eng"><li><s>My mum make breakfast.</s> → My mum make<b>s</b> breakfast.</li><li><s>She doesn't likes …</s> → She doesn't <b>like</b> …</li><li><s>I go always …</s> → I <b>always go</b> …</li><li><s>in the night</s> → <b>at night</b> · <s>in the weekend</s> → <b>at the weekend</b></li><li><s>i get up …</s> → <b>I</b> get up … · <s>monday</s> → <b>Monday</b></li></ul>`)}
+      ${B("Satzanfänge abwechseln",`<p>Nicht jeder Satz mit „I …“! Abwechslung: <i>Then I … · After that, I … · In the afternoon, I … · At 7 o'clock, I … · My favourite part of the day is …</i></p>`)}`]
+  ];
+  app.innerHTML = `<h2>📄 Infoblätter</h2>
+    <div class="chips no-print">${blaetter.map((b,i)=>`<button class="chip" data-i="${i}">${b[0].split(":")[0]}</button>`).join("")}</div>
+    <div class="no-print"><button class="btn" id="pr">🖨️ Alle drucken</button><button class="btn zweit" id="back">Zurück</button></div>
+    ${blaetter.map((b,i)=>`<div class="blatt ${i?"neu":""}" id="blatt${i}"><h3>${b[0]}</h3>${b[1]}</div>`).join("")}`;
+  app.querySelectorAll("[data-i]").forEach(c=>c.onclick=()=>document.getElementById("blatt"+c.dataset.i).scrollIntoView({behavior:"smooth"}));
+  document.getElementById("pr").onclick=()=>window.print(); document.getElementById("back").onclick=home; nachOben();
+}
+function checkPage(){
+  stopAlles();
+  const st = store.get("check")||{};
+  const log = store.get("testlog")||[];
+  app.innerHTML = `<h2>✅ Das kann ich schon!</h2>
+    <div class="blatt"><p>Hake ehrlich ab, was du schon sicher kannst. Wo du noch unsicher bist, übe das passende Thema noch einmal.</p>
+    <div class="check-liste">${CHECK.map((c,i)=>`<label><input type="checkbox" data-i="${i}" ${st[i]?"checked":""}> <span>${c}</span></label>`).join("")}</div><p class="mini" id="cz"></p></div>
+    ${log.length?`<div class="blatt"><h3>Deine letzten Abschlusstests</h3>${tab(["Datum","Ergebnis","ungefähre Note"],log.slice().reverse().map(x=>[x.d,x.p+" %",note(x.p)]))}</div>`:""}
+    <div class="no-print"><button class="btn" id="pr">🖨️ Drucken</button><button class="btn zweit" id="back">Zurück</button></div>`;
+  const zaehl=()=>{ const s=store.get("check")||{}; const n=Object.values(s).filter(Boolean).length; document.getElementById("cz").textContent=`${n} von ${CHECK.length} Punkten abgehakt.${n===CHECK.length?" 🎉 Du bist bereit für die Klassenarbeit!":""}`; };
+  app.querySelectorAll(".check-liste input").forEach(c=>c.onchange=()=>{ const s=store.get("check")||{}; s[c.dataset.i]=c.checked; store.set("check",s); zaehl(); if(c.checked && Object.values(s).filter(Boolean).length===CHECK.length) konfetti(); });
+  zaehl();
+  document.getElementById("pr").onclick=()=>window.print(); document.getElementById("back").onclick=home; nachOben();
+}
+
+/* =====================================================================
+   ABSCHLUSSTEST
+   ===================================================================== */
+const TEST_PLAN = [["s",4],["schreibung",2],["nicht",4],["fragen",4],["zeit",2],["pronomen",1],["woerter",2],["mehrzahl",1]];
+function startTest(){
+  stopAlles();
+  app.innerHTML = `<h2>🏆 Abschlusstest Unit 2</h2>
+    <div class="intro"><p>Der Test hat <b>25 Aufgaben</b>: Grammatik (simple present, don't/doesn't, Fragen, in/at/on …) und Vokabeln.</p>
+    <ul class="eng"><li>Du bekommst die Rückmeldung erst <b>am Ende</b> – wie in einer echten Klassenarbeit.</li>
+    <li>Jede Aufgabe hast du nur <b>einmal</b>. Lies genau!</li><li>Nimm dir ca. <b>20–25 Minuten</b> Zeit und benutze keine Hilfen.</li>
+    <li>Bei jedem Start gibt es andere Aufgaben.</li><li>Am Ende siehst du alle Lösungen und eine ungefähre Note.</li></ul>
+    <button class="btn orange" id="los">Test starten ▶</button><button class="btn zweit" id="back">Zurück</button></div>`;
+  document.getElementById("los").onclick=()=>{
+    let list=[];
+    TEST_PLAN.forEach(([id,n])=>{ const t=TOPICS.find(x=>x.id===id); list.push(...auswahl(shuffle(t.items.filter(q=>!q.say)).slice(0,n).sort((a,b)=>t.items.indexOf(a)-t.items.indexOf(b)), n)); });
+    const vw = shuffle(VOK_TEST).slice(0,5);
+    list.push(...vw.slice(0,3).map(w=>vokItem(w,"voc")), ...vw.slice(3).map(w=>vokItem(w,"mc")));
+    startQuiz(list, "Abschlusstest Unit 2", "test", {test:true});
+  };
+  document.getElementById("back").onclick=home; nachOben();
+}
+
+document.getElementById("homeBtn").onclick=home;
+home();
+</script>
+</body>
+</html>
