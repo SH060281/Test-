@@ -1,0 +1,1520 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Englisch Klasse 10 – Reported Speech üben</title>
+<meta name="description" content="Interaktive Übungsseite Englisch Klasse 10 (Gymnasium): Reported Speech / indirekte Rede – Backshift, Pronomen, Zeit- und Ortsangaben, Fragen, Aufforderungen, Modalverben, Reporting Verbs, Texte umschreiben, Merkhilfen, Lernkarten, Infoblätter und Probetest.">
+<meta name="theme-color" content="#14284b">
+<style>
+  :root{
+    --blau:#14284b; --blau2:#2b4c86; --hell:#f4f6fa; --rot:#c8102e; --rot-hell:#fdecee;
+    --gruen:#1f8a4c; --gruen-hell:#e7f6ed; --gelb:#fff6d6; --gelb-rand:#e9c46a; --lila:#6c3fb5;
+    --text:#1b1f24; --grau:#5b6573; --rand:#d6dde6; --radius:14px;
+  }
+  *{box-sizing:border-box}
+  html{font-size:17px}
+  body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;color:var(--text);background:var(--hell);line-height:1.55}
+  header{background:linear-gradient(90deg,#14284b,#2b4c86 65%,#c8102e);color:#fff;padding:12px 18px;position:sticky;top:0;z-index:5;box-shadow:0 2px 6px rgba(0,0,0,.15)}
+  .kopf{max-width:920px;margin:0 auto;display:flex;align-items:center;gap:12px;justify-content:space-between}
+  .kopf h1{font-size:1.1rem;margin:0;font-weight:700}
+  .kopf h1 span{display:block;font-weight:400;font-size:.82rem;opacity:.9}
+  .home-btn{background:rgba(255,255,255,.15);color:#fff;border:1px solid rgba(255,255,255,.4);border-radius:10px;padding:7px 12px;font-size:.9rem;cursor:pointer;white-space:nowrap}
+  .home-btn:hover{background:rgba(255,255,255,.28)}
+  main{max-width:920px;margin:0 auto;padding:18px 14px 60px}
+  h2{color:var(--blau);margin:.4em 0 .5em;font-size:1.5rem}
+  h3{color:var(--blau);margin:1.3em 0 .4em;font-size:1.15rem}
+  a{color:var(--blau2)}
+  .intro{background:#fff;border-radius:var(--radius);padding:16px 18px;border:1px solid var(--rand);margin-bottom:16px}
+  .karten{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px}
+  .karte{background:#fff;border:1px solid var(--rand);border-radius:var(--radius);padding:16px;cursor:pointer;text-align:left;font:inherit;color:inherit;display:flex;flex-direction:column;gap:5px;transition:transform .1s,box-shadow .1s}
+  .karte:hover,.karte:focus-visible{transform:translateY(-2px);box-shadow:0 6px 16px rgba(20,40,75,.13);outline:none;border-color:var(--blau2)}
+  .karte .ico{font-size:1.8rem}
+  .karte strong{font-size:1.05rem;color:var(--blau)}
+  .karte small{color:var(--grau)}
+  .karte .best{font-size:.85rem;color:var(--gruen);font-weight:600}
+  .karte .stufe{font-size:.78rem;font-weight:700;color:var(--lila)}
+  .karte.spezial{background:linear-gradient(135deg,#14284b,#2b4c86);color:#fff;border:none}
+  .karte.spezial.r{background:linear-gradient(135deg,#8f0b20,#c8102e)}
+  .karte.spezial.g{background:linear-gradient(135deg,#166534,#2a9d5c)}
+  .karte.spezial.l{background:linear-gradient(135deg,#4c2a85,#7c4fc4)}
+  .karte.spezial strong,.karte.spezial small,.karte.spezial .best,.karte.spezial .stufe{color:#fff}
+  .abschnitt-titel{margin:24px 0 10px;color:var(--grau);font-size:.85rem;text-transform:uppercase;letter-spacing:.06em;font-weight:700}
+
+  /* Kästen */
+  .wissen,.merke,.achtung,.beispiel,.deutsch,.profi{border-radius:12px;padding:12px 16px;margin:14px 0}
+  .wissen{background:#eaf1fb;border-left:6px solid var(--blau2)}
+  .merke{background:var(--gelb);border-left:6px solid var(--gelb-rand)}
+  .achtung{background:var(--rot-hell);border-left:6px solid var(--rot)}
+  .beispiel{background:var(--gruen-hell);border-left:6px solid var(--gruen)}
+  .deutsch{background:#f3f3f3;border-left:6px solid #222}
+  .profi{background:#f1ecfa;border-left:6px solid var(--lila)}
+  .kasten-titel{display:block;font-weight:800;font-size:.8rem;text-transform:uppercase;letter-spacing:.06em;margin-bottom:4px}
+  .wissen .kasten-titel{color:var(--blau2)} .merke .kasten-titel{color:#8a6100}
+  .achtung .kasten-titel{color:var(--rot)} .beispiel .kasten-titel{color:var(--gruen)}
+  .deutsch .kasten-titel{color:#222} .profi .kasten-titel{color:var(--lila)}
+  .wissen p:first-of-type,.merke p:first-of-type{margin-top:0}
+  .wissen p:last-child,.merke p:last-child,.achtung p:last-child,.beispiel p:last-child,.deutsch p:last-child,.profi p:last-child{margin-bottom:0}
+  .ds{font-style:italic;color:#333}
+  .rs{font-weight:600;color:var(--blau)}
+  mark{background:#ffe08a;padding:0 2px;border-radius:3px}
+  .pfeil{color:var(--rot);font-weight:800}
+  table.tab{border-collapse:collapse;margin:8px 0;width:100%;background:#fff;font-size:.95rem}
+  table.tab th,table.tab td{border:1px solid var(--rand);padding:6px 10px;text-align:left;vertical-align:top}
+  table.tab th{background:#eef2f8;color:var(--blau)}
+  .scroll{overflow-x:auto}
+  .chips{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0 14px}
+  .chip{background:#fff;border:1px solid var(--rand);border-radius:999px;padding:5px 12px;font:inherit;font-size:.88rem;cursor:pointer;color:var(--blau)}
+  .chip:hover{border-color:var(--blau2)}
+  .chip.an{background:var(--blau);color:#fff;border-color:var(--blau)}
+  ul.eng{margin:4px 0;padding-left:20px} ul.eng li{margin:3px 0}
+
+  /* Treppe (Merkhilfe Backshift) */
+  .treppe{display:flex;flex-direction:column;gap:6px;margin:10px 0}
+  .stufe-z{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+  .stufe-z .von{background:#fff;border:2px solid var(--blau2);border-radius:9px;padding:5px 10px;font-weight:600;min-width:11em}
+  .stufe-z .nach{background:var(--blau);color:#fff;border-radius:9px;padding:5px 10px;font-weight:600;min-width:11em}
+
+  /* Buttons */
+  .btn{display:inline-block;background:var(--blau);color:#fff;border:none;border-radius:11px;padding:11px 20px;font:inherit;font-weight:600;cursor:pointer;margin:4px 6px 4px 0}
+  .btn:hover{background:var(--blau2)}
+  .btn.zweit{background:#fff;color:var(--blau);border:2px solid var(--blau)}
+  .btn.klein{padding:6px 12px;font-size:.9rem}
+  .btn.rot{background:var(--rot)} .btn.rot:hover{background:#a30d25}
+  .btn.gruen{background:var(--gruen)}
+  .btn:disabled{opacity:.45;cursor:default}
+
+  /* Quiz */
+  .leiste{display:flex;align-items:center;gap:10px;margin:6px 0 14px;font-size:.9rem;color:var(--grau)}
+  .balken{flex:1;height:10px;background:#dde4ee;border-radius:6px;overflow:hidden}
+  .balken div{height:100%;background:var(--gruen);transition:width .3s}
+  .frage{background:#fff;border:1px solid var(--rand);border-radius:var(--radius);padding:18px}
+  .frage .art{font-size:.8rem;text-transform:uppercase;letter-spacing:.05em;color:var(--grau);font-weight:700}
+  .frage .q{font-size:1.1rem;margin:6px 0 10px;font-weight:600}
+  .sprech{background:#f7f9fc;border:1px solid var(--rand);border-left:5px solid var(--blau2);border-radius:10px;padding:10px 14px;margin:8px 0 12px;font-size:1.08rem}
+  .sprech .wer{font-weight:700;color:var(--blau)}
+  .rahmen{display:flex;flex-wrap:wrap;align-items:center;gap:6px 10px;font-size:1.05rem}
+  .rahmen .start{font-weight:600;color:var(--blau)}
+  .rahmen input.satz{flex:1 1 320px;font:inherit;font-size:1.05rem;border:2px solid var(--rand);border-radius:10px;padding:9px 12px;min-width:0}
+  .rahmen input.satz:focus{outline:none;border-color:var(--blau2);box-shadow:0 0 0 3px #d4e0f3}
+  input.satz.richtig{border-color:var(--gruen);background:var(--gruen-hell)}
+  input.satz.falsch{border-color:var(--rot);background:var(--rot-hell)}
+  .opts{display:grid;gap:9px;margin-top:10px}
+  .opt{background:#fff;border:2px solid var(--rand);border-radius:11px;padding:11px 14px;text-align:left;font:inherit;font-size:1.02rem;cursor:pointer;color:var(--text)}
+  .opt:hover:not(:disabled){border-color:var(--blau2);background:#f7f9fc}
+  .opt:disabled{cursor:default}
+  .opt.gewaehlt{border-color:var(--blau2);background:#eaf0f8;font-weight:600}
+  .opt.richtig{border-color:var(--gruen);background:var(--gruen-hell)}
+  .opt.falsch{border-color:var(--rot);background:var(--rot-hell)}
+  input.luecke,select.luecke{font:inherit;font-size:1.02rem;border:none;border-bottom:3px solid var(--blau2);background:#eef3fa;padding:2px 8px;width:9em;max-width:70vw;border-radius:6px 6px 0 0;text-align:center}
+  input.luecke:focus,select.luecke:focus{outline:2px solid #8fb0dc}
+  .richtig.luecke{border-color:var(--gruen)!important;background:var(--gruen-hell)!important}
+  .falsch.luecke{border-color:var(--rot)!important;background:var(--rot-hell)!important}
+  .lueckentext{font-size:1.05rem;line-height:2.3}
+  table.grid{border-collapse:collapse;margin:8px 0;width:100%}
+  table.grid td{padding:7px 8px;border-bottom:1px solid var(--rand);vertical-align:middle}
+  .zone{min-height:54px;border:2px dashed var(--rand);border-radius:11px;padding:8px;display:flex;flex-wrap:wrap;gap:7px;margin:8px 0;align-items:center}
+  .zone.ziel{background:#f7f9fc}
+  .zone .leer{color:var(--grau);font-size:.9rem}
+  .tile{background:#fff;border:2px solid var(--blau2);color:var(--blau);border-radius:9px;padding:6px 11px;font:inherit;font-size:1rem;font-weight:600;cursor:pointer}
+  .tipp-box{background:var(--gelb);border-radius:9px;padding:8px 12px;margin:8px 0;font-size:.95rem}
+  .fb{margin-top:16px;border-radius:12px;padding:14px 16px;animation:ein .25s ease}
+  @keyframes ein{from{opacity:0;transform:translateY(5px)}to{opacity:1}}
+  .fb.ok{background:var(--gruen-hell);border:2px solid var(--gruen)}
+  .fb.nein{background:#fff;border:2px solid var(--rot)}
+  .fb h4{margin:0 0 6px;font-size:1.1rem}
+  .fb.ok h4{color:var(--gruen)} .fb.nein h4{color:var(--rot)}
+  .fb .abs{margin:10px 0 0;padding:9px 12px;border-radius:9px}
+  .fb .warum{background:var(--rot-hell)}
+  .fb .loesung{background:var(--gruen-hell)}
+  .fb .regel{background:#eaf0f8}
+  .fb .abs b.t{display:block;margin-bottom:3px}
+  .weiter{margin-top:14px}
+  .ergebnis{text-align:center}
+  .ergebnis .gross{font-size:3rem;font-weight:800;color:var(--blau);margin:6px 0}
+  .ergebnis table.tab{max-width:620px;margin:10px auto;text-align:left}
+  .sterne{font-size:2rem;letter-spacing:4px}
+  ul.fehler{text-align:left;background:#fff;border:1px solid var(--rand);border-radius:12px;padding:12px 12px 12px 32px}
+  ul.fehler li{margin:6px 0}
+  .review{text-align:left;background:#fff;border:1px solid var(--rand);border-radius:12px;padding:10px 14px;margin:10px 0}
+  .review.ok{border-left:6px solid var(--gruen)} .review.nein{border-left:6px solid var(--rot)}
+  .review .mini{display:block}
+
+  /* Texte */
+  .zeile{background:#fff;border:1px solid var(--rand);border-radius:12px;padding:10px 14px;margin:10px 0}
+  .zeile .nr{display:inline-block;background:var(--blau);color:#fff;border-radius:50%;width:1.6em;height:1.6em;text-align:center;font-size:.85rem;line-height:1.6em;margin-right:6px}
+  .zeile .rueck{margin-top:8px;font-size:.95rem}
+  textarea.frei{width:100%;min-height:260px;font:inherit;font-size:1rem;border:2px solid var(--rand);border-radius:10px;padding:10px 12px}
+  textarea.frei:focus{outline:none;border-color:var(--blau2)}
+  .zwei{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+  @media (max-width:700px){.zwei{grid-template-columns:1fr}}
+  .musterbox{background:var(--gruen-hell);border-radius:12px;padding:12px 16px;line-height:1.7}
+  .analyse li{margin:5px 0}
+
+  /* Lernkarten */
+  .karteikarte{perspective:1000px;max-width:560px;margin:14px auto;cursor:pointer;height:240px}
+  .kk-innen{position:relative;width:100%;height:100%;transition:transform .5s;transform-style:preserve-3d}
+  .karteikarte.um .kk-innen{transform:rotateY(180deg)}
+  .kk-seite{position:absolute;inset:0;backface-visibility:hidden;-webkit-backface-visibility:hidden;border-radius:16px;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:18px 22px;text-align:center;font-size:1.15rem;box-shadow:0 6px 18px rgba(20,40,75,.15)}
+  .kk-vorn{background:#fff;border:2px solid var(--blau2)}
+  .kk-hinten{background:var(--blau);color:#fff;transform:rotateY(180deg)}
+  .kk-seite small{display:block;margin-top:10px;font-size:.8rem;opacity:.75}
+
+  /* Tempo-Trainer */
+  .tempo{text-align:center}
+  .tempo .direkt{font-size:1.5rem;font-weight:700;color:var(--blau);margin:12px 0}
+  .tempo .uhr{font-size:2rem;font-weight:800}
+  .tempo .opts{max-width:480px;margin:10px auto}
+
+  /* Infoblätter / Checkliste */
+  .blatt{background:#fff;border:1px solid var(--rand);border-radius:var(--radius);padding:16px 20px;margin:16px 0}
+  .blatt h3{margin-top:.2em;border-bottom:2px solid var(--rot);padding-bottom:4px}
+  .check-liste label{display:flex;gap:10px;align-items:flex-start;padding:6px 4px;border-bottom:1px solid #eef1f5;cursor:pointer}
+  .check-liste input{width:19px;height:19px;margin-top:3px;flex:none}
+  .druck-linie{display:none}
+
+  footer{text-align:center;color:var(--grau);font-size:.8rem;padding:20px}
+  .mini{font-size:.85rem;color:var(--grau)}
+  @media (max-width:520px){html{font-size:16px}.frage .q{font-size:1.04rem}}
+  @media print{
+    header,footer,.btn,.no-print,.chips{display:none!important}
+    body{background:#fff;font-size:11pt}
+    main{max-width:none;padding:0}
+    .blatt{border:none;padding:0;margin:0 0 14px}
+    .blatt.neu{break-before:page}
+    .wissen,.merke,.achtung,.beispiel,.deutsch,.profi,table{-webkit-print-color-adjust:exact;print-color-adjust:exact;break-inside:avoid}
+    .zeile{break-inside:avoid;border:none;padding:4px 0}
+    .druck-linie{display:block;border-bottom:1px solid #999;height:1.9em}
+  }
+</style>
+</head>
+<body>
+<header>
+  <div class="kopf">
+    <h1>🇬🇧 Englisch 10 · Reported Speech <span>Indirekte Rede: Aussagen · Fragen · Aufforderungen · Texte</span></h1>
+    <button class="home-btn" id="homeBtn" type="button">🏠 Start</button>
+  </div>
+</header>
+<main id="app"><noscript>Bitte JavaScript aktivieren, um die Übungen zu nutzen.</noscript></main>
+<footer>Übungsseite ohne Anmeldung · Es werden keine Daten gesendet · Dein Lernstand bleibt nur auf diesem Gerät gespeichert.</footer>
+
+<script>
+"use strict";
+/* =====================================================================
+   HILFSFUNKTIONEN FÜR DIE INHALTE
+   ===================================================================== */
+const box = (art, titel, inhalt) => `<div class="${art}"><span class="kasten-titel">${titel}</span>${inhalt}</div>`;
+const W  = (t,i)=>box("wissen","📘 Wissen"+(t?": "+t:""),i);
+const M  = (t,i)=>box("merke","📌 Merke"+(t?": "+t:""),i);
+const A  = (t,i)=>box("achtung","⚠️ Achtung – typischer Fehler"+(t?": "+t:""),i);
+const B  = (t,i)=>box("beispiel","✏️ Beispiel"+(t?": "+t:""),i);
+const DE = (t,i)=>box("deutsch","🇩🇪 Vergleich mit dem Deutschen"+(t?": "+t:""),i);
+const PR = (t,i)=>box("profi","🚀 Für Profis"+(t?": "+t:""),i);
+const ex = (d,r)=>`<div style="margin:5px 0"><span class="ds">${d}</span><br><span class="pfeil">→</span> <span class="rs">${r}</span></div>`;
+const tab = (kopf, zeilen)=>`<div class="scroll"><table class="tab"><tr>${kopf.map(k=>`<th>${k}</th>`).join("")}</tr>${zeilen.map(z=>`<tr>${z.map(c=>`<td>${c}</td>`).join("")}</tr>`).join("")}</table></div>`;
+
+/* =====================================================================
+   INHALTE – hier können Aufgaben ergänzt oder geändert werden
+   ---------------------------------------------------------------------
+   Aufgabentypen:
+   mc    : {t:"mc", q:"Frage", o:["RICHTIGE Antwort zuerst", "falsch", ...], e:"Erklärung"}
+   gap   : {t:"gap", d:["Sprecher","direkte Rede"], l:"Satz mit {Lücke|Alternative}", e:"..."}
+   tr    : {t:"tr", d:["Sprecher","direkte Rede"], s:"Satzanfang (that)", a:["Lösung mit {a|b} Varianten"], e:"..."}
+           (Wörter in {…|…} sind gleichwertige Varianten; {…|} heißt „darf fehlen“.
+            „that“ nach said/told … ist immer freiwillig, Kurzformen wie didn't werden automatisch erkannt.)
+   ord   : {t:"ord", d:[...], tiles:["Wort","Wort",…], a:["richtiger Satz"], e:"..."}
+   match : {t:"match", q:"Aufgabe", pairs:[["links","rechts"],…], e:"..."}
+   ===================================================================== */
+
+const BACKSHIFT_TAB = tab(["Direkte Rede","","Indirekte Rede (nach said / told / asked …)"],[
+  ["simple present<br><span class='ds'>“I <b>like</b> jazz.”</span>","<span class='pfeil'>→</span>","simple past<br><span class='rs'>She said she <b>liked</b> jazz.</span>"],
+  ["present progressive<br><span class='ds'>“I <b>am working</b>.”</span>","<span class='pfeil'>→</span>","past progressive<br><span class='rs'>He said he <b>was working</b>.</span>"],
+  ["simple past<br><span class='ds'>“I <b>saw</b> it.”</span>","<span class='pfeil'>→</span>","past perfect<br><span class='rs'>She said she <b>had seen</b> it.</span>"],
+  ["present perfect<br><span class='ds'>“I <b>have finished</b>.”</span>","<span class='pfeil'>→</span>","past perfect<br><span class='rs'>He said he <b>had finished</b>.</span>"],
+  ["present perfect progressive<br><span class='ds'>“I <b>have been waiting</b>.”</span>","<span class='pfeil'>→</span>","past perfect progressive<br><span class='rs'>She said she <b>had been waiting</b>.</span>"],
+  ["past progressive<br><span class='ds'>“I <b>was reading</b>.”</span>","<span class='pfeil'>→</span>","past perfect progressive (oft auch unverändert)<br><span class='rs'>He said he <b>had been reading</b>.</span>"],
+  ["past perfect<br><span class='ds'>“I <b>had left</b>.”</span>","<span class='pfeil'>→</span>","past perfect – <b>bleibt!</b><br><span class='rs'>She said she <b>had left</b>.</span>"],
+  ["will-future<br><span class='ds'>“I <b>will call</b>.”</span>","<span class='pfeil'>→</span>","would + Infinitiv<br><span class='rs'>He said he <b>would call</b>.</span>"],
+  ["going to-future<br><span class='ds'>“I <b>am going to</b> move.”</span>","<span class='pfeil'>→</span>","was / were going to<br><span class='rs'>She said she <b>was going to</b> move.</span>"]
+]);
+const MODAL_TAB = tab(["Direkte Rede","Indirekte Rede","Beispiel"],[
+  ["can","could","“I can swim.” → He said he <b>could</b> swim."],
+  ["may","might (Möglichkeit) / could (Erlaubnis)","“It may rain.” → She said it <b>might</b> rain."],
+  ["must / have to","had to (must ist auch möglich)","“I must go.” → He said he <b>had to</b> go."],
+  ["mustn't (Verbot)","mustn't / wasn't allowed to","“You mustn't smoke.” → He said I <b>mustn't</b> smoke / <b>wasn't allowed to</b> smoke."],
+  ["needn't / don't have to","didn't have to / didn't need to","“You needn't come.” → She said I <b>didn't have to</b> come."],
+  ["will / won't","would / wouldn't","“I won't tell.” → He said he <b>wouldn't</b> tell."],
+  ["shall (Frage / Angebot)","should","“Shall I help?” → She asked if she <b>should</b> help."],
+  ["would, could, should, might, ought to","bleiben gleich","“You should rest.” → He said I <b>should</b> rest."]
+]);
+const ZEIT_TAB = tab(["Direkte Rede","Indirekte Rede"],[
+  ["now","then / at that time / at that moment"],
+  ["today","that day"],["tonight","that night / that evening"],
+  ["yesterday","the day before / the previous day"],
+  ["tomorrow","the next day / the following day / the day after"],
+  ["last week / month / year","the week before / the previous week …"],
+  ["next week / month / year","the following week / the week after …"],
+  ["two days ago","two days before / two days earlier"],
+  ["here","there"],["this (book)","that (book) / the (book)"],["these (shoes)","those (shoes) / the (shoes)"],
+  ["come","go (oft, je nach Ort)"],["bring","take (oft, je nach Ort)"]
+]);
+const VERB_TAB = tab(["Reporting Verb","Muster","Beispiel","Deutsch"],[
+  ["say","say (that) …<br>say to sb (that) …","He <b>said</b> (that) he was tired.","sagen"],
+  ["tell","tell <b>sb</b> (that) …<br>tell sb (not) to do","She <b>told me</b> (that) she was tired.","jdm. sagen, erzählen"],
+  ["ask","ask (sb) if / wh-…<br>ask sb (not) to do","He <b>asked me</b> if I was ok.<br>She <b>asked me to</b> help her.","fragen, bitten"],
+  ["want to know / wonder","want to know if / wh-…","She <b>wanted to know</b> where I lived.","wissen wollen / sich fragen"],
+  ["explain, add, reply, answer, claim, complain, mention","+ (that) …","He <b>explained</b> that the bus was late.","erklären, hinzufügen, antworten …"],
+  ["promise, refuse, offer, agree, threaten","+ to do","She <b>promised to</b> help me.<br>He <b>refused to</b> tidy his room.","versprechen, sich weigern, anbieten, zustimmen, drohen"],
+  ["advise, warn, remind, order, encourage, invite","+ <b>sb</b> (not) to do","He <b>warned us not to</b> swim there.<br>She <b>reminded me to</b> buy milk.","raten, warnen, erinnern, befehlen, ermutigen, einladen"],
+  ["suggest","+ -ing<br>+ that sb (should) do","She <b>suggested going</b> to the cinema.","vorschlagen"],
+  ["admit, deny","+ -ing / + that …","He <b>admitted taking</b> the money.<br>She <b>denied</b> stealing it.","zugeben, abstreiten"],
+  ["apologise for, thank sb for, accuse sb of, congratulate sb on","+ Präposition + -ing","He <b>apologised for being</b> late.<br>She <b>accused</b> him <b>of lying</b>.","sich entschuldigen, danken, beschuldigen, gratulieren"]
+]);
+
+const TOPICS = [
+/* ---------------------------------------------------------------- 1 */
+{ id:"zeiten", ico:"⏪", titel:"Backshift – die Zeitverschiebung", kurz:"Jede Zeitform rutscht eine Stufe in die Vergangenheit.",
+  tipp:"<b>Ein Schritt zurück!</b> present → past · past / present perfect → past perfect · will → would. Das past perfect ist die Endstation – es bleibt.",
+  wissen:()=>`
+  ${W("Was ist Reported Speech?",`<p>Mit der <b>Reported Speech</b> (indirekte Rede) gibst du wieder, was jemand gesagt hat, ohne es wörtlich zu zitieren.</p>
+    ${ex("Direct speech: Lisa said, “I am tired.”","Reported speech: Lisa said (that) she was tired.")}
+    <p>Steht das Einleitungsverb in der Vergangenheit (<i>said, told, asked</i> …), werden die Zeitformen <b>eine Stufe zurückverschoben</b>. Das nennt man <b>backshift</b>.</p>`)}
+  ${BACKSHIFT_TAB}
+  ${M("",`<p><b>Present wird past, past wird past perfect – und das past perfect bleibt, weiter zurück geht es nicht.</b></p>`)}
+  ${A("",`<p>Bei Verneinungen und Fragen mit <i>do/does</i> verschwindet das <i>do</i> nicht einfach – es wird zu <i>did</i>:<br>
+    <span class="ds">“I <b>don't</b> like fish.”</span> <span class="pfeil">→</span> <span class="rs">He said he <b>didn't</b> like fish.</span><br>
+    <span class="ds">“I <b>didn't</b> see it.”</span> <span class="pfeil">→</span> <span class="rs">She said she <b>hadn't seen</b> it.</span></p>`)}
+  <p class="mini">In diesen Übungen soll immer zurückverschoben werden. Wann man es <i>nicht</i> muss, lernst du im Thema „Keine Zeitverschiebung“.</p>`,
+  items:[
+    {t:"gap", d:["Tom","I play football every Saturday."], l:"Tom said that he {played} football every Saturday.", e:"simple present (play) → simple past (played)"},
+    {t:"gap", d:["Anna","I am watching a film."], l:"Anna said that she {was watching} a film.", e:"present progressive (am watching) → past progressive (was watching)"},
+    {t:"gap", d:["Ben","I bought a new phone."], l:"Ben said that he {had bought} a new phone.", e:"simple past (bought) → past perfect (had bought)"},
+    {t:"gap", d:["Mia","I have finished my homework."], l:"Mia said that she {had finished} her homework.", e:"present perfect (have finished) → past perfect (had finished)"},
+    {t:"gap", d:["Leon","I will call you."], l:"Leon said that he {would call} me.", e:"will → would"},
+    {t:"gap", d:["Sarah","I am going to study medicine."], l:"Sarah said that she {was going to study} medicine.", e:"am going to → was going to"},
+    {t:"gap", d:["Paul","I was reading a book."], l:"Paul said that he {had been reading|was reading} a book.", e:"past progressive → past perfect progressive (had been reading). Im Alltag bleibt das past progressive oft auch stehen."},
+    {t:"gap", d:["Emily","I had already left."], l:"Emily said that she {had already left|had left already}.", e:"Das past perfect bleibt unverändert – weiter zurück geht es nicht."},
+    {t:"gap", d:["Max","We have been waiting for hours."], l:"Max said that they {had been waiting} for hours.", e:"present perfect progressive (have been waiting) → past perfect progressive (had been waiting)"},
+    {t:"gap", d:["Lara","I don't like spinach."], l:"Lara said that she {didn't like|did not like} spinach.", e:"don't like → didn't like (simple present → simple past, Verneinung mit did)"},
+    {t:"gap", d:["Jonas","I didn't see the accident."], l:"Jonas said that he {hadn't seen|had not seen} the accident.", e:"didn't see (simple past) → hadn't seen (past perfect)"},
+    {t:"gap", d:["Nina","My parents are visiting my aunt."], l:"Nina said that her parents {were visiting} her aunt.", e:"are visiting → were visiting (Plural: were!)"},
+    {t:"gap", d:["Felix","It won't rain."], l:"Felix said that it {wouldn't rain|would not rain}.", e:"won't (= will not) → wouldn't (= would not)"},
+    {t:"gap", d:["Clara","My brother works in a bank."], l:"Clara said that her brother {worked} in a bank.", e:"works → worked"},
+    {t:"gap", d:["Oskar","I have never eaten sushi."], l:"Oskar said that he {had never eaten} sushi.", e:"have never eaten → had never eaten"},
+    {t:"mc", q:"Welche Zeitform wird in der indirekten Rede aus dem <b>present perfect</b>?", o:["past perfect","simple past","past progressive","present perfect – es bleibt"], e:"present perfect (has/have done) → past perfect (had done)"},
+    {t:"mc", q:"“I <b>had</b> never <b>seen</b> snow before.” – Was passiert in der indirekten Rede mit <i>had seen</i>?", o:["Es bleibt: had seen","Es wird zu: saw","Es wird zu: has seen","Es wird zu: had had seen"], e:"Das past perfect ist die Endstation und bleibt unverändert."},
+    {t:"mc", q:"Kai said: “I <b>am going to</b> sell my bike.” → Kai said that he …", o:["was going to sell his bike.","is going to sell his bike.","had gone to sell his bike.","would going to sell his bike."], e:"am going to → was going to"},
+    {t:"tr", d:["Hannah","I live in Hamburg and I love it."], s:"Hannah said (that)", a:["she lived in Hamburg and {she |}loved it"], e:"Beide Verben werden zurückverschoben: live → lived, love → loved."},
+    {t:"tr", d:["Mr Weber","I have lost my car keys."], s:"Mr Weber said (that)", a:["he had lost his car keys"], e:"have lost → had lost; my → his"},
+    {t:"tr", d:["Jule","I will be sixteen next month."], s:"Jule said (that)", a:["she would be sixteen the {following month|month after|next month}","she would be 16 the {following month|month after|next month}"], e:"will be → would be; next month → the following month"}
+  ]},
+/* ---------------------------------------------------------------- 2 */
+{ id:"pronomen", ico:"👥", titel:"Pronomen & Begleiter", kurz:"I, you, my, your … – wer spricht über wen?",
+  tipp:"<b>Frag dich: Wer spricht – und mit wem?</b> Das „I“ des Sprechers wird meist zu he/she, das „you“ zu me, him, her, us oder them.",
+  wissen:()=>`
+  ${W("Die Perspektive wechselt",`<p>In der indirekten Rede erzählst <b>du</b> (oder jemand anderes), was eine dritte Person gesagt hat. Deshalb müssen sich die Pronomen und Possessivbegleiter (my, your …) an die neue Perspektive anpassen.</p>
+    ${ex("Lisa (to me): “<b>I</b> like <b>your</b> jacket.”","Lisa told me that <b>she</b> liked <b>my</b> jacket.")}
+    ${ex("Tom (to his friends): “<b>I</b> can help <b>you</b>.”","Tom told his friends that <b>he</b> could help <b>them</b>.")}`)}
+  ${tab(["direkt","indirekt (Beispiele)"],[["I / me / my","he, she / him, her / his, her"],["we / us / our","they / them / their (oder: we, wenn man selbst dazugehört)"],["you / your","I, me, my · he, him, his · she, her · we, us, our · they, them, their – je nachdem, wer angesprochen wurde"]])}
+  ${M("",`<p>Stell dir die Situation wie einen kleinen Film vor: <b>Wer redet? Wer hört zu? Wer erzählt es später weiter?</b> Dann ergeben sich die Pronomen von selbst.</p>`)}
+  ${A("",`<p>Erzählst du selbst, was jemand zu <b>dir</b> gesagt hat, wird „you“ zu <b>I / me / my</b>:<br><span class="ds">Mum: “<b>You</b> must tidy <b>your</b> room.”</span> <span class="pfeil">→</span> <span class="rs">Mum told me that <b>I</b> had to tidy <b>my</b> room.</span></p>`)}`,
+  items:[
+    {t:"tr", d:["Lisa (zu dir)","I like your jacket."], s:"Lisa told me (that)", a:["she liked my jacket"], e:"I → she, your → my (sie hat es zu dir gesagt)"},
+    {t:"tr", d:["Mr Brown","We will paint our house."], s:"Mr Brown said (that)", a:["they would paint their house"], e:"we → they, our → their, will → would"},
+    {t:"tr", d:["Tim (zu seinen Freunden)","I can help you with your project."], s:"Tim told his friends (that)", a:["he could help them with their project"], e:"I → he, you → them, your → their, can → could"},
+    {t:"tr", d:["Kate","My brother has lost his keys."], s:"Kate said (that)", a:["her brother had lost his keys"], e:"my → her; his bleibt his (es ist ja immer noch der Bruder)"},
+    {t:"tr", d:["Du (zu Paul)","I'll lend you my bike."], s:"I told Paul (that)", a:["I would lend him my bike","I would lend my bike to him"], e:"Du sprichst selbst: I bleibt I, my bleibt my – aber you (Paul) → him."},
+    {t:"tr", d:["Die Zwillinge","Our mum is making us a cake."], s:"The twins said (that)", a:["their mum was making them a cake","their mum was making a cake for them"], e:"our → their, us → them, is making → was making"},
+    {t:"tr", d:["Anna (zu Ben)","I love you."], s:"Anna told Ben (that)", a:["she loved him"], e:"I → she, you → him (Ben)"},
+    {t:"tr", d:["Deine Lehrerin (zu dir)","You must hand in your essay."], s:"My teacher told me (that)", a:["I {had to|must} hand in my essay","I {had to|must} hand my essay in"], e:"you → I, your → my, must → had to"},
+    {t:"tr", d:["Grandpa (zu dir)","I gave my old watch to your sister."], s:"Grandpa told me (that)", a:["he had given his old watch to my sister","he had given my sister his old watch"], e:"I → he, my → his, your → my, gave → had given"},
+    {t:"tr", d:["Sophie (zu dir und deinem Bruder)","I'll visit you at your new flat."], s:"Sophie told us (that)", a:["she would visit us at our new flat"], e:"you → us, your → our (ihr seid zu zweit)"},
+    {t:"gap", d:["Leon (zu Mia)","I have found your phone."], l:"Leon told Mia that {he} had found {her} phone.", e:"I → he (Leon), your → her (Mia)"},
+    {t:"gap", d:["Die Nachbarn (zu uns)","We will water your plants."], l:"The neighbours told us that {they} would water {our} plants.", e:"we → they, your → our"},
+    {t:"mc", d:["Paul (zu Lena)","Your idea is better than mine."], q:"Paul told Lena that ___ idea was better than ___.", o:["her … his","your … mine","his … hers","her … mine"], e:"Your (Lenas Idee) → her; mine (Pauls Idee) → his"},
+    {t:"mc", d:["Der Trainer (zu dir)","I'm proud of you."], q:"Wie gibst du das weiter?", o:["The coach told me that he was proud of me.","The coach told me that I was proud of him.","The coach told me that he was proud of you.","The coach told me that he is proud of me."], e:"I (Trainer) → he, you (du) → me, am → was"}
+  ]},
+/* ---------------------------------------------------------------- 3 */
+{ id:"zeitort", ico:"📅", titel:"Zeit- und Ortsangaben", kurz:"today → that day, here → there …",
+  tipp:"<b>Hier & jetzt wird dort & damals</b> (here & now → there & then). Tomorrow → the next day, yesterday → the day before, ago → before.",
+  wissen:()=>`
+  ${W("Warum ändern sich Zeit- und Ortsangaben?",`<p>Wenn du später oder an einem anderen Ort erzählst, was jemand gesagt hat, stimmen Wörter wie <i>today, tomorrow</i> oder <i>here</i> nicht mehr. Sie werden angepasst.</p>
+    ${ex("Ben (last Monday): “I'll do it <b>tomorrow</b>.”","Ben said he would do it <b>the next day</b>.")}`)}
+  ${ZEIT_TAB}
+  ${M("",`<p><b>Here & now → there & then.</b><br><b>this</b> → that, <b>these</b> → those · <b>ago</b> → before · <b>last</b> → the … before · <b>next</b> → the following …</p>`)}
+  ${PR("Nur ändern, wenn es nötig ist",`<p>Erzählst du noch am <b>selben Tag</b> und am <b>selben Ort</b>, was jemand gesagt hat, kannst du <i>today</i> oder <i>here</i> stehen lassen: <span class="rs">This morning Tom said he would call me tonight.</span> In Klassenarbeiten gilt aber meist: anpassen!</p>`)}`,
+  items:[
+    {t:"match", q:"Ordne die passende Angabe für die indirekte Rede zu.", pairs:[["today","that day"],["tomorrow","the next day"],["yesterday","the day before"],["now","then"],["here","there"]], e:"Here & now → there & then; tomorrow → the next day; yesterday → the day before"},
+    {t:"match", q:"Ordne die passende Angabe für die indirekte Rede zu.", pairs:[["this","that"],["these","those"],["two weeks ago","two weeks before"],["next year","the following year"],["last month","the month before"]], e:"this → that, these → those, ago → before, next → the following, last → the … before"},
+    {t:"gap", d:["Ella","I'm meeting Jo today."], l:"Ella said she was meeting Jo {that day}.", e:"today → that day"},
+    {t:"gap", d:["Ben","I saw her yesterday."], l:"Ben said he had seen her {the day before|the previous day}.", e:"yesterday → the day before / the previous day"},
+    {t:"gap", d:["Kim","We're leaving tomorrow."], l:"Kim said they were leaving {the next day|the following day|the day after}.", e:"tomorrow → the next day / the following day"},
+    {t:"gap", d:["Max","I'm busy now."], l:"Max said he was busy {then|at that time|at that moment}.", e:"now → then / at that time"},
+    {t:"gap", d:["Lily","I like it here."], l:"Lily said she liked it {there}.", e:"here → there"},
+    {t:"gap", d:["Jon","This book is great."], l:"Jon said {that|the} book was great.", e:"this → that"},
+    {t:"gap", d:["Mia","These shoes are new."], l:"Mia said {those|the} shoes were new.", e:"these → those"},
+    {t:"gap", d:["Dad","I moved to Hamburg twenty years ago."], l:"Dad said he had moved to Hamburg twenty years {before|earlier}.", e:"ago → before / earlier"},
+    {t:"gap", d:["Sam","I'll visit you next week."], l:"Sam said he would visit me {the following week|the week after|the next week}.", e:"next week → the following week / the week after"},
+    {t:"gap", d:["Zoe","I failed my driving test last month."], l:"Zoe said she had failed her driving test {the month before|the previous month}.", e:"last month → the month before / the previous month"},
+    {t:"gap", d:["Tom","I'm going to a concert tonight."], l:"Tom said he was going to a concert {that night|that evening}.", e:"tonight → that night / that evening"},
+    {t:"mc", q:"Welche Angabe ändert sich in der indirekten Rede normalerweise <b>nicht</b>?", o:["on Friday","tomorrow","here","last week"], e:"Feste Zeitangaben wie <i>on Friday, in 2025, at 8 o'clock</i> bleiben. Nur Angaben, die vom Sprechzeitpunkt abhängen (today, tomorrow, here …), ändern sich."},
+    {t:"mc", q:"Dein Freund sagt dir heute Morgen: “I'll call you tonight.” Am Nachmittag erzählst du es deiner Mutter. Was stimmt?", o:["Man kann „tonight“ stehen lassen, weil es noch derselbe Tag ist.","Man muss „tonight“ immer in „that night“ ändern.","Man muss „tonight“ weglassen.","Man muss „tonight“ in „the night before“ ändern."], e:"Zeit- und Ortsangaben ändert man nur, wenn sie aus der neuen Sicht nicht mehr passen. Am selben Tag passt „tonight“ noch."},
+    {t:"tr", d:["Lukas","I bought this jacket here two days ago."], s:"Lukas said (that)", a:["he had bought {that|the} jacket there two days {before|earlier}"], e:"bought → had bought, this → that, here → there, ago → before"}
+  ]},
+/* ---------------------------------------------------------------- 4 */
+{ id:"aussagen", ico:"💬", titel:"Aussagesätze komplett umwandeln", kurz:"Alles zusammen: Zeit, Pronomen, Zeit- und Ortsangaben.",
+  tipp:"<b>Die 4-T-Checkliste:</b> Tense (Zeit zurück) · Talker (Pronomen) · Time & place (Angaben) · Type (Satzart).",
+  wissen:()=>`
+  ${W("So gehst du vor",`<ol style="margin:4px 0;padding-left:22px">
+    <li><b>Einleitung</b> wählen: <i>He said (that) …</i> oder <i>He told me (that) …</i></li>
+    <li><b>Tense:</b> Zeitform eine Stufe zurück.</li>
+    <li><b>Talker:</b> Pronomen und my/your … anpassen.</li>
+    <li><b>Time & place:</b> today, here, this … anpassen.</li></ol>
+    ${ex("Olivia (to me): “I'll meet you here tomorrow.”","Olivia told me (that) she would meet me there the next day.")}`)}
+  ${M("",`<p><b>that</b> darfst du nach <i>said</i> / <i>told me</i> weglassen. Anführungszeichen und Komma fallen weg.</p>`)}
+  ${A("say oder tell?",`<p><b>tell</b> braucht immer eine Person: <span class="rs">She told <b>me</b> that …</span> – <span class="rs">She said that …</span><br>Falsch: <s>She said me …</s> · <s>She told that …</s></p>`)}`,
+  items:[
+    {t:"tr", d:["Jake","I'm tired because I worked all day."], s:"Jake said (that)", a:["he was tired because he had worked all day"], e:"am → was; worked → had worked; I → he"},
+    {t:"tr", d:["Hannah","My sister is getting married next month."], s:"Hannah said (that)", a:["her sister was getting married the {following month|month after|next month}"], e:"is getting → was getting; my → her; next month → the following month"},
+    {t:"tr", d:["Dad","I've lost my glasses again."], s:"Dad said (that)", a:["he had lost his glasses again"], e:"have lost → had lost; my → his"},
+    {t:"tr", d:["Olivia (zu dir)","I'll meet you here tomorrow."], s:"Olivia told me (that)", a:["she would meet me there {the next day|the following day|the day after}"], e:"will → would; you → me; here → there; tomorrow → the next day"},
+    {t:"tr", d:["The coach (zum Team)","We can win this game."], s:"The coach said (that)", a:["{they|we} could win {that|the} game"], e:"can → could; this → that; we → they (oder we, wenn du zum Team gehörst)"},
+    {t:"tr", d:["Noah","I didn't do my homework yesterday."], s:"Noah said (that)", a:["he hadn't done his homework {the day before|the previous day}"], e:"didn't do → hadn't done; yesterday → the day before"},
+    {t:"tr", d:["Grandma","I was a nurse when I was young."], s:"Grandma said (that)", a:["she had been a nurse when she {was|had been} young"], e:"was → had been. Im when-Nebensatz bleibt die Zeit oft gleich (when she was young)."},
+    {t:"tr", d:["Sophie","I have never been to London."], s:"Sophie said (that)", a:["she had never been to London"], e:"have never been → had never been"},
+    {t:"tr", d:["The pilot","We are flying at 10,000 metres now."], s:"The pilot said (that)", a:["they were flying at {10,000|10000|10 000|ten thousand} {metres|meters} {then|at that time|at that moment}"], e:"are flying → were flying; now → then; we → they"},
+    {t:"tr", d:["Lukas","I'm going to buy a new laptop this week."], s:"Lukas said (that)", a:["he was going to buy a new laptop {that|the} week"], e:"am going to → was going to; this week → that week"},
+    {t:"tr", d:["Ella","My parents don't let me go to the party tonight."], s:"Ella said (that)", a:["her parents {didn't let|wouldn't let} her go to the party that {night|evening}"], e:"don't let → didn't let; my → her; me → her; tonight → that night"},
+    {t:"tr", d:["Mr Klein","I have been teaching here for twenty years."], s:"Mr Klein said (that)", a:["he had been teaching there for {twenty|20} years"], e:"have been teaching → had been teaching; here → there"},
+    {t:"tr", d:["Leonie (zu dir)","I found your keys in the kitchen."], s:"Leonie told me (that)", a:["she had found my keys in the kitchen"], e:"found → had found; your → my"},
+    {t:"tr", d:["Deine Freunde (zu dir)","We are planning a surprise party for you."], s:"My friends told me (that)", a:["they were planning a surprise party for me"], e:"are planning → were planning; we → they; you → me"},
+    {t:"mc", d:["Lea (zu dir)","I'll bring my guitar tomorrow."], q:"Welche Umwandlung ist vollständig richtig?", o:["Lea told me she would bring her guitar the next day.","Lea said me she would bring her guitar the next day.","Lea told me she will bring her guitar tomorrow.","Lea told me she would bring my guitar the next day."], e:"tell + Person; will → would; my → her; tomorrow → the next day"}
+  ]},
+/* ---------------------------------------------------------------- 5 */
+{ id:"fragen", ico:"❓", titel:"Fragen in der indirekten Rede", kurz:"if / whether und Fragewörter – mit Aussagesatz-Wortstellung.",
+  tipp:"<b>Aus der Frage wird eine Aussage:</b> kein do/does/did, kein Fragezeichen, Subjekt vor Verb. Ja/Nein-Fragen mit <b>if / whether</b> („ob“).",
+  wissen:()=>`
+  ${W("Zwei Arten von Fragen",`<p><b>1. Ja/Nein-Fragen</b> (Entscheidungsfragen) werden mit <b>if</b> oder <b>whether</b> (= ob) eingeleitet:</p>
+    ${ex("Lucy: “<b>Do you like</b> pizza?”","Lucy asked me <b>if I liked</b> pizza.")}
+    <p><b>2. Fragen mit Fragewort</b> (who, what, where, when, why, how …) behalten das Fragewort:</p>
+    ${ex("Tom: “Where <b>do you live</b>?”","Tom asked me where <b>I lived</b>.")}
+    <p>Einleitungen: <i>asked (me), wanted to know, wondered</i>.</p>`)}
+  ${M("Aus Frage wird Aussage",`<ul class="eng"><li><b>Kein</b> do / does / did als Hilfsverb mehr.</li><li>Wortstellung wie im Aussagesatz: <b>Fragewort – Subjekt – Verb</b>.</li><li><b>Kein Fragezeichen</b> am Ende.</li><li>Zeitform, Pronomen und Zeitangaben wie immer anpassen.</li></ul>`)}
+  ${A("Wortstellung",`<p>Falsch: <s>He asked me where <b>did I live</b>.</s> · <s>She asked what <b>was my name</b>.</s><br>
+    Richtig: <span class="rs">He asked me where <b>I lived</b>.</span> · <span class="rs">She asked what <b>my name was</b>.</span></p>`)}
+  ${PR("Fragen nach dem Subjekt",`<p>Fragt das Fragewort selbst nach dem Subjekt (<i>Who broke the window?</i>), bleibt die Wortstellung gleich: <span class="rs">He asked who <b>had broken</b> the window.</span></p>`)}
+  ${DE("",`<p>Im Deutschen sagst du auch: „Er fragte mich, <b>wo ich wohne</b>“ – nicht „wo wohne ich“. Im Englischen ist es genauso!</p>`)}`,
+  items:[
+    {t:"tr", d:["Lucy (zu dir)","Do you like pizza?"], s:"Lucy asked me", a:["if I liked pizza"], e:"Ja/Nein-Frage → if/whether; do you like → I liked"},
+    {t:"tr", d:["Mum (zu dir)","Have you tidied your room?"], s:"Mum asked me", a:["if I had tidied my room"], e:"have you tidied → I had tidied (Wortstellung: Subjekt vor Verb)"},
+    {t:"tr", d:["Tom (zu dir)","Where do you live?"], s:"Tom asked me", a:["where I lived"], e:"Fragewort bleibt, do fällt weg: where I lived"},
+    {t:"tr", d:["The teacher (zu dir)","Why are you late?"], s:"The teacher asked me", a:["why I was late"], e:"why are you → why I was (Subjekt vor Verb)"},
+    {t:"tr", d:["Ben (zu dir)","What did you do last weekend?"], s:"Ben asked me", a:["what I had done the {weekend before|previous weekend}"], e:"did you do → I had done; last weekend → the weekend before"},
+    {t:"tr", d:["Jenny (zu dir)","Can you help me?"], s:"Jenny asked me", a:["if I could help her"], e:"can you → I could; me → her"},
+    {t:"tr", d:["The officer (zu Mr Fox)","Where were you at nine o'clock?"], s:"The officer asked Mr Fox", a:["where he had been at {nine o'clock|9 o'clock|nine|9}"], e:"were you → he had been"},
+    {t:"tr", d:["Ella (zu dir)","Will you come to my party?"], s:"Ella asked me", a:["if I would come to her party"], e:"will you → I would; my → her"},
+    {t:"tr", d:["Grandpa (zu dir)","How long have you been learning English?"], s:"Grandpa asked me", a:["how long I had been learning English"], e:"have you been learning → I had been learning"},
+    {t:"tr", d:["Mr Smith","Who broke the window?"], s:"Mr Smith wanted to know", a:["who had broken the window"], e:"„Who“ ist hier das Subjekt – die Wortstellung bleibt, nur die Zeit wird verschoben: who had broken"},
+    {t:"tr", d:["Sara (zu dir)","What is your favourite band?"], s:"Sara asked me", a:["what my favourite band was"], h:"Achtung: Das Verb wandert ans Ende!", e:"what is your band → what my band was (Verb ans Ende!)"},
+    {t:"tr", d:["The receptionist (zu euch)","How many nights are you going to stay?"], s:"The receptionist asked us", a:["how many nights we were going to stay"], e:"are you going to → we were going to"},
+    {t:"tr", d:["Kim (zu dir)","Is this your bag?"], s:"Kim asked me", a:["if {that|this|it} was my bag"], e:"is this your bag → if that was my bag"},
+    {t:"tr", d:["Leo","Which bus should I take?"], s:"Leo wondered", a:["which bus he should take"], e:"should bleibt; which bus should I → which bus he should"},
+    {t:"ord", d:["Tina (zu dir)","Where have you been?"], tiles:["Tina","asked","me","where","I","had","been"], a:["Tina asked me where I had been"], e:"Fragewort – Subjekt – Verb: where I had been"},
+    {t:"ord", d:["Mr Lee (zu Tom)","Did you finish the test?"], tiles:["Mr Lee","asked","Tom","if","he","had","finished","the","test"], a:["Mr Lee asked Tom if he had finished the test"], e:"did you finish → if he had finished"},
+    {t:"ord", d:["Anna","What time does the film start?"], tiles:["Anna","wanted","to","know","what","time","the","film","started"], a:["Anna wanted to know what time the film started"], e:"does … start → started (kein does mehr, Subjekt vor Verb)"},
+    {t:"mc", q:"Welcher Satz ist richtig?", o:["He asked me where I lived.","He asked me where did I live.","He asked me where I did live.","He asked me where do I live?"], e:"Kein do/did, Subjekt vor Verb, kein Fragezeichen."},
+    {t:"mc", d:["Lina (zu dir)","Do you speak French?"], q:"Wie lautet die indirekte Frage?", o:["Lina asked me if I spoke French.","Lina asked me that I spoke French.","Lina asked me did I speak French.","Lina asked me if do I speak French."], e:"Ja/Nein-Frage → if/whether + Aussagesatz"}
+  ]},
+/* ---------------------------------------------------------------- 6 */
+{ id:"befehle", ico:"📢", titel:"Aufforderungen & Bitten", kurz:"tell / ask sb (not) to do sth",
+  tipp:"<b>Befehl → to + Infinitiv, Verbot → not to + Infinitiv.</b> tell sb to … (Anweisung) · ask sb to … (Bitte).",
+  wissen:()=>`
+  ${W("Aufforderungen wiedergeben",`<p>Befehle, Anweisungen und Bitten gibst du mit <b>tell / ask / order / warn … + Person + (not) to + Infinitiv</b> wieder. Die Zeitverschiebung entfällt hier!</p>
+    ${ex("Teacher: “Open your books!”","The teacher <b>told us to open</b> our books.")}
+    ${ex("Mum: “Don't forget your keys!”","Mum <b>told me not to forget</b> my keys.")}
+    ${ex("Lisa: “Please close the window.” / “Could you close the window?”","Lisa <b>asked me to close</b> the window.")}`)}
+  ${M("",`<p><b>tell</b> → Anweisung, Befehl · <b>ask</b> → höfliche Bitte · <b>warn</b> → Warnung · <b>order</b> → strenger Befehl<br>Verneinung: <b>not to</b> + Infinitiv (nicht: <s>don't</s>!)</p>`)}
+  ${A("",`<p>Falsch: <s>She told me don't shout.</s> · <s>She said me to shout.</s><br>Richtig: <span class="rs">She told me <b>not to shout</b>.</span></p>`)}`,
+  items:[
+    {t:"tr", d:["The teacher (zur Klasse)","Open your books!"], s:"The teacher told us", a:["to open our books"], e:"Befehl → to + Infinitiv; your → our"},
+    {t:"tr", d:["Mum (zu dir)","Don't forget your keys!"], s:"Mum told me", a:["not to forget my keys"], e:"Verbot → not to + Infinitiv"},
+    {t:"tr", d:["Lisa (zu dir)","Please close the window."], s:"Lisa asked me", a:["to close the window"], e:"Bitte → ask sb to; please fällt weg"},
+    {t:"tr", d:["The doctor (zu Mr Hill)","Stay in bed for three days."], s:"The doctor told Mr Hill", a:["to stay in bed for {three|3} days"], e:"tell sb to + Infinitiv"},
+    {t:"tr", d:["The coach (zu den Spielern)","Don't be late tomorrow!"], s:"The coach told the players", a:["not to be late {the next day|the following day|the day after}"], e:"not to + Infinitiv; tomorrow → the next day"},
+    {t:"tr", d:["Dad (zu dir)","Could you pass me the salt, please?"], s:"Dad asked me", a:["to pass him the salt","to pass the salt to him"], e:"Höfliche Frage als Bitte → ask sb to; me → him"},
+    {t:"tr", d:["The police officer (zum Fahrer)","Show me your driving licence!"], s:"The police officer ordered the driver", a:["to show {him|her} his {driving licence|driving license|driver's licence|driver's license|licence|license}"], e:"order sb to; me → him/her; your → his"},
+    {t:"tr", d:["Anna (zu dir)","Please don't tell anyone."], s:"Anna asked me", a:["not to tell {anyone|anybody}"], e:"Bitte + Verbot → ask sb not to"},
+    {t:"tr", d:["The teacher (zur Klasse)","Be quiet and listen!"], s:"The teacher told us", a:["to be quiet and {to |}listen"], e:"to be quiet and (to) listen"},
+    {t:"tr", d:["Mr Jones (zu den Kindern)","Don't touch the paintings!"], s:"Mr Jones warned the children", a:["not to touch the paintings"], e:"warn sb not to + Infinitiv"},
+    {t:"gap", d:["Mrs Green (zu Paul)","Don't park here!"], l:"Mrs Green told Paul {not to park} {there}.", e:"not to park; here → there"},
+    {t:"gap", d:["The teacher (zu Mia)","Write your name on the paper."], l:"The teacher told Mia {to write} {her} name on the paper.", e:"to write; your → her"},
+    {t:"mc", q:"Welcher Satz ist richtig?", o:["She told me not to shout.","She told me don't shout.","She said me not to shout.","She told me to not shouting."], e:"tell + Person + not to + Infinitiv"},
+    {t:"mc", d:["Jan","Could you open the door, please?"], q:"Jan ___ me to open the door.", o:["asked","said","wanted","talked"], e:"Eine höfliche Bitte gibt man mit <b>ask sb to</b> wieder. <i>say</i> geht nicht mit Person + to."},
+    {t:"mc", q:"Was passiert bei Aufforderungen mit der Zeitform?", o:["Es gibt keine Zeitverschiebung – man nimmt to + Infinitiv.","Man verschiebt den Imperativ ins simple past.","Man nimmt would + Infinitiv.","Man nimmt das past perfect."], e:"Aufforderungen: tell/ask sb (not) to + Infinitiv – ganz ohne Backshift."}
+  ]},
+/* ---------------------------------------------------------------- 7 */
+{ id:"modal", ico:"🔑", titel:"Modalverben", kurz:"can → could, will → would, must → had to …",
+  tipp:"<b>can → could · may → might · must → had to · will → would · shall → should.</b> would, could, should, might bleiben.",
+  wissen:()=>`
+  ${W("Modalverben in der indirekten Rede",`<p>Auch Modalverben werden zurückverschoben – manche haben aber keine Vergangenheitsform und bleiben einfach gleich.</p>`)}
+  ${MODAL_TAB}
+  ${M("",`<p><b>„-ould“-Regel:</b> will → w<b>ould</b>, shall → sh<b>ould</b>, can → c<b>ould</b>. Was schon auf -ould oder -ight endet, bleibt.</p>`)}
+  ${A("must not ≠ didn't have to",`<p><i>mustn't</i> = nicht dürfen (Verbot). <i>didn't have to</i> = nicht müssen. Das ist ein großer Unterschied!<br>
+    <span class="ds">“You mustn't use your phone.”</span> <span class="pfeil">→</span> <span class="rs">He said we <b>weren't allowed to</b> use our phones.</span></p>`)}`,
+  items:[
+    {t:"gap", d:["Ali","I can swim 2 km."], l:"Ali said he {could} swim 2 km.", e:"can → could"},
+    {t:"gap", d:["Nora","I may be late."], l:"Nora said she {might} be late.", e:"may → might"},
+    {t:"gap", d:["Mr Hill (zu dir)","You must wear a helmet."], l:"Mr Hill told me I {had to|must} wear a helmet.", e:"must → had to (must ist auch möglich)"},
+    {t:"gap", d:["Jan","I will help you."], l:"Jan said he {would} help me.", e:"will → would"},
+    {t:"gap", d:["Max","Shall I open the window?"], l:"Max asked if he {should} open the window.", e:"shall (Angebot) → should"},
+    {t:"gap", d:["Dr Lee (zu dir)","You should eat more vegetables."], l:"Dr Lee told me I {should} eat more vegetables.", e:"should bleibt"},
+    {t:"gap", d:["Ella","We have to leave early."], l:"Ella said they {had to} leave early.", e:"have to → had to"},
+    {t:"gap", d:["Mum (zu dir)","You needn't bring anything."], l:"Mum said I {didn't have to|didn't need to|needn't|need not} bring anything.", e:"needn't → didn't have to / didn't need to"},
+    {t:"gap", d:["Tim","It might snow tonight."], l:"Tim said it {might} snow {that night|that evening}.", e:"might bleibt; tonight → that night"},
+    {t:"gap", d:["Lara","I won't be able to come."], l:"Lara said she {wouldn't|would not} be able to come.", e:"won't → wouldn't"},
+    {t:"gap", d:["Ben (zu dir)","Can I borrow your pen?"], l:"Ben asked if he {could} borrow my pen.", e:"can → could"},
+    {t:"gap", d:["Grandpa","I could read when I was four."], l:"Grandpa said he {could|had been able to} read when he was four.", e:"could bleibt (oder: had been able to)"},
+    {t:"mc", q:"Welche Modalverben bleiben in der indirekten Rede <b>unverändert</b>?", o:["would, could, should, might","will, can, may, must","can, could, will, would","must, have to, shall, may"], e:"would, could, should, might (und ought to) haben keine weitere Vergangenheitsform – sie bleiben."},
+    {t:"mc", d:["The teacher","You mustn't use your phones in class."], q:"The teacher told us that we ___ our phones in class.", o:["weren't allowed to use","didn't have to use","don't have to use","hadn't to use"], e:"mustn't = Verbot → wasn't/weren't allowed to (oder mustn't). <i>didn't have to</i> hieße „nicht müssen“ – falscher Sinn!"},
+    {t:"tr", d:["Felix","I can't come because I have to work."], s:"Felix said (that)", a:["he couldn't come because he had to work"], e:"can't → couldn't; have to → had to"}
+  ]},
+/* ---------------------------------------------------------------- 8 */
+{ id:"verben", ico:"🗣️", titel:"say, tell & Reporting Verbs", kurz:"promise, refuse, suggest, admit, deny, warn …",
+  tipp:"<b>SAY something – TELL somebody.</b> Mit Reporting Verbs (promise, refuse, suggest …) klingt dein Text abwechslungsreicher – achte auf das Muster danach!",
+  wissen:()=>`
+  ${W("say oder tell?",`<p><b>say</b> (something) (to somebody): <span class="rs">He said (to me) that he was hungry.</span><br>
+    <b>tell</b> <u>somebody</u> (something): <span class="rs">He told <b>me</b> that he was hungry.</span></p>
+    <p>Feste Ausdrücke: <b>tell</b> the truth, tell a lie, tell a story, tell a joke, tell the time · <b>say</b> hello / goodbye / sorry, say a prayer</p>`)}
+  ${W("Reporting Verbs – mehr als „said“",`<p>Statt immer <i>said</i> zu schreiben, kannst du mit einem passenden Verb zeigen, <b>wie</b> etwas gesagt wurde. Oft fällt dann sogar der Nebensatz weg:</p>
+    ${ex("Kevin: “No, I won't apologise!”","Kevin <b>refused to apologise</b>.")}
+    ${ex("Amy: “Let's take the train.”","Amy <b>suggested taking</b> the train.")}`)}
+  ${VERB_TAB}
+  ${A("suggest",`<p>Falsch: <s>She suggested to go.</s> · Richtig: <span class="rs">She suggested <b>going</b>.</span> / <span class="rs">She suggested that we (should) go.</span></p>`)}`,
+  items:[
+    {t:"gap", d:"Setze say oder tell in der richtigen Form ein.", l:"She {told} me that she was hungry.", e:"tell + Person (me)"},
+    {t:"gap", d:"Setze say oder tell in der richtigen Form ein.", l:"He {said} that he was hungry.", e:"say ohne Person"},
+    {t:"gap", d:"Setze say oder tell in der richtigen Form ein.", l:"They {said} to us that the bus was late.", e:"say <b>to</b> sb – mit „to“ nimmt man say"},
+    {t:"gap", d:"Setze say oder tell in der richtigen Form ein.", l:"Could you {tell} me the way to the station?", e:"tell + Person"},
+    {t:"gap", d:"Setze say oder tell in der richtigen Form ein.", l:"He {said} goodbye and left.", e:"say goodbye (fester Ausdruck)"},
+    {t:"gap", d:"Setze say oder tell in der richtigen Form ein.", l:"You should always {tell} the truth.", e:"tell the truth (fester Ausdruck)"},
+    {t:"mc", d:["Tim","I'm sorry I broke your cup."], q:"Tim ___ for breaking my cup.", o:["apologised","admitted","refused","offered"], e:"apologise <b>for</b> + -ing = sich entschuldigen für"},
+    {t:"mc", d:["Ana","I'll definitely be there."], q:"Ana ___ to be there.", o:["promised","denied","suggested","accused"], e:"promise to do = versprechen"},
+    {t:"mc", d:["Jake","No, I won't tidy my room!"], q:"Jake ___ to tidy his room.", o:["refused","offered","admitted","reminded"], e:"refuse to do = sich weigern"},
+    {t:"mc", d:["Rosie","Yes, I took the money."], q:"Rosie ___ taking the money.", o:["admitted","refused","promised","offered"], e:"admit + -ing = zugeben"},
+    {t:"mc", d:["Kai","I didn't steal the bike!"], q:"Kai ___ stealing the bike.", o:["denied","admitted","suggested","warned"], e:"deny + -ing = abstreiten"},
+    {t:"mc", d:["Liam","Shall I carry your bag?"], q:"Liam ___ to carry my bag.", o:["offered","suggested","denied","apologised"], e:"offer to do = anbieten"},
+    {t:"mc", d:["My teacher (zu mir)","You should revise more."], q:"My teacher ___ me to revise more.", o:["advised","suggested","said","apologised"], e:"advise sb to do = jdm. raten (suggest geht nicht mit Person + to)"},
+    {t:"mc", d:["The lifeguard (zu uns)","Don't swim here – it's dangerous!"], q:"The lifeguard ___ us not to swim there.", o:["warned","promised","suggested","admitted"], e:"warn sb not to do = warnen"},
+    {t:"mc", d:["Mia","Let's order pizza."], q:"Mia ___ ordering pizza.", o:["suggested","offered","promised","told"], e:"Let's … → suggest + -ing"},
+    {t:"mc", d:["Dad (zu mir)","Remember to buy milk!"], q:"Dad ___ me to buy milk.", o:["reminded","remembered","suggested","said"], e:"remind sb to do = jdn. erinnern (remember = sich selbst erinnern)"},
+    {t:"mc", d:["Leo (zu Ben)","You cheated in the test!"], q:"Leo ___ Ben of cheating in the test.", o:["accused","told","warned","denied"], e:"accuse sb <b>of</b> + -ing = beschuldigen"},
+    {t:"mc", d:["Grandma (zu mir)","Well done – you passed your exam!"], q:"Grandma ___ me on passing my exam.", o:["congratulated","thanked","admitted","reminded"], e:"congratulate sb <b>on</b> + -ing = gratulieren"},
+    {t:"mc", d:["Nils","OK, I'll come with you."], q:"Nils ___ to come with us.", o:["agreed","denied","suggested","accused"], e:"agree to do = zustimmen, einwilligen"},
+    {t:"tr", d:["Jonas (zu dir)","I'll pay you back next week."], s:"Jonas promised", a:["to pay me back the {following week|week after|next week}","that he would pay me back the {following week|week after|next week}"], e:"promise to do; next week → the following week"},
+    {t:"tr", d:["Kevin","I won't apologise!"], s:"Kevin refused", a:["to {apologise|apologize}"], e:"refuse to do"},
+    {t:"tr", d:["Amy","Let's take the train."], s:"Amy suggested", a:["taking the train","that we {should |}take the train","that they {should |}take the train","that we took the train"], e:"suggest + -ing (oder: that we (should) take)"},
+    {t:"tr", d:["My brother","I didn't eat the cake."], s:"My brother denied", a:["{eating|having eaten} the cake","that he had eaten the cake"], e:"deny + -ing"},
+    {t:"tr", d:["My mum (zu mir)","You should talk to your teacher."], s:"My mum advised me", a:["to talk to my teacher"], e:"advise sb to do; your → my"},
+    {t:"tr", d:["The electrician (zu uns)","Don't touch the cable!"], s:"The electrician warned us", a:["not to touch the cable"], e:"warn sb not to do"},
+    {t:"tr", d:["Lily","I'm sorry I'm late."], s:"Lily apologised", a:["for being late","for {having been|her being} late"], e:"apologise for + -ing"},
+    {t:"tr", d:["Ben (zu dir)","Shall I help you with the dishes?"], s:"Ben offered", a:["to help me with the dishes"], e:"offer to do"},
+    {t:"tr", d:["Ollie","Yes, I broke the vase."], s:"Ollie admitted", a:["{breaking|having broken} the vase","that he had broken the vase"], e:"admit + -ing (oder: admitted that he had broken)"}
+  ]},
+/* ---------------------------------------------------------------- 9 */
+{ id:"ohne", ico:"⛔", titel:"Keine Zeitverschiebung", kurz:"says, allgemeine Wahrheiten, past perfect …",
+  tipp:"<b>Kein Backshift</b>, wenn das Einleitungsverb im Präsens steht (says, has said, will say). Bei allgemeinen Wahrheiten ist er freiwillig.",
+  wissen:()=>`
+  ${W("Wann bleibt die Zeitform gleich?",`<ol style="margin:4px 0;padding-left:22px">
+    <li><b>Einleitungsverb im present / present perfect / future:</b> <i>says, has said, will tell</i> …<br>${ex("Lisa says: “I'm hungry.”","Lisa says (that) she <b>is</b> hungry.")}</li>
+    <li><b>Allgemeine Wahrheiten / Naturgesetze</b> – Backshift ist freiwillig:<br>${ex("Our teacher said: “Water boils at 100 °C.”","Our teacher said that water <b>boils</b> / <b>boiled</b> at 100 °C.")}</li>
+    <li><b>Was immer noch stimmt</b> – Backshift ist freiwillig (im Test im Zweifel zurückverschieben):<br>${ex("Tom said: “I live in Kiel.” (er wohnt immer noch dort)","Tom said he <b>lives</b> / <b>lived</b> in Kiel.")}</li>
+    <li><b>past perfect</b> und <b>would, could, should, might, ought to</b> bleiben immer gleich.</li></ol>`)}
+  ${M("",`<p>Steht <b>say</b> in der <b>Gegenwart</b>, bleibt auch die <b>Zeit</b> in der Gegenwart: <b>says → keine Verschiebung</b>. Pronomen musst du trotzdem anpassen!</p>`)}`,
+  items:[
+    {t:"gap", d:["Lisa says","I'm hungry."], l:"Lisa says that she {is} hungry.", e:"Einleitungsverb im Präsens (says) → keine Zeitverschiebung"},
+    {t:"gap", d:["Our teacher always says","Practice makes perfect."], l:"Our teacher always says that practice {makes} perfect.", e:"says → keine Zeitverschiebung"},
+    {t:"gap", d:["Galileo said","The earth moves around the sun."], l:"Galileo said that the earth {moves|moved} around the sun.", e:"Allgemeine Wahrheit → beides möglich (moves / moved)"},
+    {t:"gap", d:["Tom has just said","I'll be there in five minutes."], l:"Tom has just said that he {will} be there in five minutes.", e:"has said (present perfect) → keine Zeitverschiebung"},
+    {t:"gap", d:["The weather report says","It will rain tomorrow."], l:"The weather report says that it {will} rain tomorrow.", e:"says → keine Zeitverschiebung, auch tomorrow bleibt"},
+    {t:"gap", d:["Emma said","I would love to come."], l:"Emma said that she {would} love to come.", e:"would bleibt immer"},
+    {t:"gap", d:["Paul said","I had never seen snow before."], l:"Paul said that he {had} never seen snow before.", e:"past perfect bleibt"},
+    {t:"gap", d:["Our science teacher said","Water boils at 100 degrees."], l:"Our science teacher said that water {boils|boiled} at 100 degrees.", e:"Naturgesetz → beides möglich"},
+    {t:"gap", d:["Sarah will tell you","I'm sorry."], l:"Sarah will tell you that she {is} sorry.", e:"will tell (Zukunft) → keine Zeitverschiebung"},
+    {t:"mc", q:"In welchem Fall <b>muss</b> zurückverschoben werden?", o:["Mia said: “I am tired.”","Mia says: “I am tired.”","Mia has said: “I am tired.”","Mia will say: “I am tired.”"], e:"Nur wenn das Einleitungsverb in der Vergangenheit steht (said)."},
+    {t:"mc", q:"Ein Freund sagte vor fünf Minuten: “The film starts at 8.” Jetzt ist es 7 Uhr. Was ist möglich?", o:["He said the film starts at 8. / He said the film started at 8. – beides","Nur: He said the film started at 8.","Nur: He said the film had started at 8.","Nur: He said the film starts at 8."], e:"Die Aussage stimmt noch → Backshift ist freiwillig. <i>had started</i> wäre falsch (der Film hat ja noch nicht angefangen)."},
+    {t:"mc", q:"Welche Zeitform bleibt in der indirekten Rede <b>immer</b> gleich?", o:["past perfect","simple past","present perfect","will-future"], e:"past perfect ist die Endstation."},
+    {t:"tr", d:["Jonas says (zu dir)","I can't find my phone."], s:"Jonas says (that)", a:["he can't find his phone"], e:"says → keine Zeitverschiebung; I → he, my → his"},
+    {t:"tr", d:["My parents have told me","We're proud of you."], s:"My parents have told me (that)", a:["they are proud of me"], e:"have told → keine Zeitverschiebung; we → they, you → me"}
+  ]},
+/* ---------------------------------------------------------------- 10 */
+{ id:"fehler", ico:"🔍", titel:"Fehlerdetektiv", kurz:"Finde und verbessere den Fehler im Satz.",
+  tipp:"<b>Prüfe die 4 T's:</b> Tense – Talker – Time & place – Type. Und: say vs. tell, kein do in Fragen, not to bei Verboten.",
+  wissen:()=>`
+  ${W("Die häufigsten Fehler",`${tab(["❌ falsch","✅ richtig","Regel"],[
+    ["She <b>said me</b> that …","She <b>told me</b> that … / She <b>said</b> that …","tell + Person, say ohne Person"],
+    ["He <b>told that</b> …","He <b>said that</b> … / He <b>told us that</b> …","tell braucht eine Person"],
+    ["He asked where <b>did I live</b>.","He asked where <b>I lived</b>.","kein did, Subjekt vor Verb"],
+    ["She asked what <b>was my name</b>.","She asked what <b>my name was</b>.","Verb ans Ende"],
+    ["She asked me <b>do I want</b> tea.","She asked me <b>if I wanted</b> tea.","Ja/Nein-Frage → if"],
+    ["She told me <b>don't</b> shout.","She told me <b>not to</b> shout.","Verbot → not to"],
+    ["He said he <b>will</b> come <b>tomorrow</b>.","He said he <b>would</b> come <b>the next day</b>.","Backshift + Zeitangabe"],
+    ["She suggested <b>to go</b>.","She suggested <b>going</b>.","suggest + -ing"]])}`)}`,
+  items:[
+    {t:"tr", d:"Fehlerhafter Satz – verbessere ihn:", pre:"She said me that she was tired.", s:"", a:["She told me she was tired","She said {to me |}she was tired"], e:"say ohne Person (oder say to me) – tell me"},
+    {t:"tr", d:"Fehlerhafter Satz – verbessere ihn:", pre:"He asked me where did I live.", s:"", a:["He asked me where I lived"], e:"Kein did, Subjekt vor Verb"},
+    {t:"tr", d:"Fehlerhafter Satz (die Aussage war vor einer Woche) – verbessere ihn:", pre:"Tom said that he will come tomorrow.", s:"", a:["Tom said he would come {the next day|the following day|the day after}"], e:"will → would; tomorrow → the next day"},
+    {t:"tr", d:"Fehlerhafter Satz – verbessere ihn:", pre:"She asked me if I like chocolate.", s:"", a:["She asked me if I liked chocolate"], e:"like → liked"},
+    {t:"tr", d:"Fehlerhafter Satz – verbessere ihn:", pre:"The teacher told us don't talk.", s:"", a:["The teacher told us not to talk"], e:"Verbot → not to + Infinitiv"},
+    {t:"tr", d:"Fehlerhafter Satz – verbessere ihn:", pre:"He told that he was ill.", s:"", a:["He said he was ill","He told {me|us|them|her|him} he was ill"], e:"tell braucht eine Person – oder say verwenden"},
+    {t:"tr", d:"Fehlerhafter Satz – verbessere ihn:", pre:"My mum asked me do I want tea.", s:"", a:["My mum asked me if I wanted {some |}tea"], e:"Ja/Nein-Frage → if; want → wanted"},
+    {t:"tr", d:"Fehlerhafter Satz – verbessere ihn:", pre:"She said she has seen the film yesterday.", s:"", a:["She said she had seen the film {the day before|the previous day}"], e:"has seen → had seen; yesterday → the day before"},
+    {t:"tr", d:"Fehlerhafter Satz – verbessere ihn:", pre:"He asked me what was my name.", s:"", a:["He asked me what my name was"], e:"Verb ans Ende: what my name was"},
+    {t:"tr", d:"Fehlerhafter Satz – verbessere ihn:", pre:"She suggested to go to the beach.", s:"", a:["She suggested going to the beach","She suggested that we {should |}go to the beach"], e:"suggest + -ing"},
+    {t:"tr", d:"Fehlerhafter Satz – verbessere ihn:", pre:"He asked me that I close the door.", s:"", a:["He asked me to close the door"], e:"Bitte → ask sb to + Infinitiv"},
+    {t:"tr", d:"Fehlerhafter Satz – verbessere ihn:", pre:"Lisa asked me where I am going?", s:"", a:["Lisa asked me where I was going"], e:"am going → was going; kein Fragezeichen"}
+  ]},
+/* ---------------------------------------------------------------- 11 */
+{ id:"rueck", ico:"🔄", titel:"Rückwärts: zurück in die direkte Rede", kurz:"Was wurde wirklich gesagt?",
+  tipp:"<b>Alles rückwärts:</b> past → present, past perfect → past / present perfect, would → will, the next day → tomorrow, there → here.",
+  wissen:()=>`
+  ${W("Rückwärts denken",`<p>Wer Reported Speech wirklich verstanden hat, kann sie auch zurückverwandeln. Das trainiert alle Regeln noch einmal – nur anders herum.</p>
+    ${ex("Emma said that she <b>had seen</b> Tom <b>the day before</b>.","Emma: “I <b>saw</b> Tom <b>yesterday</b>.”")}
+    ${ex("He asked me <b>if I could</b> help him.","He: “<b>Can you</b> help me?”")}`)}
+  ${M("",`<p>Schreib nur die <b>wörtlichen Worte</b> (ohne „Emma said“). Anführungszeichen musst du nicht tippen.</p>`)}`,
+  items:[
+    {t:"tr", d:"Emma said that she was hungry.", s:"Emma:", a:["I am hungry"], e:"was → am; she → I"},
+    {t:"tr", d:"Tom told me that he had seen my sister the day before.", s:"Tom (zu mir):", a:["I saw your sister yesterday"], e:"had seen → saw (mit yesterday simple past!); the day before → yesterday"},
+    {t:"tr", d:"Lisa asked me if I could help her.", s:"Lisa (zu mir):", a:["{Can|Could} you help me"], e:"if I could → Can you …?"},
+    {t:"tr", d:"The teacher told us not to run in the corridor.", s:"The teacher:", a:["{Please |}don't run in the corridor"], e:"not to run → Don't run!"},
+    {t:"tr", d:"Ben asked me where I had bought my shoes.", s:"Ben (zu mir):", a:["Where did you buy your shoes","Where have you bought your shoes"], e:"had bought → did you buy"},
+    {t:"tr", d:"Mum said she would call me the next day.", s:"Mum (zu mir):", a:["I will call you tomorrow"], e:"would → will; the next day → tomorrow"},
+    {t:"tr", d:"Mr Hall asked us if we were enjoying the party.", s:"Mr Hall (zu uns):", a:["Are you enjoying the party"], e:"were enjoying → Are you enjoying …?"},
+    {t:"tr", d:"Sophie said she had to leave then.", s:"Sophie:", a:["I {have to|must|have got to} leave now"], e:"had to → have to / must; then → now"},
+    {t:"tr", d:"Jack said he had been living there for two years.", s:"Jack:", a:["I have been living here for {two|2} years"], e:"had been living → have been living; there → here"},
+    {t:"tr", d:"Nina asked me what I was going to do the following weekend.", s:"Nina (zu mir):", a:["What are you going to do next weekend"], e:"was going to → are you going to; the following weekend → next weekend"}
+  ]}
+];
+
+/* =====================================================================
+   TEXTE ZUM UMSCHREIBEN
+   z: [Sprecher, direkte Rede, Satzanfang, [Lösungen]]
+   ===================================================================== */
+const TEXTE = [
+{ id:"oma", titel:"A phone call with Grandma", stufe:"leicht", ico:"☎️",
+  sit:"Du hast gestern mit deiner Oma telefoniert. Heute erzählst du deinem Vater, was ihr gesagt habt. („I“ bist du.)",
+  z:[
+    ["Grandma","I'm so happy that you called me.","Grandma said (that)",["she was so happy that I had called her","she was so happy I had called her"]],
+    ["Grandma","I've baked a cake for your visit.","She said (that)",["she had baked a cake for my visit"]],
+    ["Grandma","Are you coming on Saturday?","She asked me",["if I was coming on Saturday"]],
+    ["Ich","I can't come because I have a football match.","I told her (that)",["I couldn't come because I had a football match"]],
+    ["Grandma","Don't worry.","She told me",["not to worry"]],
+    ["Grandma","We'll meet next weekend.","She said (that)",["we would meet the {following weekend|weekend after|next weekend}"]],
+    ["Grandma","Bring your sister with you!","She told me",["to bring my sister with me","to bring my sister"]]
+  ]},
+{ id:"neu", titel:"The new student", stufe:"leicht", ico:"🏫",
+  sit:"Maya ist neu in deiner Klasse. Am Nachmittag erzählst du zu Hause, was in der Vorstellungsrunde gesagt wurde.",
+  z:[
+    ["Maya","My family moved to Germany three weeks ago.","Maya said (that)",["her family had moved to Germany three weeks {before|earlier}"]],
+    ["Maya","I don't speak much German yet.","She said (that)",["she didn't speak much German yet"]],
+    ["Jonas (zu Maya)","Do you like it here?","Jonas asked her",["if she liked it there"]],
+    ["Maya","I love the city, but I miss my friends.","Maya said (that)",["she loved the city but {that |}{she |}missed her friends"]],
+    ["Lea (zu Maya)","What are your hobbies?","Lea asked her",["what her hobbies were"]],
+    ["Maya","I play the violin and I'm learning to surf.","Maya said (that)",["she played the violin and {that |}{she |}was learning to surf"]],
+    ["Ms Carter (zu Lea)","Please show Maya around the school.","Ms Carter asked Lea",["to show Maya around the school","to show Maya the school"]]
+  ]},
+{ id:"sport", titel:"Interview with a young swimmer", stufe:"mittel", ico:"🏊",
+  sit:"Eine Reporterin hat die 17-jährige Schwimmerin Jana interviewt. Schreibe einen Bericht für die Schülerzeitung.",
+  z:[
+    ["Reporter","How often do you train?","The reporter asked Jana",["how often she trained"]],
+    ["Jana","I train six days a week and I get up at 5 a.m.","Jana said (that)",["she trained {six|6} days a week and {that |}{she |}got up at {5 a.m.|5|five|five o'clock|5 o'clock}"]],
+    ["Reporter","Have you ever thought about giving up?","The reporter asked her",["if she had ever thought about giving up"]],
+    ["Jana","I injured my shoulder last year and I couldn't swim for months.","Jana said (that)",["she had injured her shoulder the {year before|previous year} and {that |}{she |}{hadn't been able to|couldn't|had not been able to} swim for months"]],
+    ["Reporter","What are your plans for the future?","The reporter wanted to know",["what her plans for the future were"]],
+    ["Jana","I'm going to compete in the European Championships next summer.","Jana said (that)",["she was going to compete in the European Championships the {following summer|summer after|next summer}"]],
+    ["Reporter","Don't forget us when you're famous!","The reporter told her",["not to forget them when she was famous","not to forget her when she was famous"]]
+  ]},
+{ id:"arzt", titel:"At the doctor's", stufe:"mittel", ico:"🩺",
+  sit:"Du warst beim Arzt. Am Abend erzählst du deiner Mutter, wie das Gespräch lief. („I“ bist du.)",
+  z:[
+    ["Doctor","What's the problem?","The doctor asked me",["what the problem was"]],
+    ["Ich","I've had a headache for three days and I feel tired.","I told the doctor (that)",["I had had a headache for {three|3} days and {that |}{I |}felt tired"]],
+    ["Doctor","Did you sleep well last night?","The doctor asked me",["if I had slept well the {night before|previous night}"]],
+    ["Ich","No, I was studying for a test until 2 a.m.","I said (that)",["I had been studying for a test until {2 a.m.|2|two|two o'clock|2 o'clock}","I was studying for a test until {2 a.m.|2|two|two o'clock|2 o'clock}"]],
+    ["Doctor","You must get more sleep.","The doctor told me (that)",["I {had to|must} get more sleep"]],
+    ["Doctor","Drink lots of water and don't look at your phone before bed.","He told me",["to drink lots of water and not to look at my phone before bed"]],
+    ["Doctor","Come back next week if you don't feel better.","He told me",["to come back the {following week|week after|next week} if I didn't feel better"]]
+  ]},
+{ id:"polizei", titel:"The missing car – a police interview", stufe:"mittel", ico:"🚓",
+  sit:"Ein Polizist befragt Mr Fox, dessen Auto am Bahnhof gesehen wurde. Du schreibst das Protokoll.",
+  z:[
+    ["Officer","Where were you yesterday evening?","The officer asked Mr Fox",["where he had been the {evening before|previous evening}"]],
+    ["Mr Fox","I was at home. I watched a football match on TV.","Mr Fox said (that)",["he had been at home and {that |}{he |}had watched a football match on {TV|television}"]],
+    ["Officer","Can anybody confirm that?","The officer asked him",["if anybody could confirm that","if anyone could confirm that"]],
+    ["Mr Fox","My wife was with me the whole time.","Mr Fox said (that)",["his wife had been with him the whole time"]],
+    ["Officer","Why was your car parked near the station at 8 p.m.?","The officer wanted to know",["why his car had been parked near the station at {8 p.m.|8|eight|8 o'clock|eight o'clock}"]],
+    ["Mr Fox","I don't know. Maybe my son took it.","Mr Fox said (that)",["he didn't know and {that |}{maybe|perhaps} his son had taken it"]],
+    ["Officer","Don't leave the town until we have finished our investigation.","The officer told him",["not to leave the town until they had finished their investigation"]]
+  ]},
+{ id:"chat", titel:"Sibling argument", stufe:"mittel", ico:"🎧",
+  sit:"Ella und ihr Bruder Sam streiten sich. Ihre Mutter will später wissen, was passiert ist. Erzähle es ihr.",
+  z:[
+    ["Ella (zu Sam)","Did you take my headphones again?","Ella asked Sam",["if he had taken her headphones again"]],
+    ["Sam","I only borrowed them for an hour.","Sam said (that)",["he had only borrowed them for an hour"]],
+    ["Ella","You always do that!","Ella said (that)",["he always did that"]],
+    ["Ella","Give them back now!","She told him",["to give them back {then|at once|immediately|right then|right away}","to give them back"]],
+    ["Sam","I'll bring them to your room after dinner.","Sam said (that)",["he would {bring|take} them to her room after dinner"]],
+    ["Ella","Don't touch my things again!","Ella told him",["not to touch her things again"]],
+    ["Sam","Sorry, I won't do it again.","Sam apologised and said (that)",["he wouldn't do it again"]]
+  ]},
+{ id:"reise", titel:"Planning a class trip", stufe:"schwer", ico:"🚆",
+  sit:"Deine Klasse plant eine Fahrt. Schreibe ein kurzes Protokoll. Benutze die vorgegebenen Reporting Verbs.",
+  z:[
+    ["Mr Lee","Let's go to Berlin in May.","Mr Lee suggested",["going to Berlin in May","that we {should |}go to Berlin in May","that they {should |}go to Berlin in May"]],
+    ["Tim","I won't go if we have to travel by bus for eight hours!","Tim said (that)",["he wouldn't go if they had to travel by bus for {eight|8} hours","he wouldn't go if we had to travel by bus for {eight|8} hours"]],
+    ["Leonie","I'll organise the train tickets.","Leonie offered",["to {organise|organize} the train tickets"]],
+    ["Mr Lee","You should all save some money for the trip.","Mr Lee advised the students",["to save some money for the trip","all to save some money for the trip"]],
+    ["Finn","I forgot to bring the consent form again.","Finn admitted",["{forgetting|having forgotten} to bring the consent form again","that he had forgotten to bring the consent form again"]],
+    ["Mr Lee (zu Finn)","Remember to bring it tomorrow!","Mr Lee reminded Finn",["to bring it {the next day|the following day|the day after}"]],
+    ["Mia","Can we visit the Reichstag?","Mia asked",["if they could visit the Reichstag","if we could visit the Reichstag"]]
+  ]},
+{ id:"mediation", titel:"Mediation: Mum on the phone", stufe:"schwer", ico:"🌍",
+  sit:"Du bist mit deiner englischen Austauschpartnerin Amy unterwegs. Deine Mutter ruft an und spricht <b>Deutsch</b>. Erkläre Amy danach auf <b>Englisch</b> in indirekter Rede, was sie gesagt hat. („us“ = Amy und du)",
+  z:[
+    ["Mama","Ich hole euch morgen um 10 Uhr am Bahnhof ab.","My mum said (that)",["she would pick us up {at|from} the station at {10 o'clock|10|ten|ten o'clock|10 a.m.} {the next day|the following day|the day after}","she would pick us up {the next day|the following day|the day after} at {10 o'clock|10|ten|ten o'clock|10 a.m.} {at|from} the station"]],
+    ["Mama","Habt ihr schon eure Koffer gepackt?","She asked",["if we had {already |}packed our {suitcases|cases|bags} {yet|already|}"]],
+    ["Mama","Vergesst eure Pässe nicht!","She told us",["not to forget our passports"]],
+    ["Mama","Oma kocht heute Abend für uns alle.","She said (that)",["{Grandma|my grandma|my granny|Granny} {was cooking|would cook|was going to cook} for {all of us|us all} that {evening|night}"]],
+    ["Mama","Ich freue mich sehr auf euch.","She said (that)",["she was {really |very much |}looking forward to seeing us{ very much|}","she was {really |very much |}looking forward to {seeing |}us"]]
+  ]}
+];
+
+/* =====================================================================
+   LERNKARTEN (Vorderseite | Rückseite)
+   ===================================================================== */
+const KARTEN = [
+  ["simple present<br><i>“I play.”</i>","simple past<br><b>he played</b>"],
+  ["present progressive<br><i>“I am playing.”</i>","past progressive<br><b>he was playing</b>"],
+  ["simple past<br><i>“I played.”</i>","past perfect<br><b>he had played</b>"],
+  ["present perfect<br><i>“I have played.”</i>","past perfect<br><b>he had played</b>"],
+  ["past perfect<br><i>“I had played.”</i>","bleibt!<br><b>he had played</b>"],
+  ["will<br><i>“I will play.”</i>","<b>would</b><br>he would play"],
+  ["am / is / are going to","<b>was / were going to</b>"],
+  ["can","<b>could</b>"],["may","<b>might</b>"],["must / have to","<b>had to</b> (must auch möglich)"],
+  ["shall (Angebot: Shall I …?)","<b>should</b>"],["needn't","<b>didn't have to / didn't need to</b>"],
+  ["would · could · should · might","bleiben gleich"],
+  ["now","<b>then</b> / at that time"],["today","<b>that day</b>"],["tonight","<b>that night</b>"],
+  ["yesterday","<b>the day before</b> / the previous day"],["tomorrow","<b>the next day</b> / the following day"],
+  ["last week","<b>the week before</b> / the previous week"],["next week","<b>the following week</b> / the week after"],
+  ["two years ago","<b>two years before</b> / earlier"],["here","<b>there</b>"],["this / these","<b>that / those</b>"],
+  ["Ja/Nein-Frage<br><i>“Do you …?”</i>","asked <b>if / whether</b> I …"],
+  ["Frage mit Fragewort<br><i>“Where do you live?”</i>","asked <b>where I lived</b><br>(kein do, Subjekt vor Verb)"],
+  ["Befehl<br><i>“Sit down!”</i>","told me <b>to sit</b> down"],["Verbot<br><i>“Don't shout!”</i>","told me <b>not to shout</b>"],
+  ["Bitte<br><i>“Please help me.”</i>","asked me <b>to help</b> her"],
+  ["say oder tell?<br>She ___ me …","<b>told</b> me – tell braucht eine Person"],
+  ["“Let's go!”","suggested <b>going</b>"],["“I'll help you, I promise.”","promised <b>to help</b>"],
+  ["“No, I won't!”","refused <b>to</b> …"],["“Yes, I did it.”","admitted <b>doing</b> it"],
+  ["“I didn't do it!”","denied <b>doing</b> it"],["“Shall I carry it?”","offered <b>to carry</b> it"],
+  ["“Don't touch it – it's hot!”","warned me <b>not to touch</b> it"],["“I'm sorry I'm late.”","apologised <b>for being</b> late"],
+  ["Wann KEIN Backshift?","says / has said / will say · allgemeine Wahrheiten · past perfect · would/could/should/might"]
+];
+
+/* =====================================================================
+   SCHREIBWERKSTATT – Dialoge für freie Berichte
+   ===================================================================== */
+const DIALOGE = [
+{ id:"party", titel:"The surprise party",
+  dialog:[["Lena","Hey Ben, can you keep a secret?"],["Ben","Of course! What is it?"],["Lena","We're planning a surprise party for Mr Kaya. He's retiring next month."],["Ben","That's a great idea! I'll bake a cake."],["Lena","Thanks! But don't tell anyone in the other class."],["Ben","I won't. Should we buy him a present too?"],["Lena","Let's collect some money for a book voucher."]],
+  muster:"Lena asked Ben if he could keep a secret. Ben said that of course he could and asked her what it was. Lena told him that they were planning a surprise party for Mr Kaya because he was retiring the following month. Ben said it was a great idea and offered to bake a cake. Lena thanked him but told him not to tell anyone in the other class. Ben promised not to tell anybody and asked whether they should buy him a present too. Lena suggested collecting some money for a book voucher." },
+{ id:"handy", titel:"The broken phone",
+  dialog:[["Mum","Max, what happened to your phone?"],["Max","I dropped it on the way to school yesterday."],["Mum","That's the second phone this year! You must be more careful."],["Max","I know. I'm really sorry."],["Mum","I won't buy you a new one. You'll have to pay for it yourself."],["Max","OK, I'll use the money from my summer job."]],
+  muster:"Max's mum asked him what had happened to his phone. Max explained that he had dropped it on the way to school the day before. His mum complained that it was the second phone that year and told him that he had to be more careful. Max admitted that he knew and apologised. His mum refused to buy him a new one and said that he would have to pay for it himself. Max agreed and said that he would use the money from his summer job." }
+];
+
+/* =====================================================================
+   PROGRAMM – ab hier nur ändern, wenn man sich auskennt
+   ===================================================================== */
+const app = document.getElementById("app");
+const PREFIX = "en10-reported-";
+const store = {
+  get(k){ try{ return JSON.parse(localStorage.getItem(PREFIX+k)); }catch(e){ return null; } },
+  set(k,v){ try{ localStorage.setItem(PREFIX+k, JSON.stringify(v)); }catch(e){} }
+};
+function esc(s){ return String(s).replace(/[&<>"]/g, c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c])); }
+function shuffle(a){ a=a.slice(); for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]];} return a; }
+function pick(a){ return a[Math.floor(Math.random()*a.length)]; }
+const cap = s => s ? s.charAt(0).toUpperCase()+s.slice(1) : s;
+TOPICS.forEach(t=>t.items.forEach(q=>q.topic=t.id));
+const topicOf = q => TOPICS.find(t=>t.id===q.topic) || TOPICS[0];
+const nachOben = ()=>window.scrollTo(0,0);
+
+/* ---------- Vergleich von Sätzen ---------- */
+const REPV = "said|says|explained|added|replied|answered|claimed|admitted|thought|mentioned|complained|promised|insisted|announced|believed|knew|warned|agreed|denied|reported|stated|confirmed|suggested|realised|realized|hoped|felt|wrote";
+const RE_THAT1 = new RegExp("\\b("+REPV+")( to (?:me|him|her|us|them|you))? that\\b","g");
+const RE_THAT2 = /\b(told|tells|tell|informed|reminded|promised|warned|assured|taught) ((?:the |his |her |my |our |their )?[a-z]+) that\b/g;
+function norm(s){
+  s = " "+String(s).toLowerCase()+" ";
+  s = s.replace(/[’‘`´]/g,"'").replace(/[“”„"«»]/g," ");
+  s = s.replace(/\bcan't\b/g,"can not").replace(/\bcannot\b/g,"can not").replace(/\bwon't\b/g,"will not").replace(/\bshan't\b/g,"shall not")
+       .replace(/n't\b/g," not").replace(/'m\b/g," am").replace(/'re\b/g," are").replace(/'ve\b/g," have").replace(/'ll\b/g," will");
+  s = s.replace(/(\d),(\d{3})/g,"$1$2").replace(/(\d) (\d{3})\b/g,"$1$2");
+  s = s.replace(/\b(\d+)\s*([ap])\.?\s?m\b\.?/g,"$1 $2m");
+  s = s.replace(/[.,!?;:()\[\]–—…]/g," ").replace(/\s-\s/g," ");
+  s = s.replace(/\s+/g," ").trim();
+  s = s.replace(/\bwhether\b/g,"if").replace(/\bapologized\b/g,"apologised").replace(/\bapologize\b/g,"apologise")
+       .replace(/\borganize\b/g,"organise").replace(/\bmeters\b/g,"metres").replace(/\banybody\b/g,"anyone")
+       .replace(/\bneighbors\b/g,"neighbours").replace(/\bfavorite\b/g,"favourite").replace(/\btv\b/g,"television");
+  s = s.replace(/\bthe (following|next) (day|week|month|year|weekend|summer|winter|evening|morning|night)\b/g,"the $2 after");
+  s = s.replace(/\bthe (previous|preceding) (day|week|month|year|weekend|summer|winter|evening|morning|night)\b/g,"the $2 before");
+  s = s.replace(/\bearlier\b/g,"before").replace(/\bat that (time|moment)\b/g,"then");
+  s = s.replace(RE_THAT1,"$1$2").replace(RE_THAT2,"$1 $2");
+  return s.replace(/\s+/g," ").trim();
+}
+/* Kurzformen mit 'd und 's können mehreres bedeuten – alle Lesarten prüfen */
+function lesarten(raw){
+  let v=[String(raw).replace(/[’‘`´]/g,"'")];
+  if(/'d\b/i.test(v[0])) v=v.flatMap(x=>[x.replace(/'d\b/gi," had"),x.replace(/'d\b/gi," would")]);
+  if(/\b(it|that|he|she|there|what|who|where|this|here)'s\b/i.test(v[0])) v=v.flatMap(x=>[x,x.replace(/\b(it|that|he|she|there|what|who|where|this|here)'s\b/gi,"$1 is"),x.replace(/\b(it|that|he|she|there|what|who|where|this|here)'s\b/gi,"$1 has")]);
+  return v;
+}
+function expandPat(p){
+  const parts = p.split(/(\{[^}]*\})/); let res=[""];
+  for(const part of parts){
+    if(part.startsWith("{")){ const alts=part.slice(1,-1).split("|"); const n=[]; for(const r of res){ for(const a of alts) n.push(r+a); } res=n.slice(0,4000); }
+    else res=res.map(r=>r+part);
+  }
+  return res;
+}
+function zeigPat(p){
+  return p.replace(/\{([^}]*)\}/g,(m,a)=>{ const alts=a.split("|"); const leer=alts.some(x=>x.trim()===""); const ne=alts.filter(x=>x.trim()!=="").map(x=>x.trim());
+    if(leer) return ne.length? "("+ne.join(" / ")+") " : ""; return ne.length>1 ? "["+ne.join(" / ")+"]" : ne[0]; }).replace(/\s+/g," ").replace(/ \)/g,")").trim();
+}
+const rahmenOhneThat = s => (s||"").replace(/\s*\(that\)/,"").trim();
+function erwartet(q){
+  const f = rahmenOhneThat(q.s);
+  if(!q._exp) q._exp = [...new Set(q.a.flatMap(expandPat).map(a=>norm(f+" "+a)))];
+  return q._exp;
+}
+function nutzerFormen(q, input){
+  const f = rahmenOhneThat(q.s), fN = norm(f);
+  return lesarten(input).map(v=>{ const n=norm(v); return (fN && !(n===fN || n.startsWith(fN+" "))) ? norm(f+" "+v) : n; });
+}
+const GESCHUETZT = new Set(["would","could","should","there","their","these","those","where","whether","which","while","when","then","than","thought","though","through","later","after","before"]);
+function lev(a,b){ const m=a.length,n=b.length; if(Math.abs(m-n)>2) return 9; const d=[];
+  for(let i=0;i<=m;i++){ d[i]=[i]; for(let j=1;j<=n;j++) d[i][j]= i===0 ? j : Math.min(d[i-1][j]+1,d[i][j-1]+1,d[i-1][j-1]+(a[i-1]===b[j-1]?0:1), (i>1&&j>1&&a[i-1]===b[j-2]&&a[i-2]===b[j-1]) ? d[i-2][j-2]+1 : 99); }
+  return d[m][n]; }
+const stamm = w => w.replace(/(ing|ed|es|en|s|d)$/,"");
+function tippfehler(u, e){
+  const a=u.split(" "), b=e.split(" "); if(a.length!==b.length) return null;
+  const diff=[]; a.forEach((w,i)=>{ if(w!==b[i]) diff.push([w,b[i]]); });
+  if(diff.length!==1) return null; const [x,y]=diff[0];
+  if(x.length<5||y.length<5||GESCHUETZT.has(x)||GESCHUETZT.has(y)) return null;
+  if(stamm(x)===stamm(y) || x.startsWith(y) || y.startsWith(x)) return null;   /* andere Endung = Grammatikfehler, kein Tippfehler */
+  return lev(x,y) <= (y.length>=9?2:1) ? y : null;
+}
+/* Ergebnis: {ok, typo, best(norm. erwartete Lösung), user(norm.)} */
+function pruefeSatz(q, input){
+  const ex = erwartet(q), us = nutzerFormen(q, input);
+  for(const u of us) if(ex.includes(u)) return {ok:true, user:u, best:u};
+  for(const u of us) for(const e of ex){ const t=tippfehler(u,e); if(t) return {ok:true, typo:t, user:u, best:e}; }
+  let best=ex[0], bs=-1; const u=us[0], ut=new Set(u.split(" "));
+  for(const e of ex){ const et=e.split(" "); let s=0; et.forEach(w=>{ if(ut.has(w)) s++; }); s-=Math.abs(et.length-ut.size)*0.5; if(s>bs){bs=s;best=e;} }
+  return {ok:false, user:u, best};
+}
+/* Hinweise zu typischen Fehlern */
+const ZEITWORT = {tomorrow:"the next day", yesterday:"the day before", today:"that day", tonight:"that night", now:"then", here:"there", ago:"before", "this":"that", these:"those"};
+const PRAES = {is:"was", are:"were", am:"was", has:"had", have:"had", will:"would", can:"could", may:"might", does:"did", must:"had to", shall:"should"};
+function hinweise(q, raw, r){
+  const h=[]; const U=r.user.split(" "), E=r.best.split(" "); const Us=new Set(U), Es=new Set(E);
+  const rueck = q.topic==="rueck";
+  if(!rueck && /\?/.test(raw)) h.push("Indirekte Fragen haben <b>kein Fragezeichen</b> – es ist ja jetzt ein Aussagesatz.");
+  if(/\bsaid (me|him|her|us|them)\b/i.test(raw)) h.push("<b>say</b> steht nie direkt vor einer Person: <i>said me</i> ❌ → <i>told me</i> ✅ oder <i>said to me</i> ✅");
+  if(/\btold that\b/i.test(raw)) h.push("<b>tell</b> braucht eine Person: <i>told that</i> ❌ → <i>told me that</i> ✅ oder <i>said that</i> ✅");
+  if(!rueck){
+    const zw = Object.keys(ZEITWORT).filter(w=>Us.has(w)&&!Es.has(w));
+    if(zw.length) h.push("Zeit-/Ortsangabe anpassen: "+zw.map(w=>`<i>${w}</i> → <i>${ZEITWORT[w]}</i>`).join(", ")+".");
+    const pr = ["i","me","my","mine","you","your","we","us","our"].filter(w=>Us.has(w)&&!Es.has(w));
+    if(pr.length) h.push("Prüfe die <b>Pronomen</b> („"+pr.join("“, „")+"“): Wer spricht – und über wen? Aus der Sicht des Erzählers ändern sie sich.");
+    const ze = Object.keys(PRAES).filter(w=>Us.has(w)&&!Es.has(w)&&r.best.includes(PRAES[w]));
+    if(ze.length) h.push("<b>Zeitform zurückverschieben:</b> "+ze.map(w=>`<i>${w}</i> → <i>${PRAES[w]}</i>`).join(", ")+".");
+    if(Es.has("had") && !Us.has("had") && !ze.length) h.push("Hier brauchst du das <b>past perfect</b> (had + 3. Form): simple past / present perfect rücken eine Stufe zurück.");
+    const auff = /\b(told|asked|warned|ordered|advised|reminded) (?:me|him|her|us|them|the [a-z]+|[a-z]+) (?:not )?to\b/.test(r.best);
+    const frage = /\b(asked|wanted to know|wondered)\b/.test(r.best) && !auff;
+    if(frage && (Us.has("do")||Us.has("did")||Us.has("does")) && !Es.has("do") && !Es.has("did") && !Es.has("does")) h.push("In indirekten Fragen fällt <b>do / does / did</b> weg – die Wortstellung ist wie im Aussagesatz.");
+    if(/\b(do not|don't)\b/i.test(raw) && r.best.includes("not to")) h.push("Verbote gibt man mit <b>not to + Infinitiv</b> wieder: <i>told me not to …</i>");
+    else if(auff && !r.user.includes(" to ")) h.push("Aufforderungen und Bitten: <b>tell / ask sb (not) to + Infinitiv</b>.");
+  } else {
+    if(r.user.includes(" said") || r.user.includes(" asked") || r.user.includes(" told")) h.push("Schreib nur die <b>wörtlichen Worte</b> – ohne „said / asked / told“.");
+  }
+  const sortU=[...U].sort().join(" "), sortE=[...E].sort().join(" ");
+  if(sortU===sortE) h.push("Alle Wörter stimmen – nur die <b>Reihenfolge</b> nicht. Bei indirekten Fragen gilt: Fragewort – Subjekt – Verb.");
+  return h;
+}
+function markiere(r){
+  const Es=new Set(r.best.split(" "));
+  return r.user.split(" ").map(w=>Es.has(w)?esc(w):`<mark title="passt nicht zur Musterlösung">${esc(w)}</mark>`).join(" ");
+}
+/* Musterlösung schön anzeigen */
+function rueckSatz(s){ const t=s.trim(); if(/^(can|could|where|what|why|who|how|are|is|do|did|have|will|would|when|which)\b/i.test(t)) return t+"?"; if(/^(don't|do not|please|be|go|come|sit|stop)\b/i.test(t)) return t+"!"; return t+"."; }
+function musterText(q, alle){
+  const pats = alle ? q.a : [q.a[0]];
+  return pats.map(p=>{
+    const body = alle ? zeigPat(p) : expandPat(p)[0].replace(/\s+/g," ").trim();
+    if(q.topic==="rueck") return `${esc(q.s)} “${esc(cap(rueckSatz(body)))}”`;
+    const ganz = (q.s ? q.s+" " : "") + body;
+    return esc(cap(ganz.trim()))+".";
+  });
+}
+function sprech(d){
+  if(!d) return "";
+  if(Array.isArray(d)) return `<div class="sprech"><span class="wer">${esc(d[0])}:</span> “${esc(d[1])}”</div>`;
+  return `<div class="sprech">${esc(d)}</div>`;
+}
+function label(q){
+  if(q.pre) return "Fehler: „"+q.pre+"“";
+  if(Array.isArray(q.d)) return `${q.d[0]}: “${q.d[1]}”`;
+  if(q.d && q.t==="tr") return q.d;
+  const t = (q.q||q.l||"").replace(/<[^>]+>/g,"").replace(/\{([^}|]*)[^}]*\}/g,"…");
+  return t.slice(0,110);
+}
+
+/* =====================================================================
+   STARTSEITE
+   ===================================================================== */
+let S = null; let tempoTimer = null;
+function stopAlles(){ if(tempoTimer){ clearInterval(tempoTimer); tempoTimer=null; } document.onkeydown=null; }
+function home(){
+  stopAlles(); S=null;
+  const best = id => { const b=store.get(id); return b!=null?`<span class="best">Bestes Ergebnis: ${b} %</span>`:""; };
+  let h = `<div class="intro"><h2>Reported Speech – fit für die Klassenarbeit 🇬🇧</h2>
+    <p>Hier lernst und übst du die <b>indirekte Rede</b> im Englischen: mit <b>Merkhilfen</b>, <b>Infoblättern</b>, <b>Lernkarten</b>, vielen <b>Übungen zu einzelnen Sätzen</b>, <b>Texten zum Umschreiben</b> und einem <b>Probetest</b>. Bei jedem Fehler bekommst du eine Erklärung.</p>
+    <p class="mini">Tipp: 1. Merkhilfen &amp; Infoblatt lesen · 2. Themen der Reihe nach üben · 3. Texte umschreiben · 4. Probetest schreiben · 5. Fehler wiederholen.</p></div>
+    <div class="abschnitt-titel">Lernen &amp; Nachschlagen</div><div class="karten">
+      <button class="karte spezial g" data-go="merk"><span class="ico">🧠</span><strong>Merkhilfen &amp; Eselsbrücken</strong><small>Die wichtigsten Regeln zum Einprägen – kurz und knackig</small></button>
+      <button class="karte spezial g" data-go="info"><span class="ico">📄</span><strong>Infoblätter</strong><small>Alle Regeln, Tabellen und Beispiele – zum Nachlesen und Ausdrucken</small></button>
+      <button class="karte spezial l" data-go="karten"><span class="ico">🃏</span><strong>Lernkarten</strong><small>${KARTEN.length} Karteikarten zum Umdrehen – mit „Wusste ich“ / „Nochmal“</small></button>
+      <button class="karte spezial l" data-go="hilfen"><span class="ico">🧭</span><strong>Lernhilfen &amp; Checkliste</strong><small>Schritt-für-Schritt-Methode, Lernplan, Tipps für die Arbeit, „Das kann ich“-Liste</small></button>
+    </div>
+    <div class="abschnitt-titel">Übungen zu einzelnen Sätzen</div><div class="karten">`;
+  TOPICS.forEach((t,i)=>{
+    h += `<button class="karte" data-t="${t.id}"><span class="ico">${t.ico}</span><strong>${i+1}. ${t.titel}</strong><small>${t.kurz}</small><small>${t.items.length} Aufgaben</small>${best(t.id)}</button>`;
+  });
+  h += `</div><div class="abschnitt-titel">Texte in Reported Speech umschreiben</div><div class="karten">`;
+  TEXTE.forEach(x=>{
+    h += `<button class="karte" data-text="${x.id}"><span class="ico">${x.ico}</span><strong>${esc(x.titel)}</strong><span class="stufe">Niveau: ${x.stufe}</span><small>${x.z.length} Sätze</small>${best("text-"+x.id)}</button>`;
+  });
+  h += `</div><div class="abschnitt-titel">Extras &amp; Test</div><div class="karten">
+      <button class="karte spezial" data-go="tempo"><span class="ico">⚡</span><strong>Tempo-Trainer Backshift</strong><small>60 Sekunden: Wie viele Zeitformen schaffst du?</small>${store.get("tempo")!=null?`<span class="best">Rekord: ${store.get("tempo")} Punkte</span>`:""}</button>
+      <button class="karte spezial" data-go="mix"><span class="ico">🎲</span><strong>Gemischtes Training</strong><small>15 zufällige Aufgaben aus allen Themen</small>${best("mix")}</button>
+      <button class="karte spezial" data-go="schreib"><span class="ico">✍️</span><strong>Schreibwerkstatt</strong><small>Einen ganzen Dialog als Bericht schreiben – mit automatischer Textanalyse</small></button>
+      <button class="karte spezial r" data-go="test"><span class="ico">📝</span><strong>Probetest</strong><small>24 Aufgaben aus allen Themen, Auswertung erst am Ende – mit Notenorientierung</small>${best("test")}</button>
+    </div>
+    <p class="mini" style="margin-top:18px">Dein Fortschritt wird nur auf diesem Gerät gespeichert. <a href="#" id="reset">Fortschritt zurücksetzen</a> <span id="resetFrage" hidden>– Wirklich alles löschen? <a href="#" id="resetJa">Ja, löschen</a> · <a href="#" id="resetNein">Nein</a></span></p>`;
+  app.innerHTML = h;
+  app.querySelectorAll("[data-t]").forEach(b=>b.onclick=()=>topicPage(b.dataset.t));
+  app.querySelectorAll("[data-text]").forEach(b=>b.onclick=()=>textPage(b.dataset.text));
+  const ziele = {merk:merkPage, info:infoPage, karten:lernkarten, hilfen:hilfenPage, tempo:tempoPage, mix:startMix, schreib:schreibPage, test:startTest};
+  app.querySelectorAll("[data-go]").forEach(b=>b.onclick=()=>ziele[b.dataset.go]());
+  const frage=document.getElementById("resetFrage");
+  document.getElementById("reset").onclick=e=>{ e.preventDefault(); frage.hidden=false; };
+  document.getElementById("resetNein").onclick=e=>{ e.preventDefault(); frage.hidden=true; };
+  document.getElementById("resetJa").onclick=e=>{ e.preventDefault();
+    try{ Object.keys(localStorage).filter(k=>k.startsWith(PREFIX)).forEach(k=>localStorage.removeItem(k)); }catch(err){}
+    home(); };
+  nachOben();
+}
+
+/* =====================================================================
+   THEMENSEITE
+   ===================================================================== */
+function topicPage(id){
+  stopAlles();
+  const t = TOPICS.find(x=>x.id===id); const n=t.items.length;
+  app.innerHTML = `<h2>${t.ico} ${t.titel}</h2>
+    <div class="chips no-print"><button class="chip" id="go1">▶ Direkt zu den Übungen (${n})</button></div>
+    ${t.wissen()}
+    ${M("Kurz gesagt",`<p>${t.tipp}</p>`)}
+    <div class="no-print" style="margin-top:18px"><button class="btn rot" id="go">Alle ${n} Aufgaben üben ▶</button>
+    <button class="btn zweit" id="go10">10 zufällige Aufgaben</button>
+    <button class="btn zweit" id="back">Zurück zur Übersicht</button></div>`;
+  const go=()=>startQuiz(shuffle(t.items), t.titel, t.id);
+  document.getElementById("go").onclick=go; document.getElementById("go1").onclick=go;
+  document.getElementById("go10").onclick=()=>startQuiz(shuffle(t.items).slice(0,10), t.titel+" (10 Aufgaben)", null);
+  document.getElementById("back").onclick=home;
+  nachOben();
+}
+
+/* =====================================================================
+   QUIZ / TEST
+   ===================================================================== */
+function startQuiz(list, title, id, test){
+  stopAlles();
+  S = {list, title, id, test:!!test, i:0, score:0, wrong:[], log:[], done:false};
+  renderQ();
+}
+function startMix(){
+  const pool = TOPICS.flatMap(t=>t.items);
+  startQuiz(shuffle(pool).slice(0,15), "Gemischtes Training", "mix");
+}
+const TEST_PLAN = {zeiten:3, pronomen:2, zeitort:2, aussagen:3, fragen:3, befehle:2, modal:2, verben:3, ohne:2, fehler:2};
+function startTest(){
+  stopAlles();
+  app.innerHTML = `<h2>📝 Probetest Reported Speech</h2>
+    <div class="intro"><p>Der Probetest enthält <b>24 Aufgaben</b> aus allen Themen – ungefähr so wie in einer Klassenarbeit.</p>
+    <ul class="eng"><li>Du bekommst die Rückmeldung erst <b>am Ende</b>.</li><li>Nimm dir Zeit (ca. 25–30 Minuten) und benutze keine Hilfsmittel.</li>
+    <li>Bei jedem Start werden die Aufgaben neu gemischt.</li><li>Am Ende siehst du alle Lösungen, Erklärungen und eine grobe Notenorientierung.</li></ul></div>
+    <button class="btn rot" id="los">Test starten ▶</button><button class="btn zweit" id="back">Zurück</button>`;
+  document.getElementById("los").onclick=()=>{
+    let list=[]; Object.entries(TEST_PLAN).forEach(([id,n])=>{ const t=TOPICS.find(x=>x.id===id); list=list.concat(shuffle(t.items).slice(0,n)); });
+    startQuiz(shuffle(list), "Probetest", "test", true);
+  };
+  document.getElementById("back").onclick=home; nachOben();
+}
+function head(){
+  const pct = Math.round(S.i / S.list.length * 100);
+  return `<h2>${esc(S.title)}</h2><div class="leiste"><span>Aufgabe ${S.i+1} von ${S.list.length}</span>
+    <div class="balken"><div style="width:${pct}%"></div></div><span>${S.test?"📝 Testmodus":"✔ "+S.score}</span></div>`;
+}
+const ART = {mc:"Wähle die richtige Antwort", gap:"Fülle die Lücken", tr:"Schreibe in Reported Speech", ord:"Bringe die Wörter in die richtige Reihenfolge", match:"Ordne zu"};
+function art(q){ if(q.topic==="rueck") return "Schreibe die direkte Rede"; if(q.pre) return "Finde und verbessere den Fehler"; return ART[q.t]; }
+function renderQ(){ renderItem(app, S.list[S.i], head()); }
+
+function renderItem(root, q, kopf){
+  S.done=false;
+  let h = kopf + `<div class="frage"><div class="art">${art(q)}</div>`;
+  const tippBtn = `<button class="btn zweit klein" id="tipp">💡 Tipp</button>`;
+  if(q.t==="mc"){
+    h += sprech(q.d) + `<div class="q">${q.q}</div><div class="opts">`;
+    shuffle(q.o.map((o,i)=>i)).forEach(i=>{ h+=`<button class="opt" data-i="${i}">${q.o[i]}</button>`; });
+    h += `</div>${S.test?`<button class="btn" id="chk" disabled style="margin-top:12px">Antwort speichern &amp; weiter ▶</button>`:""}`;
+  } else if(q.t==="gap"){
+    let n=0;
+    const txt = esc(q.l).replace(/\{([^}]+)\}/g,()=>`<input class="luecke" data-i="${n++}" autocomplete="off" autocapitalize="off" spellcheck="false" aria-label="Lücke ${n}">`);
+    h += sprech(q.d) + `<div class="lueckentext">${txt}</div><button class="btn" id="chk">${S.test?"Antwort speichern &amp; weiter ▶":"Prüfen"}</button>${S.test?"":tippBtn}`;
+  } else if(q.t==="tr"){
+    h += sprech(q.d) + `<div class="rahmen">${q.s?`<span class="start">${esc(q.s)}</span>`:""}<input class="satz" id="satz" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="${q.pre?"":"… hier weiterschreiben"}" aria-label="Deine Lösung"></div>
+      <div style="margin-top:12px"><button class="btn" id="chk">${S.test?"Antwort speichern &amp; weiter ▶":"Prüfen"}</button>${S.test?"":tippBtn}</div>
+      <p class="mini">${q.s?"Den Satzanfang musst du nicht noch einmal schreiben. ":""}Kurzformen (didn't, he'd …) sind erlaubt. Groß-/Kleinschreibung und Satzzeichen werden nicht bewertet.</p>`;
+  } else if(q.t==="ord"){
+    h += sprech(q.d) + `<div class="mini">Dein Satz:</div><div class="zone ziel" id="ziel"></div><div class="mini">Wörter:</div><div class="zone" id="quelle"></div>
+      <button class="btn" id="chk" disabled>${S.test?"Antwort speichern &amp; weiter ▶":"Prüfen"}</button><button class="btn zweit" id="rst">Zurücksetzen</button>`;
+  } else if(q.t==="match"){
+    const rights = shuffle(q.pairs.map(p=>p[1]));
+    h += `<div class="q">${q.q}</div><table class="grid">${q.pairs.map((p,i)=>`<tr><td><b>${esc(p[0])}</b></td><td style="text-align:right"><select class="luecke wahl" data-i="${i}" aria-label="${esc(p[0])}" style="width:auto;min-width:11em;text-align:left"><option value="">– wählen –</option>${rights.map(x=>`<option>${esc(x)}</option>`).join("")}</select></td></tr>`).join("")}</table>
+      <button class="btn" id="chk">${S.test?"Antwort speichern &amp; weiter ▶":"Prüfen"}</button>`;
+  }
+  h += `<div id="tipps"></div><div id="fb" aria-live="polite"></div></div>`;
+  root.innerHTML = h;
+  const $ = s=>root.querySelector(s);
+  if($("#tipp")) $("#tipp").onclick=()=>{ $("#tipps").innerHTML=`<div class="tipp-box">💡 ${q.h?q.h+"<br>":""}${topicOf(q).tipp}</div>`; $("#tipp").disabled=true; };
+  const warn = t=>{ $("#fb").innerHTML=`<p class="mini" style="color:var(--rot)">${t}</p>`; };
+
+  if(q.t==="mc"){
+    let wahl=null;
+    const ci=0;
+    root.querySelectorAll(".opt").forEach(b=>b.onclick=()=>{
+      if(S.done) return; const i=+b.dataset.i;
+      if(S.test){ wahl=i; root.querySelectorAll(".opt").forEach(x=>x.classList.toggle("gewaehlt",x===b)); $("#chk").disabled=false; return; }
+      root.querySelectorAll(".opt").forEach(x=>{ x.disabled=true; const k=+x.dataset.i; if(k===ci) x.classList.add("richtig"); else if(k===i) x.classList.add("falsch"); });
+      fertig(root, q, i===ci, {deine:q.o[i], loesung:q.o[ci]});
+    });
+    if(S.test) $("#chk").onclick=()=>{ if(wahl==null) return; fertig(root, q, wahl===ci, {deine:q.o[wahl], loesung:q.o[ci]}); };
+  } else if(q.t==="gap"){
+    const answers=[...q.l.matchAll(/\{([^}]+)\}/g)].map(m=>m[1].split("|"));
+    const ins=[...root.querySelectorAll("input.luecke")]; ins[0].focus();
+    const pruefen=()=>{
+      if(S.done) return;
+      if(ins.some(x=>!x.value.trim())){ ins.find(x=>!x.value.trim()).focus(); warn("Bitte fülle alle Lücken aus."); return; }
+      let fehler=[];
+      ins.forEach((x,i)=>{ const ok = lesarten(x.value).some(v=>answers[i].some(a=>norm(a)===norm(v))); x.disabled=true; x.classList.add(ok?"richtig":"falsch"); if(!ok) fehler.push([x.value.trim(),answers[i]]); });
+      $("#chk").disabled=true;
+      const loes = esc(q.l).replace(/\{([^}]+)\}/g,(m,a)=>`<b><u>${a.split("|").join(" / ")}</u></b>`);
+      fertig(root, q, fehler.length===0, {deine:ins.map(x=>esc(x.value.trim())).join(" · "),
+        warum:fehler.map(([v,a])=>`• „${esc(v)}“ passt nicht – richtig: <b>${esc(a.join(" / "))}</b>`).join("<br>"), loesung:loes});
+    };
+    ins.forEach((x,k)=>x.onkeydown=e=>{ if(e.key==="Enter"){ if(k<ins.length-1) ins[k+1].focus(); else pruefen(); } });
+    $("#chk").onclick=pruefen;
+  } else if(q.t==="tr"){
+    const inp=$("#satz"); if(q.pre) inp.value=q.pre; inp.focus();
+    const pruefen=()=>{
+      if(S.done) return;
+      const raw=inp.value.trim();
+      if(!raw){ inp.focus(); warn("Bitte schreibe zuerst deine Lösung."); return; }
+      if(q.pre && norm(raw)===norm(q.pre)){ warn("Du hast den Satz noch nicht verändert. Wo steckt der Fehler?"); return; }
+      const r=pruefeSatz(q, raw);
+      inp.disabled=true; inp.classList.add(r.ok?"richtig":"falsch"); $("#chk").disabled=true; if($("#tipp")) $("#tipp").disabled=true;
+      fertig(root, q, r.ok, {deine:esc(raw), r, raw, loesung:musterText(q,false)[0], alle:musterText(q,true), eigen:true});
+    };
+    inp.onkeydown=e=>{ if(e.key==="Enter") pruefen(); };
+    $("#chk").onclick=pruefen;
+  } else if(q.t==="ord"){
+    let src; do { src=shuffle(q.tiles.map((w,i)=>i)); } while(q.tiles.length>1 && src.every((v,k)=>v===k));
+    let picked=[];
+    const draw=()=>{
+      $("#ziel").innerHTML = picked.length ? picked.map((i,p)=>`<button class="tile" data-p="${p}">${esc(q.tiles[i])}</button>`).join("") : '<span class="leer">Tippe die Wörter in der richtigen Reihenfolge an …</span>';
+      $("#quelle").innerHTML = src.filter(i=>!picked.includes(i)).map(i=>`<button class="tile" data-i="${i}">${esc(q.tiles[i])}</button>`).join("") || '<span class="leer">Alle Wörter verwendet – jetzt prüfen!</span>';
+      $("#ziel").querySelectorAll(".tile").forEach(b=>b.onclick=()=>{ if(S.done)return; picked.splice(+b.dataset.p,1); draw(); });
+      $("#quelle").querySelectorAll(".tile").forEach(b=>b.onclick=()=>{ if(S.done)return; picked.push(+b.dataset.i); draw(); });
+      $("#chk").disabled = picked.length!==q.tiles.length || S.done;
+    };
+    draw();
+    $("#rst").onclick=()=>{ if(S.done)return; picked=[]; draw(); };
+    $("#chk").onclick=()=>{
+      if(S.done) return;
+      const satz=picked.map(i=>q.tiles[i]).join(" ");
+      const ok = q.a.flatMap(expandPat).some(a=>norm(a)===norm(satz));
+      $("#ziel").style.borderColor = ok?"var(--gruen)":"var(--rot)"; $("#chk").disabled=true; $("#rst").disabled=true;
+      fertig(root, q, ok, {deine:esc(satz), loesung:esc(q.a[0])+"."});
+    };
+  } else if(q.t==="match"){
+    $("#chk").onclick=()=>{
+      if(S.done) return;
+      const sels=[...root.querySelectorAll("select.wahl")];
+      if(sels.some(x=>!x.value)){ sels.find(x=>!x.value).focus(); warn("Bitte wähle in jeder Zeile etwas aus."); return; }
+      let fehler=[];
+      sels.forEach(x=>{ const p=q.pairs[+x.dataset.i]; x.disabled=true; if(x.value===p[1]) x.classList.add("richtig"); else { x.classList.add("falsch"); fehler.push([p,x.value]); } });
+      $("#chk").disabled=true;
+      fertig(root, q, fehler.length===0, {deine:`${q.pairs.length-fehler.length} von ${q.pairs.length} richtig`,
+        warum:fehler.map(([p,v])=>`• <b>${esc(p[0])}</b>: nicht „${esc(v)}“, sondern <b>${esc(p[1])}</b>`).join("<br>"),
+        loesung:q.pairs.map(p=>`${esc(p[0])} → <b>${esc(p[1])}</b>`).join(" · ")});
+    };
+  }
+}
+
+/* Rückmeldung (Übungsmodus) bzw. Speichern (Testmodus) */
+function fertig(root, q, ok, info){
+  if(S.done) return; S.done=true;
+  const eintrag={q, ok, info}; S.log.push(eintrag);
+  if(ok) S.score++; else S.wrong.push(q);
+  if(S.test){ next(); return; }
+  let h;
+  if(ok){
+    const lob = pick(["Super! 🎉","Richtig! 👏","Stark! 💪","Genau! ⭐","Klasse! 🌟","Well done! 🇬🇧"]);
+    h = `<div class="fb ok"><h4>✅ ${lob}</h4>
+      ${info.r&&info.r.typo?`<div class="abs warum"><b class="t">✏️ Kleiner Tippfehler:</b>Gemeint ist sicher „<b>${esc(info.r.typo)}</b>“. Das zählt als richtig – achte aber auf die Schreibweise.</div>`:""}
+      ${info.alle&&q.a.length>1?`<div class="abs loesung"><b class="t">Auch möglich:</b>${info.alle.join("<br>")}</div>`:""}
+      <div class="abs regel"><b class="t">📌 Zur Erinnerung:</b>${q.e}</div></div>`;
+  } else {
+    const hw = info.r ? hinweise(q, info.raw, info.r) : [];
+    h = `<div class="fb nein"><h4>❌ Noch nicht ganz – schau mal hier:</h4>
+      <div>Deine Antwort: <b>${info.r?markiere(info.r):info.deine}</b></div>
+      ${info.r?`<div class="mini">Gelb markiert: Wörter, die in der Musterlösung nicht vorkommen.</div>`:""}
+      ${hw.length?`<div class="abs warum"><b class="t">🤔 Woran lag es?</b>${hw.map(x=>"• "+x).join("<br>")}</div>`:info.warum?`<div class="abs warum"><b class="t">🤔 Woran lag es?</b>${info.warum}</div>`:""}
+      <div class="abs loesung"><b class="t">✅ Musterlösung:</b>${info.loesung}${info.alle?`<div class="mini" style="margin-top:6px">Alle akzeptierten Varianten: ${info.alle.join(" · ")}<br>[a / b] = gleichwertige Möglichkeiten · (…) = darf wegfallen</div>`:""}</div>
+      <div class="abs regel"><b class="t">📌 Das Wichtige:</b>${q.e}</div></div>
+      ${info.eigen?`<button class="btn zweit klein" id="eigen">🙋 Meine Lösung war aber auch richtig</button>`:""}`;
+  }
+  const last = S.i === S.list.length-1;
+  h += `<div><button class="btn weiter" id="next">${last?"Ergebnis ansehen 🏁":"Weiter ▶"}</button></div>`;
+  const fb = root.querySelector("#fb"); fb.innerHTML = h;
+  const nx = root.querySelector("#next"); nx.onclick = next;
+  const eg = root.querySelector("#eigen");
+  if(eg) eg.onclick=()=>{ eintrag.ok=true; S.score++; S.wrong=S.wrong.filter(x=>x!==q); eg.outerHTML=`<p class="mini">👍 Okay, wird als richtig gezählt. Frag im Zweifel deine Lehrkraft, ob deine Variante passt.</p>`; root.querySelector(".leiste span:last-child").textContent="✔ "+S.score; };
+  setTimeout(()=>{ fb.scrollIntoView({behavior:"smooth",block:"nearest"}); nx.focus({preventScroll:true}); }, 60);
+}
+function next(){ if(S.i < S.list.length-1){ S.i++; renderQ(); nachOben(); } else result(); }
+
+function note(p){ return p>=87?"1":p>=75?"2":p>=62?"3":p>=50?"4":p>=25?"5":"6"; }
+function result(){
+  const n=S.list.length; const pct=()=>Math.round(S.score/n*100);
+  const speichern=()=>{ if(S.id && !S.repeat){ const b=store.get(S.id); if(b==null||pct()>b) store.set(S.id,pct()); } };
+  speichern();
+  const old=S;
+  const kopf=()=>{
+    const p=pct(); const st = p>=90?"⭐⭐⭐":p>=70?"⭐⭐☆":p>=50?"⭐☆☆":"☆☆☆";
+    const msg = p===100?"Perfekt! Alles richtig – you're a Reported Speech pro!":p>=80?"Sehr gut! Nur noch wenige Fehler.":p>=50?"Gut gemacht! Wiederhole deine Fehler, dann klappt es noch besser.":"Nicht aufgeben! Lies die Merkhilfen noch einmal und wiederhole die Fehler.";
+    return `<div class="sterne">${st}</div><div class="gross">${old.score} / ${n}</div><p><b>${p} %</b> richtig${old.test?` · Notenorientierung: <b>${note(p)}</b>`:""}</p><p>${msg}</p>`;
+  };
+  let h=`<div class="ergebnis"><h2>${esc(old.title)} – Ergebnis</h2><div id="kopf">${kopf()}</div>`;
+  if(old.test){
+    const per={}; old.log.forEach(({q,ok})=>{ const t=q.topic; per[t]=per[t]||[0,0]; per[t][1]++; if(ok) per[t][0]++; });
+    h += `<p class="mini">Die Note ist nur eine grobe Orientierung (87 % → 1, 75 % → 2, 62 % → 3, 50 % → 4, 25 % → 5). Deine Lehrkraft kann anders bewerten.</p>
+      <h3>Auswertung nach Themen</h3><table class="tab"><tr><th>Thema</th><th>richtig</th><th>Empfehlung</th></tr>${TOPICS.filter(t=>per[t.id]).map(t=>{ const [r,g]=per[t.id];
+      return `<tr><td>${t.ico} ${t.titel}</td><td>${r} / ${g}</td><td>${r===g?"✅ sitzt":`<a href="#" data-wdh="${t.id}">🔁 wiederholen</a>`}</td></tr>`; }).join("")}</table>
+      <h3>Alle Aufgaben mit Lösungen</h3>`;
+    old.log.forEach((L,k)=>{
+      const {q,ok,info}=L;
+      h += `<div class="review ${ok?"ok":"nein"}" data-k="${k}"><b>${k+1}. ${ok?"✅":"❌"}</b> ${esc(label(q))}${q.t==="mc"||q.t==="match"?`<span class="mini">${q.q?q.q.replace(/<[^>]+>/g,""):""}</span>`:""}
+        <span class="mini">Deine Antwort: ${info.deine||"–"}</span>
+        ${ok?"":`<span class="mini" style="color:var(--gruen)">✔ Lösung: ${info.loesung}</span>`}
+        <span class="mini">📌 ${q.e}</span>
+        ${!ok&&info.eigen?`<button class="btn zweit klein" data-eigen="${k}">🙋 Meine Lösung war auch richtig</button>`:""}</div>`;
+    });
+  } else if(old.wrong.length){
+    h+=`<h3>Diese Aufgaben solltest du wiederholen:</h3><ul class="fehler">${old.wrong.map(q=>`<li>${esc(label(q))} <span class="mini">(${topicOf(q).titel})</span></li>`).join("")}</ul>`;
+  }
+  if(old.wrong.length) h+=`<button class="btn rot" id="rep">🔁 Nur die Fehler wiederholen (${old.wrong.length})</button>`;
+  h+=`<button class="btn zweit" id="again">Neue Runde</button><button class="btn zweit" id="hm">Zur Übersicht</button></div>`;
+  app.innerHTML=h; nachOben();
+  app.querySelectorAll("[data-wdh]").forEach(a=>a.onclick=e=>{ e.preventDefault(); topicPage(a.dataset.wdh); });
+  app.querySelectorAll("[data-eigen]").forEach(b=>b.onclick=()=>{
+    const L=old.log[+b.dataset.eigen]; if(L.ok) return; L.ok=true; old.score++; old.wrong=old.wrong.filter(x=>x!==L.q);
+    S=old; speichern(); b.outerHTML='<span class="mini">👍 Als richtig gezählt.</span>';
+    document.getElementById("kopf").innerHTML=kopf(); });
+  const rep=document.getElementById("rep");
+  if(rep) rep.onclick=()=>{ startQuiz(shuffle(old.wrong), old.title+" – Fehler wiederholen", old.id); S.repeat=true; };
+  document.getElementById("again").onclick=()=>{
+    if(old.id==="test") startTest(); else if(old.id==="mix") startMix();
+    else { const t=TOPICS.find(x=>x.id===old.id); if(t) startQuiz(shuffle(t.items), t.titel, t.id); else startQuiz(shuffle(old.list), old.title, null); } };
+  document.getElementById("hm").onclick=home;
+}
+
+/* =====================================================================
+   TEXTE UMSCHREIBEN
+   ===================================================================== */
+function textAlsQ(x, z){ return {t:"tr", d:[z[0],z[1]], s:z[2], a:z[3], topic:x.id==="mediation"?"mediation":"text", e:""}; }
+function musterGanz(x){ return x.z.map(z=>cap((rahmenOhneThat(z[2])+" "+expandPat(z[3][0])[0]).replace(/\s+/g," ").trim())+".").join(" "); }
+function textPage(id){
+  stopAlles();
+  const x=TEXTE.find(t=>t.id===id);
+  const med = x.id==="mediation";
+  let h=`<h2>${x.ico} ${esc(x.titel)}</h2><p><span class="stufe" style="color:var(--lila);font-weight:700">Niveau: ${x.stufe}</span></p>
+    <div class="intro"><b>Situation:</b> ${x.sit}<br><span class="mini">${med?"Übertrage jeden Satz ins Englische und gib ihn in Reported Speech wieder.":"Schreibe jeden Satz in Reported Speech. Der Satzanfang ist vorgegeben."} Prüfe am Ende alles auf einmal.</span></div>
+    <div class="chips no-print"><button class="chip an" id="m1">✍️ Satz für Satz (mit Kontrolle)</button><button class="chip" id="m2">📄 Als ganzen Text schreiben</button>
+    <button class="chip" id="p1">🖨️ Arbeitsblatt drucken</button><button class="chip" id="p2">🖨️ Mit Lösung drucken</button></div>
+    <div id="textBereich"></div>`;
+  app.innerHTML=h;
+  const bereich=document.getElementById("textBereich");
+  const satzModus=()=>{
+    document.getElementById("m1").classList.add("an"); document.getElementById("m2").classList.remove("an");
+    let b=x.z.map((z,i)=>`<div class="zeile"><div><span class="nr">${i+1}</span><span class="wer" style="font-weight:700;color:var(--blau)">${esc(z[0])}:</span> <span class="ds">“${esc(z[1])}”</span></div>
+      <div class="rahmen" style="margin-top:6px"><span class="start">${esc(z[2])}</span><input class="satz" data-i="${i}" autocomplete="off" autocapitalize="off" spellcheck="false" aria-label="Satz ${i+1}"></div>
+      <div class="druck-linie"></div><div class="rueck" id="r${i}"></div></div>`).join("");
+    b+=`<div class="no-print"><button class="btn rot" id="alle">Alles prüfen ✔</button><button class="btn zweit" id="loes">Lösungstext anzeigen</button><button class="btn zweit" id="back">Zur Übersicht</button></div><div id="ges"></div>`;
+    bereich.innerHTML=b;
+    const ins=[...bereich.querySelectorAll("input.satz")]; ins[0].focus();
+    ins.forEach((inp,k)=>inp.onkeydown=e=>{ if(e.key==="Enter"&&k<ins.length-1) ins[k+1].focus(); });
+    document.getElementById("alle").onclick=()=>{
+      if(ins.some(i=>!i.value.trim())){ const f=ins.find(i=>!i.value.trim()); f.focus(); document.getElementById("ges").innerHTML='<p class="mini" style="color:var(--rot)">Bitte bearbeite zuerst alle Sätze.</p>'; return; }
+      let richtig=0;
+      ins.forEach((inp,i)=>{
+        const z=x.z[i], q=textAlsQ(x,z), r=pruefeSatz(q, inp.value);
+        inp.classList.remove("richtig","falsch"); inp.classList.add(r.ok?"richtig":"falsch");
+        const ms=cap(z[2]+" "+expandPat(z[3][0])[0])+".";
+        let rk;
+        if(r.ok){ richtig++; rk=`<span style="color:var(--gruen)">✅ Richtig!</span>${r.typo?` <span class="mini">(Tippfehler: „${esc(r.typo)}“)</span>`:""}`; }
+        else { const hw=hinweise(q, inp.value, r);
+          rk=`<span style="color:var(--rot)">❌</span> <span class="mini">Deine Lösung:</span> ${markiere(r)}<br>${hw.length?`<div class="tipp-box">${hw.map(t=>"• "+t).join("<br>")}</div>`:""}<span style="color:var(--gruen)">✔ ${esc(ms)}</span>
+          <div class="mini">Auch möglich: ${z[3].map(p=>esc(zeigPat(p))).join(" · ")}</div><button class="btn zweit klein" data-ok="${i}">🙋 Meine Lösung war auch richtig</button>`; }
+        document.getElementById("r"+i).innerHTML=rk;
+      });
+      const zeig=()=>{ const p=Math.round(richtig/ins.length*100); const b=store.get("text-"+x.id); if(b==null||p>b) store.set("text-"+x.id,p);
+        document.getElementById("ges").innerHTML=`<div class="fb ${p>=70?"ok":"nein"}"><h4>${richtig} von ${ins.length} Sätzen richtig (${p} %)</h4><p>${p===100?"Excellent! 🎉":"Korrigiere die rot markierten Sätze und prüfe noch einmal – oder lies dir den Lösungstext durch."}</p></div>`; };
+      zeig();
+      bereich.querySelectorAll("[data-ok]").forEach(b=>b.onclick=()=>{ richtig++; ins[+b.dataset.ok].classList.replace("falsch","richtig"); b.outerHTML='<span class="mini">👍 Als richtig gezählt.</span>'; zeig(); });
+    };
+    document.getElementById("loes").onclick=()=>{ document.getElementById("ges").innerHTML=`<h3>Lösungstext</h3><div class="musterbox">${esc(musterGanz(x))}</div><p class="mini">Andere Formulierungen können ebenfalls richtig sein (z. B. <i>the following day</i> statt <i>the next day</i>, <i>whether</i> statt <i>if</i>).</p>`; };
+    document.getElementById("back").onclick=home;
+  };
+  const textModus=()=>{
+    document.getElementById("m2").classList.add("an"); document.getElementById("m1").classList.remove("an");
+    bereich.innerHTML=`<div class="blatt">${x.z.map(z=>`<div><b>${esc(z[0])}:</b> <span class="ds">“${esc(z[1])}”</span></div>`).join("")}</div>
+      <p><b>Aufgabe:</b> Schreibe einen zusammenhängenden Text in Reported Speech. ${med?"Schreibe auf Englisch.":""} Benutze verschiedene Einleitungsverben (said, told, asked, wanted to know, explained, promised …).</p>
+      <textarea class="frei" id="frei" placeholder="Write your text here …"></textarea>
+      <div class="no-print"><button class="btn rot" id="fertig">Fertig – vergleichen</button><button class="btn zweit" id="back">Zur Übersicht</button></div><div id="ana"></div>`;
+    const ta=document.getElementById("frei"); ta.value=store.get("frei-"+x.id)||""; ta.oninput=()=>store.set("frei-"+x.id,ta.value);
+    document.getElementById("fertig").onclick=()=>{
+      if(ta.value.trim().length<30){ document.getElementById("ana").innerHTML='<p class="mini" style="color:var(--rot)">Schreibe zuerst deinen Text.</p>'; return; }
+      document.getElementById("ana").innerHTML=analyseHTML(ta.value)+`<div class="zwei" style="margin-top:12px"><div><h3>Dein Text</h3><div class="blatt" style="margin:0;white-space:pre-wrap">${esc(ta.value)}</div></div><div><h3>Musterlösung</h3><div class="musterbox">${esc(musterGanz(x))}</div></div></div>
+        <p class="mini">Vergleiche Satz für Satz: Zeitform – Pronomen – Zeit-/Ortsangaben – Satzbau. Kleine Abweichungen in der Formulierung sind in Ordnung.</p>`;
+    };
+    document.getElementById("back").onclick=home;
+  };
+  const drucken=(mitLsg)=>{
+    satzModus();
+    if(mitLsg) x.z.forEach((z,i)=>{ document.getElementById("r"+i).innerHTML=`<span style="color:var(--gruen)">✔ ${esc(cap(z[2]+" "+expandPat(z[3][0])[0]))}.</span>`; });
+    setTimeout(()=>window.print(),80);
+  };
+  document.getElementById("m1").onclick=satzModus; document.getElementById("m2").onclick=textModus;
+  document.getElementById("p1").onclick=()=>drucken(false); document.getElementById("p2").onclick=()=>drucken(true);
+  satzModus(); nachOben();
+}
+
+/* ---------- Analyse freier Texte ---------- */
+const RV_LISTE = ["said","told","asked","wanted to know","wondered","explained","added","replied","answered","suggested","offered","promised","refused","agreed","admitted","denied","warned","advised","reminded","apologised","apologized","thanked","complained","insisted","accused","congratulated","ordered","invited","encouraged","claimed","mentioned","insisted","threatened","begged"];
+function analyseHTML(t){
+  const low=" "+t.toLowerCase().replace(/[’]/g,"'")+" ";
+  const gef = RV_LISTE.filter(v=>new RegExp("\\b"+v+"\\b").test(low));
+  const out=[];
+  out.push(gef.length>=4?`✅ Abwechslungsreich: ${gef.length} verschiedene Einleitungsverben (${gef.join(", ")}).`:`⚠️ Nur ${gef.length} verschiedene Einleitungsverben${gef.length?" ("+gef.join(", ")+")":""}. Versuche mindestens 4 – z. B. explained, promised, suggested, refused, wanted to know.`);
+  if(/["“”„]/.test(t)) out.push("⚠️ Anführungszeichen gefunden – in Reported Speech gibt es keine wörtliche Rede.");
+  if(/\?/.test(t)) out.push("⚠️ Fragezeichen gefunden – indirekte Fragen enden mit einem Punkt.");
+  const zw=["tomorrow","yesterday","today","tonight","now","here","ago","next week","last week","this week","next month","last month"].filter(w=>new RegExp("\\b"+w+"\\b").test(low));
+  if(zw.length) out.push(`⚠️ Prüfe diese Zeit-/Ortsangaben: <b>${zw.join(", ")}</b> (z. B. tomorrow → the next day, here → there).`);
+  if(/\bsaid (me|him|her|us|them)\b/.test(low)) out.push("❌ <i>said me/him …</i> – richtig ist <i>told me</i> oder <i>said to me</i>.");
+  if(/\btold that\b/.test(low)) out.push("❌ <i>told that</i> – tell braucht eine Person: <i>told me that</i> oder <i>said that</i>.");
+  if(/\b(asked|wanted to know|wondered)\b[^.]*?\b(do|does|did) (you|i|he|she|we|they|it)\b/.test(low)) out.push("⚠️ Möglicherweise <i>do/does/did</i> in einer indirekten Frage – dort fällt es weg (asked where he lived).");
+  if(/\bsuggested to\b/.test(low)) out.push("❌ <i>suggested to …</i> – richtig: <i>suggested going</i> / <i>suggested that we (should) go</i>.");
+  if(/\b(told|asked|warned)\s+\w+\s+(don't|do not)\b/.test(low)) out.push("❌ Verbot mit <i>don't</i> – richtig: <i>told him <b>not to</b> …</i>");
+  const praes=["is","are","am","will","can","has","have","does","don't"].map(w=>[w,(low.match(new RegExp("\\b"+w.replace("'","'")+"\\b","g"))||[]).length]).filter(x=>x[1]>0);
+  if(praes.length) out.push(`🔎 Gegenwartsformen gefunden: ${praes.map(([w,n])=>`<b>${w}</b> (${n}×)`).join(", ")}. Hast du überall zurückverschoben, wo es nötig ist?`);
+  if(/\byou\b/.test(low)) out.push("🔎 Das Wort <b>you</b> kommt vor – prüfe die Pronomen. In einem Bericht steht meist he / she / they / I / me.");
+  if(!out.some(x=>x.startsWith("⚠️")||x.startsWith("❌"))) out.push("✅ Keine typischen Fehler gefunden – vergleiche trotzdem mit der Musterlösung.");
+  return `<div class="blatt"><h3>🔎 Automatische Textanalyse</h3><ul class="analyse" style="padding-left:18px">${out.map(o=>`<li>${o}</li>`).join("")}</ul><p class="mini">Die Analyse findet nur typische Fehler – sie ersetzt keine Korrektur.</p></div>`;
+}
+
+/* =====================================================================
+   SCHREIBWERKSTATT
+   ===================================================================== */
+function schreibPage(id){
+  stopAlles();
+  const d = DIALOGE.find(x=>x.id===id) || DIALOGE[0];
+  app.innerHTML=`<h2>✍️ Schreibwerkstatt</h2>
+    <div class="chips">${DIALOGE.map(x=>`<button class="chip ${x.id===d.id?"an":""}" data-d="${x.id}">${esc(x.titel)}</button>`).join("")}</div>
+    <div class="intro"><b>Aufgabe:</b> Schreibe den Dialog als <b>Bericht in Reported Speech</b> (ca. 6–8 Sätze). Benutze <b>mindestens 4 verschiedene Einleitungsverben</b> (z. B. asked, explained, offered, promised, suggested, refused, admitted, apologised …).</div>
+    <div class="blatt"><h3>${esc(d.titel)}</h3>${d.dialog.map(z=>`<div style="margin:4px 0"><b>${esc(z[0])}:</b> <span class="ds">“${esc(z[1])}”</span></div>`).join("")}</div>
+    ${M("Hilfe: Satzanfänge",`<p>X asked Y if/what … · X explained that … · X offered to … · X promised (not) to … · X told Y (not) to … · X suggested + -ing · X admitted that … · X apologised for + -ing · X refused to … · X agreed …</p>`)}
+    <textarea class="frei" id="frei" placeholder="Write your report here …"></textarea>
+    <div class="no-print"><button class="btn rot" id="fertig">Fertig – Text analysieren</button><button class="btn zweit" id="muster">Musterlösung zeigen</button><button class="btn zweit" id="back">Zur Übersicht</button></div>
+    <div id="ana"></div>`;
+  app.querySelectorAll("[data-d]").forEach(b=>b.onclick=()=>schreibPage(b.dataset.d));
+  const ta=document.getElementById("frei"); ta.value=store.get("schreib-"+d.id)||""; ta.oninput=()=>store.set("schreib-"+d.id,ta.value);
+  document.getElementById("fertig").onclick=()=>{ if(ta.value.trim().length<30){ document.getElementById("ana").innerHTML='<p class="mini" style="color:var(--rot)">Schreibe zuerst deinen Bericht.</p>'; return; } document.getElementById("ana").innerHTML=analyseHTML(ta.value); };
+  document.getElementById("muster").onclick=()=>{ document.getElementById("ana").innerHTML+=`<h3>Musterlösung</h3><div class="musterbox">${esc(d.muster)}</div>`; document.getElementById("muster").disabled=true; };
+  document.getElementById("back").onclick=home; nachOben();
+}
+
+/* =====================================================================
+   TEMPO-TRAINER
+   ===================================================================== */
+const VERBEN = [
+  {b:"play",s:"plays",p:"played",pp:"played",i:"playing"},{b:"go",s:"goes",p:"went",pp:"gone",i:"going"},
+  {b:"eat",s:"eats",p:"ate",pp:"eaten",i:"eating"},{b:"write",s:"writes",p:"wrote",pp:"written",i:"writing"},
+  {b:"see",s:"sees",p:"saw",pp:"seen",i:"seeing"},{b:"buy",s:"buys",p:"bought",pp:"bought",i:"buying"},
+  {b:"take",s:"takes",p:"took",pp:"taken",i:"taking"},{b:"work",s:"works",p:"worked",pp:"worked",i:"working"},
+  {b:"swim",s:"swims",p:"swam",pp:"swum",i:"swimming"},{b:"read",s:"reads",p:"read",pp:"read",i:"reading"},
+  {b:"win",s:"wins",p:"won",pp:"won",i:"winning"},{b:"forget",s:"forgets",p:"forgot",pp:"forgotten",i:"forgetting"},
+  {b:"call",s:"calls",p:"called",pp:"called",i:"calling"},{b:"drive",s:"drives",p:"drove",pp:"driven",i:"driving"}
+];
+function tempoAufgabe(){
+  const v=pick(VERBEN), su=pick(["he","she","they"]), pl=su==="they";
+  const be=pl?"are":"is", was=pl?"were":"was", has=pl?"have":"has", does=pl?"don't":"doesn't";
+  const F = [
+    [`${su} ${pl?v.b:v.s}`, `${su} ${v.p}`, "simple present → simple past"],
+    [`${su} ${be} ${v.i}`, `${su} ${was} ${v.i}`, "present progressive → past progressive"],
+    [`${su} ${v.p}`, `${su} had ${v.pp}`, "simple past → past perfect"],
+    [`${su} ${has} ${v.pp}`, `${su} had ${v.pp}`, "present perfect → past perfect"],
+    [`${su} will ${v.b}`, `${su} would ${v.b}`, "will → would"],
+    [`${su} ${be} going to ${v.b}`, `${su} ${was} going to ${v.b}`, "going to → was/were going to"],
+    [`${su} can ${v.b}`, `${su} could ${v.b}`, "can → could"],
+    [`${su} must ${v.b}`, `${su} had to ${v.b}`, "must → had to"],
+    [`${su} may ${v.b}`, `${su} might ${v.b}`, "may → might"],
+    [`${su} had ${v.pp}`, `${su} had ${v.pp}`, "past perfect bleibt"],
+    [`${su} ${does} ${v.b}`, `${su} didn't ${v.b}`, "don't/doesn't → didn't"],
+    [`${su} ${has} been ${v.i}`, `${su} had been ${v.i}`, "present perfect progressive → past perfect progressive"],
+    [`${su} should ${v.b}`, `${su} should ${v.b}`, "should bleibt"]
+  ];
+  const f=pick(F);
+  const pool=[...new Set([`${su} ${v.p}`,`${su} ${was} ${v.i}`,`${su} had ${v.pp}`,`${su} would ${v.b}`,`${su} could ${v.b}`,`${su} ${has} ${v.pp}`,`${su} ${pl?v.b:v.s}`,`${su} had to ${v.b}`,`${su} might ${v.b}`,`${su} didn't ${v.b}`,`${su} had been ${v.i}`,`${su} ${was} going to ${v.b}`])].filter(x=>x!==f[1]);
+  const falsche = [...new Set([...(f[0]!==f[1]?[f[0]]:[]), ...shuffle(pool)])].filter(x=>x!==f[1]).slice(0,3);
+  return {direkt:f[0], richtig:f[1], regel:f[2], opts:shuffle([f[1],...falsche])};
+}
+function tempoPage(){
+  stopAlles();
+  const rek=store.get("tempo");
+  app.innerHTML=`<h2>⚡ Tempo-Trainer Backshift</h2><div class="intro"><p>Du siehst eine Verbform aus der direkten Rede. Wähle so schnell wie möglich die richtige Form für die <b>indirekte Rede</b> (nach <i>said</i>). Du hast <b>60 Sekunden</b>. Richtig: +1 Punkt · Falsch: kein Punkt.</p>
+    <p class="mini">Mit der Tastatur geht es noch schneller: Tasten 1–4.</p>${rek!=null?`<p><b>Dein Rekord: ${rek} Punkte</b></p>`:""}</div>
+    <button class="btn rot" id="los">Start ▶</button><button class="btn zweit" id="back">Zurück</button>`;
+  document.getElementById("back").onclick=home;
+  document.getElementById("los").onclick=()=>{
+    let zeit=60, punkte=0, gesamt=0, fehler=[], aufg;
+    app.innerHTML=`<div class="tempo frage"><div class="leiste"><span>⏱️ <b class="uhr" id="uhr">60</b> s</span><div class="balken"><div id="zb" style="width:100%"></div></div><span>Punkte: <b id="pk">0</b></span></div>
+      <div class="mini">Direkte Rede:</div><div class="direkt" id="dir"></div><div class="mini">… said that …</div><div class="opts" id="opts"></div><div id="tfb" style="min-height:2.2em;margin-top:8px"></div></div>`;
+    const neu=()=>{ aufg=tempoAufgabe(); document.getElementById("dir").textContent="“"+aufg.direkt+"”";
+      document.getElementById("opts").innerHTML=aufg.opts.map((o,i)=>`<button class="opt" data-o="${esc(o)}"><b>${i+1}</b> · ${esc(o)}</button>`).join("");
+      document.querySelectorAll("#opts .opt").forEach(b=>b.onclick=()=>antwort(b.dataset.o)); };
+    const antwort=(o)=>{ if(zeit<=0) return; gesamt++;
+      const tfb=document.getElementById("tfb");
+      if(o===aufg.richtig){ punkte++; tfb.innerHTML=`<span style="color:var(--gruen)">✅ ${esc(aufg.regel)}</span>`; }
+      else { fehler.push(aufg); tfb.innerHTML=`<span style="color:var(--rot)">❌ „${esc(aufg.direkt)}“ → <b>${esc(aufg.richtig)}</b> (${esc(aufg.regel)})</span>`; }
+      document.getElementById("pk").textContent=punkte; neu(); };
+    document.onkeydown=e=>{ const n=+e.key; if(n>=1&&n<=4&&aufg&&aufg.opts[n-1]) antwort(aufg.opts[n-1]); };
+    neu();
+    tempoTimer=setInterval(()=>{ zeit--; const u=document.getElementById("uhr"); if(!u){ stopAlles(); return; } u.textContent=zeit; document.getElementById("zb").style.width=(zeit/60*100)+"%";
+      if(zeit<=0){ stopAlles();
+        const alt=store.get("tempo"); const rekord= alt==null||punkte>alt; if(rekord) store.set("tempo",punkte);
+        app.innerHTML=`<div class="ergebnis"><h2>⚡ Zeit um!</h2><div class="gross">${punkte} Punkte</div><p>${gesamt} Antworten, davon ${punkte} richtig.${rekord?" <b>🏆 Neuer Rekord!</b>":""}</p>
+          ${fehler.length?`<h3>Das solltest du dir noch einmal ansehen:</h3><ul class="fehler">${fehler.map(f=>`<li>“${esc(f.direkt)}” → <b>${esc(f.richtig)}</b> <span class="mini">(${esc(f.regel)})</span></li>`).join("")}</ul>`:""}
+          <button class="btn rot" id="nochmal">Nochmal ▶</button><button class="btn zweit" id="hm">Zur Übersicht</button></div>`;
+        document.getElementById("nochmal").onclick=tempoPage; document.getElementById("hm").onclick=home; } },1000);
+  };
+  nachOben();
+}
+
+/* =====================================================================
+   LERNKARTEN
+   ===================================================================== */
+function lernkarten(){
+  stopAlles();
+  let stapel=shuffle(KARTEN.map((k,i)=>i)), gewusst=0, runde=1, nochmal=[];
+  const zeig=()=>{
+    if(!stapel.length){
+      if(nochmal.length){ stapel=shuffle(nochmal); nochmal=[]; runde++; }
+      else { app.innerHTML=`<div class="ergebnis"><h2>🃏 Geschafft!</h2><p>Du kennst jetzt alle ${KARTEN.length} Karten. Du hast ${runde} Runde${runde>1?"n":""} gebraucht.</p>
+        <button class="btn rot" id="neu">Noch einmal</button><button class="btn zweit" id="hm">Zur Übersicht</button></div>`;
+        document.getElementById("neu").onclick=lernkarten; document.getElementById("hm").onclick=home; return; }
+    }
+    const k=KARTEN[stapel[0]];
+    app.innerHTML=`<h2>🃏 Lernkarten</h2><div class="leiste"><span>Runde ${runde} · noch ${stapel.length} Karten · gewusst: ${gewusst}/${KARTEN.length}</span></div>
+      <p class="mini" style="text-align:center">Überlege dir die Antwort – dann tippe auf die Karte, um sie umzudrehen.</p>
+      <div class="karteikarte" id="kk" tabindex="0" role="button" aria-label="Karte umdrehen"><div class="kk-innen"><div class="kk-seite kk-vorn"><div>${k[0]}</div><small>Was wird daraus in der indirekten Rede?</small></div><div class="kk-seite kk-hinten"><div>${k[1]}</div></div></div></div>
+      <div style="text-align:center" id="knoepfe"><button class="btn zweit" id="dreh">Umdrehen 🔄</button></div>
+      <div style="text-align:center"><button class="btn zweit klein" id="hm">Zur Übersicht</button></div>`;
+    const kk=document.getElementById("kk");
+    const dreh=()=>{ kk.classList.toggle("um"); document.getElementById("knoepfe").innerHTML=`<button class="btn gruen" id="ja">✅ Wusste ich</button><button class="btn rot" id="nein">🔁 Nochmal</button>`;
+      document.getElementById("ja").onclick=()=>{ gewusst++; stapel.shift(); zeig(); };
+      document.getElementById("nein").onclick=()=>{ nochmal.push(stapel.shift()); zeig(); }; };
+    kk.onclick=dreh; kk.onkeydown=e=>{ if(e.key==="Enter"||e.key===" "){ e.preventDefault(); dreh(); } };
+    document.getElementById("dreh").onclick=dreh; document.getElementById("hm").onclick=home;
+  };
+  zeig(); nachOben();
+}
+
+/* =====================================================================
+   MERKHILFEN
+   ===================================================================== */
+function merkPage(){
+  stopAlles();
+  const stufe=(a,b)=>`<div class="stufe-z"><span class="von">${a}</span><span class="pfeil">⟶</span><span class="nach">${b}</span></div>`;
+  app.innerHTML=`<h2>🧠 Merkhilfen &amp; Eselsbrücken</h2>
+  ${M("1 · Die 4 T's – deine Checkliste für jeden Satz",`<ol style="margin:4px 0;padding-left:22px">
+    <li><b>T</b>ense – Zeitform eine Stufe zurück</li><li><b>T</b>alker – Pronomen anpassen (Wer spricht über wen?)</li>
+    <li><b>T</b>ime &amp; place – today, here, this … anpassen</li><li><b>T</b>ype – Aussage (said that), Frage (asked if / wh-), Aufforderung (told sb to)</li></ol>`)}
+  ${M("2 · Die Treppe in die Vergangenheit",`<p>Jede Zeitform geht <b>eine Stufe nach unten</b>. Unten ist Schluss: Das past perfect ist die <b>Endstation</b>.</p>
+    <div class="treppe">${stufe("present","past")}${stufe("past / present perfect","past perfect")}${stufe("past perfect","past perfect 🛑 Endstation")}${stufe("will / can / may / shall","would / could / might / should")}</div>`)}
+  ${M("3 · Hier & jetzt wird dort & damals",`<p><b>here & now → there & then</b><br>this → that · these → those · today → that day · tomorrow → the next day · yesterday → the day before · ago → before</p>`)}
+  ${M("4 · SAY something – TELL somebody",`<p><b>Tell braucht ein Ohr</b> – also immer eine Person dahinter: told <b>me</b>, told <b>him</b>, told <b>the class</b>.<br>Say braucht keins: said that … / said to me …</p>`)}
+  ${M("5 · Fragen verlieren ihr Fragezeichen – und ihr „do“",`<p>„Where <b>do you</b> live?“ → asked where <b>you lived</b>.<br>Ja/Nein-Frage: <b>„ob“ = if / whether</b> – „Do you …?“ → asked <b>if</b> I …</p>`)}
+  ${M("6 · Befehl: to – Verbot: not to",`<p>„Sit down!“ → told me <b>to</b> sit down · „Don't run!“ → told me <b>not to</b> run.<br>Höfliche Bitte → <b>ask</b> sb to …</p>`)}
+  ${M("7 · Die „-ould“-Regel",`<p>will → w<b>ould</b> · shall → sh<b>ould</b> · can → c<b>ould</b> · may → m<b>ight</b> · must → <b>had to</b><br>Was schon auf <b>-ould</b> oder <b>-ight</b> endet, bleibt einfach so.</p>`)}
+  ${M("8 · says = jetzt",`<p>Wenn jemand es <b>jetzt</b> sagt (says, has said, will say), bleibt auch die Zeit im <b>Jetzt</b> – keine Zeitreise!</p>`)}
+  ${M("9 · Reporting Verbs: Wollen → to · Zugeben/Leugnen/Vorschlagen → -ing",`<ul class="eng">
+    <li><b>Wollen / Versprechen</b> → to + Infinitiv: promise, refuse, offer, agree, threaten</li>
+    <li><b>Mit Person</b> → sb (not) to: tell, ask, warn, advise, remind, order</li>
+    <li><b>Zugeben, Leugnen, Vorschlagen</b> → -ing: admit, deny, suggest</li>
+    <li><b>Mit Präposition</b> → -ing: apologise <b>for</b>, accuse sb <b>of</b>, congratulate sb <b>on</b>, thank sb <b>for</b></li></ul>`)}
+  ${DE("",`<p>Im Deutschen nutzt man für die indirekte Rede den <b>Konjunktiv</b> („Er sagte, er <b>sei</b> müde“). Im Englischen gibt es keinen Konjunktiv – stattdessen wird die <b>Zeit zurückverschoben</b>: <span class="rs">He said he <b>was</b> tired.</span></p>`)}
+  <div class="no-print"><button class="btn rot" id="kk">🃏 Mit Lernkarten üben</button><button class="btn zweit" id="pr">🖨️ Drucken</button><button class="btn zweit" id="hm">Zur Übersicht</button></div>`;
+  document.getElementById("kk").onclick=lernkarten; document.getElementById("pr").onclick=()=>window.print(); document.getElementById("hm").onclick=home; nachOben();
+}
+
+/* =====================================================================
+   INFOBLÄTTER
+   ===================================================================== */
+function infoPage(){
+  stopAlles();
+  app.innerHTML=`<h2>📄 Infoblätter Reported Speech</h2>
+  <div class="chips no-print"><button class="chip" id="pr">🖨️ Alle Infoblätter drucken</button><button class="chip" id="hm1">🏠 Zur Übersicht</button></div>
+  <div class="blatt"><h3>Infoblatt 1 · Was ist Reported Speech?</h3>
+    <p><b>Direct speech</b> (direkte Rede) gibt die Worte wörtlich wieder – mit Anführungszeichen.<br><b>Reported speech</b> (indirekte Rede) berichtet, was jemand gesagt hat – ohne Anführungszeichen.</p>
+    ${ex("Direct: Tom said, “I am hungry.”","Reported: Tom said (that) he was hungry.")}
+    <p><b>Wofür braucht man das?</b> Beim Erzählen, in Zusammenfassungen (summary), Berichten, Protokollen, Zeitungsartikeln und in der Mediation.</p>
+    ${W("Bausteine eines Satzes in Reported Speech",`<p><b>Einleitung</b> (Reporting clause): Tom said / Tom told me / Lisa asked …<br><b>Wiedergabe</b> (Reported clause): (that) he was hungry / if I was ok / to close the door</p>`)}
+    ${M("Die 4 T's",`<p><b>Tense</b> zurück · <b>Talker</b> (Pronomen) anpassen · <b>Time & place</b> anpassen · <b>Type</b> beachten (Aussage, Frage, Aufforderung)</p>`)}
+    ${B("Schritt für Schritt",`<p class="ds">Olivia (to me, last Monday): “I'll meet you here tomorrow.”</p>
+      <ol style="margin:4px 0;padding-left:22px"><li>Einleitung: <b>Olivia told me (that)</b> …</li><li>Tense: will meet → <b>would meet</b></li><li>Talker: I → <b>she</b>, you → <b>me</b></li><li>Time &amp; place: here → <b>there</b>, tomorrow → <b>the next day</b></li></ol>
+      <p class="rs">Olivia told me (that) she would meet me there the next day.</p>`)}</div>
+  <div class="blatt neu"><h3>Infoblatt 2 · Die Zeitverschiebung (Backshift)</h3>${BACKSHIFT_TAB}
+    ${A("",`<p>Verneinungen: don't → <b>didn't</b> · didn't → <b>hadn't</b> + 3. Form · won't → <b>wouldn't</b></p>`)}
+    <h3>Modalverben</h3>${MODAL_TAB}</div>
+  <div class="blatt neu"><h3>Infoblatt 3 · Pronomen, Zeit- und Ortsangaben</h3>
+    <p>Die <b>Pronomen</b> passen sich an die Perspektive des Erzählers an:</p>
+    ${ex("Mum (to me): “You must tidy your room.”","Mum told me (that) I had to tidy my room.")}
+    ${ex("Tim (to his friends): “I can help you.”","Tim told his friends (that) he could help them.")}
+    <h3>Zeit- und Ortsangaben</h3>${ZEIT_TAB}
+    <p class="mini">Ändere sie nur, wenn sie aus der Sicht des Erzählers nicht mehr passen (gleicher Tag / gleicher Ort → oft keine Änderung nötig).</p></div>
+  <div class="blatt neu"><h3>Infoblatt 4 · Fragen</h3>
+    ${tab(["Art","Direkte Rede","Reported Speech"],[
+      ["Ja/Nein-Frage → <b>if / whether</b>","“Do you like jazz?”","She asked me <b>if I liked</b> jazz."],
+      ["","“Have you seen Tom?”","He asked me <b>whether I had seen</b> Tom."],
+      ["Fragewort bleibt","“Where do you live?”","She asked me <b>where I lived</b>."],
+      ["","“What is your name?”","He asked me <b>what my name was</b>."],
+      ["Frage nach dem Subjekt","“Who called?”","She asked <b>who had called</b>."]])}
+    ${M("",`<p>Kein do/does/did · Subjekt vor Verb · kein Fragezeichen · Einleitung: asked (me), wanted to know, wondered</p>`)}
+    <h3>Aufforderungen und Bitten</h3>
+    ${tab(["Direkte Rede","Reported Speech"],[
+      ["“Open the window!”","He <b>told me to open</b> the window."],["“Don't be late!”","She <b>told us not to be</b> late."],
+      ["“Please help me.” / “Could you help me?”","He <b>asked me to help</b> him."],["“Don't touch it!”","She <b>warned</b> the kids <b>not to touch</b> it."]])}
+    <p class="mini">Bei Aufforderungen gibt es <b>keine Zeitverschiebung</b> – man nimmt immer (not) to + Infinitiv.</p></div>
+  <div class="blatt neu"><h3>Infoblatt 5 · say, tell und Reporting Verbs</h3>
+    <p><b>say</b> (sth) (to sb) · <b>tell sb</b> (sth). Feste Ausdrücke: tell the truth / a lie / a story / a joke · say hello / goodbye / sorry</p>
+    ${VERB_TAB}
+    ${PR("Abwechslungsreich schreiben",`<p>Statt „he said … he said … he said“: <i>explained, added, replied, admitted, complained, promised, suggested, wanted to know</i> – so wird dein Text lebendig und du bekommst bessere Noten in der Sprachbewertung.</p>`)}</div>
+  <div class="blatt neu"><h3>Infoblatt 6 · Ausnahmen &amp; typische Fehler</h3>
+    ${W("Keine Zeitverschiebung, wenn …",`<ul class="eng"><li>das Einleitungsverb in der Gegenwart steht: <span class="rs">She <b>says</b> she <b>is</b> tired.</span></li>
+      <li>es um allgemeine Wahrheiten geht (freiwillig): <span class="rs">He said the sun <b>rises</b> in the east.</span></li>
+      <li>etwas immer noch gilt (freiwillig): <span class="rs">Tom said he <b>lives</b> in Kiel.</span></li>
+      <li>past perfect, would, could, should, might, ought to – sie bleiben immer.</li></ul>`)}
+    ${tab(["❌ falsch","✅ richtig"],[
+      ["She <s>said me</s> that …","She <b>told me</b> that … / She <b>said</b> that …"],["He <s>told that</s> …","He <b>said</b> that … / He <b>told us</b> that …"],
+      ["He asked where <s>did I live</s>.","He asked where <b>I lived</b>."],["She asked <s>do I want</s> tea.","She asked <b>if I wanted</b> tea."],
+      ["She told me <s>don't</s> shout.","She told me <b>not to</b> shout."],["He said he <s>will</s> come <s>tomorrow</s>.","He said he <b>would</b> come <b>the next day</b>."],
+      ["She suggested <s>to go</s>.","She suggested <b>going</b>."]])}
+    ${DE("",`<p>Deutsch: Konjunktiv („Er sagte, er <b>sei</b> krank“). Englisch: kein Konjunktiv, sondern <b>Backshift</b> („He said he <b>was</b> ill“).<br>Auch die Wortstellung in Fragen ist wie im Deutschen: „Er fragte, wo ich <b>wohne</b>“ – „He asked where I <b>lived</b>“.</p>`)}</div>
+  <div class="no-print"><button class="btn" id="pr2">🖨️ Drucken</button><button class="btn zweit" id="hm">Zur Übersicht</button></div>`;
+  ["pr","pr2"].forEach(id=>document.getElementById(id).onclick=()=>window.print());
+  ["hm","hm1"].forEach(id=>document.getElementById(id).onclick=home); nachOben();
+}
+
+/* =====================================================================
+   LERNHILFEN & CHECKLISTE
+   ===================================================================== */
+const CHECK = [
+  "Ich kann erklären, was Reported Speech ist und wann man sie benutzt.",
+  "Ich kenne die Zeitverschiebung (present → past, past / present perfect → past perfect, will → would).",
+  "Ich weiß, dass das past perfect und would/could/should/might gleich bleiben.",
+  "Ich kann Pronomen und Possessivbegleiter (my, your …) richtig anpassen.",
+  "Ich kann Zeit- und Ortsangaben anpassen (tomorrow → the next day, here → there …).",
+  "Ich kann Ja/Nein-Fragen mit if / whether wiedergeben.",
+  "Ich kann Fragen mit Fragewort ohne do/did und mit Aussagesatz-Wortstellung wiedergeben.",
+  "Ich kann Aufforderungen und Verbote mit tell/ask sb (not) to wiedergeben.",
+  "Ich kann Modalverben richtig verschieben (can → could, must → had to …).",
+  "Ich kenne den Unterschied zwischen say und tell.",
+  "Ich kann mindestens 8 Reporting Verbs mit dem richtigen Muster benutzen (promise to, suggest -ing …).",
+  "Ich weiß, wann keine Zeitverschiebung nötig ist (says, allgemeine Wahrheiten).",
+  "Ich kann einen ganzen Dialog als Bericht in Reported Speech schreiben."
+];
+function hilfenPage(){
+  stopAlles();
+  const st=store.get("check")||{};
+  app.innerHTML=`<h2>🧭 Lernhilfen &amp; Checkliste</h2>
+  <div class="blatt"><h3>So gehst du bei jedem Satz vor</h3>
+    <ol style="padding-left:22px"><li><b>Satzart bestimmen:</b> Aussage, Frage oder Aufforderung? → Einleitung wählen (said / told sb · asked if / wh- · told / asked sb to).</li>
+      <li><b>Einleitungsverb prüfen:</b> Steht es in der Vergangenheit (said)? → Backshift. Steht es in der Gegenwart (says)? → kein Backshift.</li>
+      <li><b>Verbform</b> eine Stufe zurück (Tabelle im Kopf: present → past → past perfect).</li>
+      <li><b>Pronomen</b> anpassen: Wer spricht? Mit wem? Wer erzählt es weiter?</li>
+      <li><b>Zeit- und Ortsangaben</b> anpassen.</li>
+      <li><b>Kontrolle:</b> Keine Anführungszeichen, kein Fragezeichen, kein do in Fragen, „not to“ bei Verboten.</li></ol>
+    ${B("Musterbeispiel",`<p class="ds">Ben (to Lisa, last week): “Did you see my new bike yesterday?”</p>
+      <ol style="margin:4px 0;padding-left:22px"><li>Frage, Ja/Nein → <b>Ben asked Lisa if</b> …</li><li>asked = Vergangenheit → Backshift</li>
+      <li>did … see → <b>had seen</b> (kein did!)</li><li>you → <b>she</b>, my → <b>his</b></li><li>yesterday → <b>the day before</b></li></ol>
+      <p class="rs">Ben asked Lisa if she had seen his new bike the day before.</p>`)}</div>
+  <div class="blatt"><h3>Lernplan für eine Woche</h3>
+    ${tab(["Tag","Was?","Zeit"],[
+      ["1","Merkhilfen + Infoblatt 1–2 lesen · Themen 1 (Backshift) und 2 (Pronomen) · Lernkarten","25 min"],
+      ["2","Infoblatt 3 · Themen 3 (Zeit/Ort) und 4 (Aussagen) · Tempo-Trainer","25 min"],
+      ["3","Infoblatt 4 · Themen 5 (Fragen) und 6 (Aufforderungen) · Lernkarten „Nochmal“-Stapel","25 min"],
+      ["4","Infoblatt 5–6 · Themen 7 (Modalverben), 8 (Reporting Verbs), 9 (keine Verschiebung)","30 min"],
+      ["5","Fehlerdetektiv + Rückwärts-Übung · 2 Texte umschreiben (leicht/mittel)","30 min"],
+      ["6","2 schwere Texte + Schreibwerkstatt","30 min"],
+      ["7","Probetest · danach gezielt die Themen mit Fehlern wiederholen","40 min"]])}
+    <p class="mini">Lieber jeden Tag ein bisschen als einmal ganz viel – so bleibt es besser im Kopf.</p></div>
+  <div class="blatt"><h3>Tipps für die Klassenarbeit</h3><ul class="eng">
+    <li>Unterstreiche in der direkten Rede alle <b>Verben</b>, <b>Pronomen</b> und <b>Zeitangaben</b> – das sind die Stellen, die sich ändern.</li>
+    <li>Schreib dir die <b>Backshift-Treppe</b> als Erstes an den Rand.</li>
+    <li>Lies jeden fertigen Satz noch einmal mit der <b>4-T-Checkliste</b>.</li>
+    <li>Bei Texten: Wechsle die Einleitungsverben ab – aber nur, wenn du das <b>Muster</b> (to / -ing / that) sicher kennst.</li>
+    <li>Achte auf die <b>3. Form</b> unregelmäßiger Verben (had seen, had gone, had taken, had written …).</li></ul></div>
+  <div class="blatt"><h3>✅ Das kann ich schon</h3><div class="check-liste">${CHECK.map((c,i)=>`<label><input type="checkbox" data-i="${i}" ${st[i]?"checked":""}> <span>${c}</span></label>`).join("")}</div>
+    <p class="mini" id="cz"></p></div>
+  <div class="no-print"><button class="btn" id="pr">🖨️ Drucken</button><button class="btn zweit" id="hm">Zur Übersicht</button></div>`;
+  const zaehl=()=>{ const s=store.get("check")||{}; const n=Object.values(s).filter(Boolean).length; document.getElementById("cz").textContent=`${n} von ${CHECK.length} Punkten abgehakt.${n===CHECK.length?" 🎉 Du bist bereit für die Arbeit!":""}`; };
+  app.querySelectorAll(".check-liste input").forEach(c=>c.onchange=()=>{ const s=store.get("check")||{}; s[c.dataset.i]=c.checked; store.set("check",s); zaehl(); });
+  zaehl();
+  document.getElementById("pr").onclick=()=>window.print(); document.getElementById("hm").onclick=home; nachOben();
+}
+
+document.getElementById("homeBtn").onclick=home;
+home();
+</script>
+</body>
+</html>
